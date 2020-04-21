@@ -2,12 +2,17 @@
 
 Agenda
 
+
+***
+
 # Questions of Mediator Development
 
 ## How can header compression be switched off? - see [issue](https://github.com/openBackhaul/ethernetContainer/issues/28)
 
 Topic is on the agenda for [2020-04-22 ONF 5G-xHaul call](https://wiki.opennetworking.org/display/OTCC/2020-04-22+5G-xHaul+Meeting+notes)
 
+
+***
 
 # Proposal to replace maxQueueDepth by availableQueueDepthList [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/40qUn2_NXTw)
 
@@ -30,15 +35,21 @@ In current device implementation we find 3 kinds of value ranges.
 **AI**: to software and hardware vendors to if proposed solution of the email is ok.
 
 
+***
+
 # Proposal to align modeling of AirEquipment with WireEquipment [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/xUikKrOuF8k)
 
 **AI** Martin/Pawel: develop a draft document to be delivered for next Monday - to the agenda next week
 
 
+***
+
 # How to generate an alarm on the EthernetContainer [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/e88BihfVw8g)
 
 issue is **closed**! disable underlying air interface
 
+
+***
 
 # RMON counter for MAC interface 
 
