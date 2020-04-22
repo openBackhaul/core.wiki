@@ -4,3 +4,6 @@ Table of Content
 
 * Meeting Minutes
   * [2020-04-21](https://github.com/openBackhaul/core/wiki/2020-04-21-Interface-call) 
+
+* Discussion/Action items/draft documents
+  * AI Martin/Pawel: [develop a draft document for model alingment of AirEquipment and WireEquipment](https://github.com/openBackhaul/core/wiki/equipment-model-alingment)
