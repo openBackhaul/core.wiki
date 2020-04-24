@@ -5,6 +5,7 @@ Status: draft [2020-04-22]
 Editor: 
 
 * Pawel Krecicki <pawel.krecicki@comarch.com>
+* Alex Stancu <alexandru.stancu@highstreet-technologies.com>
 * Martin Skorupski <martin.skorupski@highstreet-technologies.com>
 
 ## Problem Statement
@@ -14,19 +15,19 @@ The current equipment model implementations of the microwave outdoor unit (ODU) 
 
 ## Motivation
 
-In case of use in one operator networks microwaves derived by many vendors for end-user is difficult to understand and learn different presentation and configuration of the same use cases in different equipment. This is the motivation to prepare generic model guidelines for how to use it in specific use cases. Below we define which generic cases should be supported and described in this guidelines:
+In case of using in an operator network microwave devices proovided by different vendors, for an end-user it is difficult to understand and learn different presentation and configuration of the same use cases in different equipment. This is the motivation to prepare generic model guidelines for how to use it in specific use cases. Below we define which generic cases should be supported and described in this guidelines:
 
 ### Roll-out
 
-The Planning Driven Approach represents nowadays way of humans using planning tools to define a future should-be-network. The planning is often done before the devices are actually existing in the network and it shall be exactly executed, or not at all. This means that Interfaces  and ExpectedEquipment are instantiated and configured on the application layer first and on the device later.
+The Planning Driven Approach represents nowadays a method for humans to use planning tools to define a future should-be-network. The planning is often done before the devices are actually existing in the network and it shall be exactly executed, or not at all. This means that Interfaces and ExpectedEquipment are instantiated and configured on the application layer first and on the device later.
 
 The Plug'n'Play Approach assumes that applications are automatically configuring already existing devices. In divergence to the Planning Driven Approach, ExpectedEquipment is instantiated on the device first (namely identically to the ActualEquipment) and afterwards on the application layer.
 
 ### Repair
 
-Replacing ODUs is another area of contradictory requirements. Surely, the majority of users is expecting the configuration of an interface  to “survive” a failure of the associated ODU. It can also be anticipated that the replacing ODU will not be of the same version or even model in some cases. 
+Replacing ODUs is another area of contradictory requirements. Surely, the majority of users is expecting the configuration of an interface to “survive” a failure of the associated ODU. It can also be anticipated that the replacing ODU will not be of the same version or even model in some cases.
 
-The modeling described in this document leaves it to the operators’ responsibility to decide about, which hardware related information to asses for assuring sufficient compatibility of an existing Interface Configuration and a replacing ODU.
+The modeling described in this document leaves it to the operators’ responsibility to decide about which hardware related information is needed for assuring sufficient compatibility of an existing Interface Configuration and a replacing ODU.
 
 ### Different type of configurations
 
@@ -45,19 +46,19 @@ It should be possible to distinguish each type of configuration is supported on 
 
 ### Indicate IF port related with ODU
 
-User and application must have a possibility to identify which IF port is connected to each ODU. This is important for example for change not working ODU or identify which IF port are still available on physical devices. This information must be described in this solution. 
+User and application must have a possibility to identify which IF port is connected to each ODU. This is important for example for changing a faulty ODU or identifying which IF port are still available on physical devices. This information must be described in this solution.
 
 ### Replacement ODU without remove logical configuration
 
-It should be possible to replace broken ODU without necessary changes related logical termination points. 
+It should be possible to replace broken ODU without necessary changing the related logical termination points.
 
 ### Possibility to distinguish type of physical equipment support.
 
-In Equipment object are model many of physical types of components (Board, SFP, Ports, ODU). It should be possible to clearly identify type of component which each of instances represent. Users or applications should quickly identify component types because each type requires a different behavior for them. 
+The Equipment object models many of physical types of components (Board, SFP, Ports, ODU). It should be possible to clearly identify what type of component each of the instances represents. Users or applications should quickly identify component types because each type requires a different behavior for them.
 
 ### Possibility to distinguish type of Microwave configuration
 
-ODU based on microwave configuration could work independently or in a group (for XPIC or in protection cases). User or application should have the possibility to quickly identify which ODU work together in a group in case of some more complex configuration. It could determine behavior for them. In solution proposal, we should include this point.
+ODU based on microwave configuration could work independently or in a group (for XPIC or in protection cases). User or application should have the possibility to quickly identify the ODUs working together in a group, in case of some more complex configuration. It could determine their behavior. In the solution proposal, we should include this point.
 
 
 ## Definition
