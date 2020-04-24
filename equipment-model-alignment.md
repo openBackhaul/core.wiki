@@ -9,13 +9,101 @@ Editor:
 
 ## Problem Statement
 
-The current equipment model implementations of the microwave outdoor unit (ODU) are different, which lead to the necessity of an implementation specific adaptation in SDN µService layer. For automation purposes, an efficient interfacing to microwave devices is required. The objective of this document is to describe how the ONF Core Model - Equipment Model should be used to expose configuration APIs for microwave ODUs.  
+The current equipment model implementations of the microwave outdoor unit (ODU) are different, which lead to the necessity of an implementation-specific adaptation in SDN µService layer. For automation purposes, an efficient interfacing to microwave devices is required. The objective of this document is to describe how the ONF Core Model - Equipment Model should be used to expose configuration APIs for microwave ODUs.  
 
 
 ## Motivation
 
+In case of use in one operator networks microwaves derived by many vendors for end-user is difficult to understand and learn different presentation and configuration of the same use cases in different equipment. This is the motivation to prepare generic model guidelines for how to use it in specific use cases. Below we define which generic cases should be supported and described in this guidelines:
+
+### Roll-out
+
+The Planning Driven Approach represents nowadays way of humans using planning tools to define a future should-be-network. The planning is often done before the devices are actually existing in the network and it shall be exactly executed, or not at all. This means that Interfaces  and ExpectedEquipment are instantiated and configured on the application layer first and on the device later.
+
+The Plug'n'Play Approach assumes that applications are automatically configuring already existing devices. In divergence to the Planning Driven Approach, ExpectedEquipment is instantiated on the device first (namely identically to the ActualEquipment) and afterwards on the application layer.
+
+### Repair
+
+Replacing ODUs is another area of contradictory requirements. Surely, the majority of users is expecting the configuration of an interface  to “survive” a failure of the associated ODU. It can also be anticipated that the replacing ODU will not be of the same version or even model in some cases. 
+
+The modeling described in this document leaves it to the operators’ responsibility to decide about, which hardware related information to asses for assuring sufficient compatibility of an existing Interface Configuration and a replacing ODU.
+
+### Different type of configurations
+
+Microwaves have many possibilities of configuration. The most popular are:
+
+-	1+0 – non-protection configuration
+-	1+1 HSB/FD/SD – protection configuration 
+-	2+0 XPIC – XPIC configuration
+-	N+0 – non-protection configuration
+-	N+1 – protection configuration
+
+It should be possible to distinguish each type of configuration is supported on defined microwave and each ODU are related to each working group.
+
+
 ## Requirements
 
-## Defintion
+### Indicate IF port related with ODU
+
+User and application must have a possibility to identify which IF port is connected to each ODU. This is important for example for change not working ODU or identify which IF port are still available on physical devices. This information must be described in this solution. 
+
+### Replacement ODU without remove logical configuration
+
+It should be possible to replace broken ODU without necessary changes related logical termination points. 
+
+### Possibility to distinguish type of physical equipment support.
+
+In Equipment object are model many of physical types of components (Board, SFP, Ports, ODU). It should be possible to clearly identify type of component which each of instances represent. Users or applications should quickly identify component types because each type requires a different behavior for them. 
+
+### Possibility to distinguish type of Microwave configuration
+
+ODU based on microwave configuration could work independently or in a group (for XPIC or in protection cases). User or application should have the possibility to quickly identify which ODU work together in a group in case of some more complex configuration. It could determine behavior for them. In solution proposal, we should include this point.
+
+
+## Definition
+
+### General understanding
+
+An instance of the Equipment class represents an abstract potential for equipment, which is already bound to a specific position.
+
+An instance of the ActualEquipment class represents a concrete module, which is actually plugged into the Device.
+
+The group of instances of the ExpectedEquipment class, which is associated with the instance of the Equipment class, represents the variety of modules that could be plugged for operating the same interface configuration (according to general linguistic usage).
+
+All existing Equipment instances have to be associated (composite) by the _equipment[*] attribute to the ControlConstruct instance. The _occupyingFru[1][0..1] attribute at the Holder instance is just referencing (shared) already existing Equipment instances. 
+
+### Instantiation
+
+#### Equipment and Holder
+
+Holder, as well as associated Equipment, shall be automatically instantiated as soon as the ExpectedEquipment in the overlying level of the hierarchy got instantiated. Every existing Holder instance shall always be referencing an Equipment instance. In this case, it seems reasonable to always fill the _occupyingFru on Holder with information about UUID of related equipment.
+
+Holder represents a place for IF Port in IDU IF board or IDU Device.
+  
+Example: As soon as an IF board accommodating two IF ports got instantiated as ExpectedEquipment, the corresponding two Holder and ten Equipment objects shall be instantiated. Everything shall be prepared for instantiating an ODU as ExpectedEquipment in the next step.
+
+#### ActualEquipment
+
+The Equipment class of the ONF Core IM comprises a reference to 0 or 1 ActualEquipment instances.
+
+If there is no ODU connected to IF Ports (includes: never before, just pulled, or broken), there shall be no instance of ActualEquipment.
+
+When an ODU is connected to IF Ports, the device shall automatically instantiate an ActualEquipment object and associate it with the Equipment object.
+
+#### ExpectedEquipment
+
+The Equipment class of the ONF Core IM comprises a reference to a list of an undefined number of ExpectedEquipment instances.
+
+An arbitrary number of ExpectedEquipment objects might be instantiated and associated to the Equipment object via the management interface at any time.
+
+A single ExpectedEquipment object shall be automatically instantiated by the device whenever an ActualEquipment object gets instantiated and no ExpectedEquipment object is already existing.
+
+#### LogicalTerminationPoint and LayerProtocol
+
+As soon as an ExpectedEquipment object, which is representing an ODU, has been instantiated, the device shall automatically instantiate a LogicalTerminationPoint and a matching (including e.g. Capability information) technology specifically augmented LayerProtocol object.
+
+The LogicalTerminationPoint::_physicalPortReference attribute shall be automatically configured to associate the Equipment object with the LogicalTerminationPoint object and fill by UUID of related Equipment.
 
 ## Usage
+
+To be modify
