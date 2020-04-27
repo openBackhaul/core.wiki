@@ -58,6 +58,7 @@ Different types of counters identified.
 - statistic - never reset - endless counters (reset manually and wrap around) (status)
 
 AI hardware vendors how did not have send implemented counter details should please do so - thanks!!!
+
 AI Andreas: consolidate counter information from vendors and develop a proposal on how to continue for next week Tuesday. 
 
 ***
