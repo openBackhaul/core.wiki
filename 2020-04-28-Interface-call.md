@@ -63,4 +63,9 @@ AI Andreas: consolidate counter information from vendors and develop a proposal 
 
 ***
 
-Next calls: ONF 5G-xHaul call + next Tuesday
+Next calls: 
++ ONF 5G-xHaul call 
+
+** Please use the new WebexLink by Telefonica: https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/j.php?MTID=m5b898c3d96e97f4e17c713485aa35026
+
++ next Tuesday
