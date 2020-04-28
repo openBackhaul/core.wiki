@@ -12,6 +12,11 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 If possible, please send questions in advance.
 
+by Thorsten: Q-depth - more parameters will come-up.
+Mantis bug tracker - may go to issues here.
+Documentation and decision must be handled as issue in openBackhaul (here).
+
+
 ***
 
 ## How can header compression be switched off? - see [issue](https://github.com/openBackhaul/ethernetContainer/issues/29)
@@ -19,7 +24,21 @@ If possible, please send questions in advance.
 Quick update: 
 The solution is described in the related issue.
 
+Related new [issue#31](https://github.com/openBackhaul/ethernetContainer/issues/31)
+* key attribute; therefore on default value by the model.
+
+Related old [issue#26](https://github.com/openBackhaul/ethernetContainer/issues/26)
+* multiplicity remains =1
+
+Related old [issue#17](https://github.com/openBackhaul/ethernetContainer/issues/26)
+* multiplicity remains =1
+
+All 4 issues should be closed together. 
+
+
 ## Proposal to replace maxQueueDepth by availableQueueDepthList [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/40qUn2_NXTw)
+
+PUSHED OUT TO NEXT WEEK!
 
 ### Further information:
 
@@ -44,9 +63,7 @@ In current device implementation we find 3 kinds of value ranges.
 
 ## Proposal to align modeling of AirEquipment with WireEquipment [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/xUikKrOuF8k)
 
-**AI** Martin/Pawel: develop a draft document to be delivered for next Monday - to the agenda next week
-
-Please see [link](https://github.com/openBackhaul/core/wiki/equipment-model-alignment)
+**AI: all** Please review and comment: [link](https://github.com/openBackhaul/core/wiki/equipment-model-alignment)
 
 ***
 
@@ -60,6 +77,8 @@ Different types of counters identified.
 AI hardware vendors how did not have send implemented counter details should please do so - thanks!!!
 
 AI Andreas: consolidate counter information from vendors and develop a proposal on how to continue for next week Tuesday. 
+
+TO BE CONTINUED BY EMAIL.
 
 ***
 
