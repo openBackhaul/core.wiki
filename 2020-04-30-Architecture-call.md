@@ -17,7 +17,7 @@ If possible, please send questions in advance.
 ***
 ##  dropping-behavior-kind on device/switch level- see [issue](https://github.com/openBackhaul/ethernetContainer/issues/30)
 
-
+on the agenda for next meeting
 
 ## How can header compression be switched off? - see [issue](https://github.com/openBackhaul/ethernetContainer/issues/29)
 
