@@ -12,11 +12,6 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 If possible, please send questions in advance.
 
-by Thorsten: Q-depth - more parameters will come-up.
-Mantis bug tracker - may go to issues here.
-Documentation and decision must be handled as issue in openBackhaul (here).
-
-
 ***
 
 ## How can header compression be switched off? - see [issue](https://github.com/openBackhaul/ethernetContainer/issues/29)
