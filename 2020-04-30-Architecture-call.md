@@ -12,7 +12,12 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 If possible, please send questions in advance.
 
+- no topics
+
 ***
+##  dropping-behavior-kind on device/switch level- see [issue](https://github.com/openBackhaul/ethernetContainer/issues/30)
+
+
 
 ## How can header compression be switched off? - see [issue](https://github.com/openBackhaul/ethernetContainer/issues/29)
 
@@ -50,11 +55,20 @@ Different types of counters identified.
 - current    (perf)
 - statistic - never reset - endless counters (reset manually and wrap around) (status)
 
-AI hardware vendors how did not have send implemented counter details should please do so - thanks!!!
+AI hardware vendors how did not have send implemented counter details should please do so - thanks!!! DONE!
 
-AI Andreas: consolidate counter information from vendors and develop a proposal on how to continue for next week Tuesday. 
+AI Andreas: consolidate counter information from vendors and develop a proposal on how to continue for next week Tuesday. DONE!
 
-TO BE CONTINUED BY EMAIL.
+Andreas explained a proposal for harmonization.
+
+- same name used for "intervals" and for "statistics"
+- counters to be supported in the model at "intervals" and "statistics" - 
+- to be checked "rx-, tx-" vs. "-input, -output" - which one to be used?
+- statistics and intervals must be kept in parallel 
+
+@all: Please review and comment the proposal by Thorsten until 2020-05-05 - Thanks!
+https://github.com/openBackhaul/macInterface/issues/24
+
 
 ***
 
