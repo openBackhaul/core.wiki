@@ -38,26 +38,7 @@ All 4 issues should be closed together.
 
 ## Proposal to replace maxQueueDepth by availableQueueDepthList [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/40qUn2_NXTw)
 
-PUSHED OUT TO NEXT WEEK!
-
-### Further information:
-
-In current device implementation we find 3 kinds of value ranges.
-(values are just examples to express the different existing implementations)
-- fixed gabs of size=1: 0 ... 64000 
-- fixed-gaps of size<1: 0 | 1000 | 2000 | 3000 | 4000 | ... | 64000
-- duplication of gaps:  0 | 1000 | 2000 | 4000 | 8000 | ... | 64000
-
-### Several proposals were discussed.
-- replacement of leaf max-queue-depth by leaf-list available-queue-depth, no list length limitations (the proposal of the referenced email)
-- adding an optional leaf-list available-queue-depth, no list length limitations
-- adding an optional leaf to describe a fixed length of gabs -> draw back the duplication use case is not addressed.
-- adding shared knowledge how to read and interpret the leaf-list of the email proposal.
-
-### Conclusion:
-
-**AI**: to software and hardware vendors to if proposed solution of the email is ok.
-
+Related [issue#28](https://github.com/openBackhaul/ethernetContainer/issues/28)
 
 ***
 
