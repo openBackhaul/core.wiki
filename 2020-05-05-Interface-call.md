@@ -12,29 +12,58 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 If possible, please send questions in advance.
 
-by Thorsten: Q-depth - more parameters will come-up.
-Mantis bug tracker - may go to issues here.
-Documentation and decision must be handled as issue in openBackhaul (here).
-
 
 ***
 
-## How can header compression be switched off? - see [issue](https://github.com/openBackhaul/ethernetContainer/issues/29)
+## Proposal to align modeling of AirEquipment with WireEquipment [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/xUikKrOuF8k)
 
-Quick update: 
-The solution is described in the related issue.
+**AI: all** Please review and comment: [link](https://github.com/openBackhaul/core/wiki/equipment-model-alignment)
 
-Related new [issue#31](https://github.com/openBackhaul/ethernetContainer/issues/31)
-* key attribute; therefore on default value by the model.
+Quick introduction by Pawel  5 to 10min
 
-Related old [issue#26](https://github.com/openBackhaul/ethernetContainer/issues/26)
-* multiplicity remains =1
+### Comments by Michael
 
-Related old [issue#17](https://github.com/openBackhaul/ethernetContainer/issues/26)
-* multiplicity remains =1
+#### General comments
 
-All 4 issues should be closed together. 
+Please keep in mind that some (compact) devices do not have IDU and ODU. 
 
+#### IF Port
+
+(sections Indicate IF port related with ODU, Equipment and Holder)
+
+I assume that “IF port” means the interface between IDU and ODU.
+
+Be aware that this interface is not visible in the MW information model, that is, it is not represented as LTP.
+
+In my understanding such a port would be represented as “Connector” object in the Core Model.
+(Our mediator in fact reports it as “Connector”.)
+
+I would not expect it to be represented as “Holder” object. A Holder represents a slot which can hold other equipment.
+
+#### Replacing an ODU
+
+The section Replacement ODU without remove logical configuration  imposes a requirement on the behavior of a MW device itself. Existing devices may or may not fulfill this requirement.
+ 
+
+#### Distinguishing equipment categories
+
+(section Possibility to distinguish type of physical equipment support)
+
+I would like to see some use cases of applications which need to be able to distinguish ODUs from other pluggable units.
+
+A user who is charge of maintenance works needs more information anyway, e.g. the exact type and location of equipment. 
+
+ 
+#### XPIC
+(section Possibility to distinguish type of Microwave configuration)
+
+Note that the MW information model handles XPIC groups through LTPs (air interfaces) and profiles but not on equipment level.
+
+ 
+
+
+
+***
 
 ## Proposal to replace maxQueueDepth by availableQueueDepthList [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/40qUn2_NXTw)
 
@@ -61,26 +90,17 @@ In current device implementation we find 3 kinds of value ranges.
 
 ***
 
-## Proposal to align modeling of AirEquipment with WireEquipment [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/xUikKrOuF8k)
-
-**AI: all** Please review and comment: [link](https://github.com/openBackhaul/core/wiki/equipment-model-alignment)
-
-***
-
 ## RMON counter for MAC interface 
 
-Different types of counters identified.
-- historical (perf)
-- current    (perf)
-- statistic - never reset - endless counters (reset manually and wrap around) (status)
-
-AI hardware vendors how did not have send implemented counter details should please do so - thanks!!!
-
-AI Andreas: consolidate counter information from vendors and develop a proposal on how to continue for next week Tuesday. 
-
-TO BE CONTINUED BY EMAIL.
+Please follow related emails and proposed solution by Andreas.
 
 ***
+
+## Misc
+by Thorsten: Q-depth - more parameters will come-up.
+Mantis bug tracker - may go to issues here.
+Documentation and decision must be handled as issue in openBackhaul (here).
+
 
 Next calls: 
 + ONF 5G-xHaul call 
