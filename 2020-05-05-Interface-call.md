@@ -12,6 +12,12 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 If possible, please send questions in advance.
 
+By Leo:
+- inconsidency EthContainer - Restconf to ODL vs NetConf to Device
+- Proposal requested by RestConf example for EthContainer 
+>> Alex and Leo - 
+>> By Roberto: Validator and Postmen are available by Git hub. 
+
 
 ***
 
@@ -26,24 +32,53 @@ Quick introduction by Pawel  5 to 10min
 #### General comments
 
 Please keep in mind that some (compact) devices do not have IDU and ODU. 
+[add] needs to be addressed -> requires updated of the text
+first idea: IDU + ODU goes to "IDU" 
 
 #### IF Port
 
 (sections Indicate IF port related with ODU, Equipment and Holder)
 
 I assume that “IF port” means the interface between IDU and ODU.
+[add] correct!
 
 Be aware that this interface is not visible in the MW information model, that is, it is not represented as LTP.
+[add] correct - looks like such representation is not needed - also hard as all is "passive".
 
 In my understanding such a port would be represented as “Connector” object in the Core Model.
 (Our mediator in fact reports it as “Connector”.)
+[add] In wire-equipment there are holders only
 
 I would not expect it to be represented as “Holder” object. A Holder represents a slot which can hold other equipment.
+[add] similar topics were discussed and decided - 
+SFP vs ODU - there are some differences
+fixed ports 
+
+by Thorsten: AirInterface is combing Modem and IF
+which
+App needs info which IDU IF port is connected which ODU
+
+IDU (equipment)
+- IF Port (holder)
+-- occupingFRU -> pointer to another equipment
+
+ODU (equipment)
+
+In case a device  reports a slot for ODU -> slot becomes a holder
+In case a device does not report a slot for ODU -> some virtual slot object needs to be invented and mapped to the IDU equipment
+
+>> discussion will become part of the updated text - thanks Pawel
 
 #### Replacing an ODU
 
-The section Replacement ODU without remove logical configuration  imposes a requirement on the behavior of a MW device itself. Existing devices may or may not fulfill this requirement.
- 
+The section Replacement ODU without remove logical configuration imposes a requirement on the behavior of a MW device itself. Existing devices may or may not fulfill this requirement.
+
+Problem: 
+ODU replacement - will configuration get lost 
+
+AI to vendors: Do you see issues loosing configuration data on device/mediator level?
+
+Answer by ...
 
 #### Distinguishing equipment categories
 
@@ -53,14 +88,29 @@ I would like to see some use cases of applications which need to be able to dist
 
 A user who is charge of maintenance works needs more information anyway, e.g. the exact type and location of equipment. 
 
- 
+[add] network view gives options for planning 
+Assignment between planning and actual network on equipment level. 
+Human interaction is the use case. 
+
+Workflow is of interest - first level: ODU yes/no - second step: ODU-Type
+Category should be for all equipment types (if possible) 
+
+
 #### XPIC
 (section Possibility to distinguish type of Microwave configuration)
 
 Note that the MW information model handles XPIC groups through LTPs (air interfaces) and profiles but not on equipment level.
 
- 
+[add] xpic -> co-channel-profile of type xpic-> LTPs (2x expected) -> LTPs-> points to Equipment (physical port reference)
 
+Text will be updated with this information. 
+
+Protection uses different object classes covered by the CoreModel. Protection out of scope for this document.
+
+Link aggregation: 
+- Ethernet layer of higher
+- L1 link agg / link bundling: -> covered by EthernetContainer
+>> all available. 
 
 
 ***
