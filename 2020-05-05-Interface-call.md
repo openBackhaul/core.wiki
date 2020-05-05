@@ -54,7 +54,7 @@ I would not expect it to be represented as “Holder” object. A Holder represe
 SFP vs ODU - there are some differences
 fixed ports 
 
-by Thorsten: AirInterface is combing Modem and IF
+by Thorsten: AirInterface is combing Modem and radio
 which
 App needs info which IDU IF port is connected which ODU
 
