@@ -15,7 +15,7 @@ The current equipment model implementations of the microwave outdoor unit (ODU) 
 
 ## Motivation
 
-In case of using in an operator network microwave devices proovided by different vendors, for an end-user it is difficult to understand and learn different presentation and configuration of the same use cases in different equipment. This is the motivation to prepare generic model guidelines for how to use it in specific use cases. Below we define which generic cases should be supported and described in this guidelines:
+In case of using in an operator network microwave devices provided by different vendors, for an end-user it is difficult to understand and learn different presentation and configuration of the same use cases in different equipment. This is the motivation to prepare generic model guidelines for how to use it in specific use cases. Below we define which generic cases should be supported and described in this guidelines:
 
 ### Roll-out
 
@@ -77,11 +77,34 @@ All existing Equipment instances have to be associated (composite) by the _equip
 
 #### Equipment and Holder
 
+ExpectedEquipment can be instantiated either by means of plug'n'play or by configuration via management interface. 
+
+The mandatory parameters to create an ExpectedEquipment instance are:
+
+- ManufacturerProperties::manufacturerIdentifier
+- ManufacturerProperties::manufacturerName
+- EquipmentType::partTypeIdentifier
+- EquipmentType::version (needed only if not already part of partTypeIdentifier)
+
+Please see also related chapters in WireEquipment_1.0.0-tsp.190920.1230+spec.1.
+
+The device/mediator software must be able to derive the interface capabilities from such information. The mapping from such parameter values to the interface capabilities are part of the device software package. 
+
+In case more than 1 ExpectedEquipment is configured, it must be ensured, that only one ExpectedEquipment is driving the creation of LTPs. Therefore a configurable pointer to ExpectedEquipment on equipment is required to define the driver. A change on this pointer may delete existing LTPs and instanciate new LTPs. This pointer will be automatically modified by the device software in case of plug'n'play. 
+
+Alternatives: 
+- Only one ExpectedEquipment must exist for any non-SFP equipment. Supported equipment is not needed on device level. This option does not require a model change. If a second ExpectedEquipment should be created (command or plug'n'play), then the device software should reject the creation. IN case of plug'n'play it means that the physical equipment is not activated.  
+
+
 Holder, as well as associated Equipment, shall be automatically instantiated as soon as the ExpectedEquipment in the overlying level of the hierarchy got instantiated. Every existing Holder instance shall always be referencing an Equipment instance. In this case, it seems reasonable to always fill the _occupyingFru on Holder with information about UUID of related equipment.
+
+As a guideline for MW devices it is assumed that only one top-level equipment object exists and it represents either IDU or full Outdoor Unit (ODU). This concept ensures the association between all equipment objects. 
 
 Holder represents a place for IF Port in IDU IF board or IDU Device.
   
 Example: As soon as an IF board accommodating two IF ports got instantiated as ExpectedEquipment, the corresponding two Holder and ten Equipment objects shall be instantiated. Everything shall be prepared for instantiating an ODU as ExpectedEquipment in the next step.
+
+
 
 #### ActualEquipment
 
