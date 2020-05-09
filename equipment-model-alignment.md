@@ -140,22 +140,20 @@ Each of the group configured on devices should have dedicated instance of a prof
 logicalTerminationPointList store the information about associated to coChannelProfile LTPs [0..*]. It gives us possibility to indicate which LTPs is working together within the group.  
 
 # TO BE DISCUSSED
-(start)
 
-Additional solution proposal for problem described in: Possibility to distinguish type of physical equipment support. Please propagate it   - right now I don’t know where this should be included – in my opinion it will be based on decision.
+## Additional solution proposal for problem described in: Possibility to distinguish type of physical equipment support 
 
+* On Equipment object add new parameter : for example equipment-kind which will have define values from list: Subrack, Board or Module, Small_Factor_Pluggable, Fixed_Port, Outdoor_Unit.
 
-Problem with indication of type of physical equipment in my opinion could be solved in different way – below option which came to my mind:
-
-* On Equipment object add new parameter : for example equipment-kind which will have define values from list: Subrack, Board or Module, Small_Factor_Pluggable, Fixed_Port, Outdoor_Unit  (or we can use some existing dictionary – but I don’t know which could be ok for this).
+[iana-hardware](https://www.iana.org/assignments/yang-parameters/iana-hardware@2018-03-13.yang) could be used/extented.
 
 * Extend EQUIPMENT_CATEGORY identity list : add EQUIPMENT_CATEGORY_OUTDOOR_UNIT, EQUIPMENT_CATEGORY_FIXED_PORT, EQUIPMENT_CATEGORY_BOARD. This information is stored in actual/expectedEquipment::structure.category and it could be used to solve described problem.
 
 * Change manufacturedThing::equipmentType.typeName from string to identity (enum in UML) with defined values : Subrack, Board or Module, Small_Factor_Pluggable, Fixed_Port, Outdoor_Unit  
 
-My intention is not define big list of possible type of equipment but only define most generic option which will be accepted and give enough information to user about which kind of equipment they have.
+The intent is not define big list of possible type of equipment but only define most generic option which will be accepted and give enough information to user about which kind of equipment they have.
 
-(end) 
+(end to be discussed) 
 
 ## Usage
 
