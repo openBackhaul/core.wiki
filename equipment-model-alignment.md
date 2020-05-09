@@ -29,7 +29,7 @@ Replacing ODUs is another area of contradictory requirements. Surely, the majori
 
 The modeling described in this document leaves it to the operators’ responsibility to decide about which hardware related information is needed for assuring sufficient compatibility of an existing Interface Configuration and a replacing ODU.
 
-### Different type of configurations
+### Different types of configurations
 
 Microwaves have many possibilities of configuration. The most popular are:
 
@@ -41,6 +41,7 @@ Microwaves have many possibilities of configuration. The most popular are:
 
 It should be possible to distinguish each type of configuration is supported on defined microwave and each ODU are related to each working group.
 
+Protection configuration and it’s presentation in data model are out of the scope of this document.
 
 ## Requirements
 
@@ -54,12 +55,13 @@ It should be possible to replace broken ODU without necessary changing the relat
 
 ### Possibility to distinguish type of physical equipment support.
 
-The Equipment object models many of physical types of components (Board, SFP, Ports, ODU). It should be possible to clearly identify what type of component each of the instances represents. Users or applications should quickly identify component types because each type requires a different behavior for them.
+The Equipment object models many of physical types of components (Board, SFP, Ports, ODU). It should be possible to clearly identify what type of component each of the instances represents. Users should quickly identify and filter component types because each type requires a different behavior for them.
 
 ### Possibility to distinguish type of Microwave configuration
 
 ODU based on microwave configuration could work independently or in a group (for XPIC or in protection cases). User or application should have the possibility to quickly identify the ODUs working together in a group, in case of some more complex configuration. It could determine their behavior. In the solution proposal, we should include this point.
 
+Protection configuration and it’s presentation in data model are out of the scope of this document.
 
 ## Definition
 
@@ -100,11 +102,9 @@ Holder, as well as associated Equipment, shall be automatically instantiated as 
 
 As a guideline for MW devices it is assumed that only one top-level equipment object exists and it represents either IDU or full Outdoor Unit (ODU). This concept ensures the association between all equipment objects. 
 
-Holder represents a place for IF Port in IDU IF board or IDU Device.
+Holder represents a place for IF Port (or virtual slot for ODU) in IDU IF board or IDU Device. In case of full Outdoor Unit this holder don’t exist. 
   
 Example: As soon as an IF board accommodating two IF ports got instantiated as ExpectedEquipment, the corresponding two Holder and ten Equipment objects shall be instantiated. Everything shall be prepared for instantiating an ODU as ExpectedEquipment in the next step.
-
-
 
 #### ActualEquipment
 
@@ -127,6 +127,35 @@ A single ExpectedEquipment object shall be automatically instantiated by the dev
 As soon as an ExpectedEquipment object, which is representing an ODU, has been instantiated, the device shall automatically instantiate a LogicalTerminationPoint and a matching (including e.g. Capability information) technology specifically augmented LayerProtocol object.
 
 The LogicalTerminationPoint::_physicalPortReference attribute shall be automatically configured to associate the Equipment object with the LogicalTerminationPoint object and fill by UUID of related Equipment.
+
+#### Co-Channel-Profile
+
+coChannelProfile define groups of microwave radio interfaces, which are using the same frequency channel. Three types of groups could be modeled by coChannelProfile:
+
+* XPIC group
+* MIMO group
+* ALIC group
+
+Each of the group configured on devices should have dedicated instance of a profile with Profile::profileName==PROFILE_NAME_TYPE_CO_CHANNEL_PROFILE.
+logicalTerminationPointList store the information about associated to coChannelProfile LTPs [0..*]. It gives us possibility to indicate which LTPs is working together within the group.  
+
+# TO BE DISCUSSED
+(start)
+
+Additional solution proposal for problem described in: Possibility to distinguish type of physical equipment support. Please propagate it   - right now I don’t know where this should be included – in my opinion it will be based on decision.
+
+
+Problem with indication of type of physical equipment in my opinion could be solved in different way – below option which came to my mind:
+
+* On Equipment object add new parameter : for example equipment-kind which will have define values from list: Subrack, Board or Module, Small_Factor_Pluggable, Fixed_Port, Outdoor_Unit  (or we can use some existing dictionary – but I don’t know which could be ok for this).
+
+* Extend EQUIPMENT_CATEGORY identity list : add EQUIPMENT_CATEGORY_OUTDOOR_UNIT, EQUIPMENT_CATEGORY_FIXED_PORT, EQUIPMENT_CATEGORY_BOARD. This information is stored in actual/expectedEquipment::structure.category and it could be used to solve described problem.
+
+* Change manufacturedThing::equipmentType.typeName from string to identity (enum in UML) with defined values : Subrack, Board or Module, Small_Factor_Pluggable, Fixed_Port, Outdoor_Unit  
+
+My intention is not define big list of possible type of equipment but only define most generic option which will be accepted and give enough information to user about which kind of equipment they have.
+
+(end) 
 
 ## Usage
 
