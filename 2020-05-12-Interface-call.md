@@ -12,13 +12,6 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 If possible, please send questions in advance.
 
-By Leo:
-- inconsidency EthContainer - Restconf to ODL vs NetConf to Device
-- Proposal requested by RestConf example for EthContainer 
->> Alex and Leo - 
->> By Roberto: Validator and Postmen are available by Git hub. 
->> closed???
-
 ***
 
 ## Proposal to align modeling of AirEquipment with WireEquipment [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/xUikKrOuF8k)
@@ -36,7 +29,12 @@ The mandatory parameters and independent of remote creation via SDN-Controller o
 
 Based on these 4 parameters the different LTP::ConditionalPackages::Capabilities must be derived.
 
-How the data for such mapping is known by device software is device specific. as capabilities are dependent on device software impelentations, it most cases a device software upgrade is required when a new ExpectedEquipment version was designed. 
+How the data for such mapping is known by device software is device specific. as capabilities are dependent on device software implentations, it most cases a device software upgrade is required when a new ExpectedEquipment version was designed. 
+
+Discussion about the need to know the expectedFirmware to create LTPs and its capabilities.
+Proposal: include the expectedFirmware intormation to the EquipmentType::version.
+
+
 
 ## Proposal to replace maxQueueDepth by availableQueueDepthList [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/40qUn2_NXTw)
 
