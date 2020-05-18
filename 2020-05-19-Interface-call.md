@@ -16,28 +16,21 @@ If possible, please send questions in advance.
 
 ## Proposal to align modeling of AirEquipment with WireEquipment [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/xUikKrOuF8k)
 
-**AI: all** Please review and comment until tomorrow for ONF 5G-xHaul: [link](https://github.com/openBackhaul/core/wiki/equipment-model-alignment)
+Info: Word Document under develop can be found here: 
 
-### creation of ExpectedEquipment objects.
+* https://github.com/openBackhaul/equipment/tree/tsp
+* first feedback was given by Pawel ;)
+* Please review the document,
 
-The mandatory parameters and independent of remote creation via SDN-Controller or device internal creation due to Plug'n'Play - to create an ExpectedEquipment instance are:
+  * prepare for asking questions during next week’s meetings and
+  * provide your feedback as comments and amendments in a copy of the document until latest 27th of May.
 
-* ManufacturerProperties::manufacturerIdentifier
-* ManufacturerProperties::manufacturerName
-* EquipmentType::partTypeIdentifier
-* EquipmentType::version (needed only if not already part of partTypeIdentifier)
+Question: Shall the previous wiki be deleted?
 
-Based on these 4 parameters the different LTP::ConditionalPackages::Capabilities must be derived.
-
-How the data for such mapping is known by device software is device specific. as capabilities are dependent on device software implentations, it most cases a device software upgrade is required when a new ExpectedEquipment version was designed. 
-
-Discussion about the need to know the expectedFirmware to create LTPs and its capabilities.
-Proposal: include the expectedFirmware intormation to the EquipmentType::version.
-
+- https://github.com/openBackhaul/core/wiki/equipment-model-alignment
 
 
 ## Proposal to replace maxQueueDepth by availableQueueDepthList [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/40qUn2_NXTw)
-
 
 ### Further information:
 
