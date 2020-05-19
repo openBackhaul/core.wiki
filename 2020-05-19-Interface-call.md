@@ -12,7 +12,14 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 If possible, please send questions in advance.
 
+prio: combo-port vs transmitter equipment
+continue with equipment
+
+INFO: no call on 2020-05-21.
+
 ***
+## ComboPort
+
 
 ## Proposal to align modeling of AirEquipment with WireEquipment [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/xUikKrOuF8k)
 
@@ -25,10 +32,27 @@ Info: Word Document under develop can be found here:
   * prepare for asking questions during next week’s meetings and
   * provide your feedback as comments and amendments in a copy of the document until latest 27th of May.
 
-Question: Shall the previous wiki be deleted?
+### ExpectedEquipment
 
-- https://github.com/openBackhaul/core/wiki/equipment-model-alignment
+How does the planning tool know about it?
 
+- Data must be "somehow" given to the planning tool: offline, catalog, ...
+
+- different types of SFP
+-- Ethernet
+-- Synch
+
+--- How does DeviceSoftware know which SFP type is meant?
+
+>> The document will be updated/ a comment will be added.  
+
+- "Version" field is optional for remote creation of ExpectedEquipment.
+
+### Section "Sequence"
+
+* ExpectedEquipment
+* Profile (if needed but not existing) (exception co-channel-profile)
+* LTP
 
 ## Proposal to replace maxQueueDepth by availableQueueDepthList [link](https://groups.google.com/a/opennetworking.org/forum/#!topic/wireless-transport/40qUn2_NXTw)
 
@@ -49,6 +73,8 @@ In current device implementation we find 3 kinds of value ranges.
 ### Conclusion:
 
 **AI**: to software and hardware vendors to if proposed solution of the email is ok.
+
+goes for decision to 5g-xhaul 
 
 
 ***
