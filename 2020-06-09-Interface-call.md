@@ -12,21 +12,26 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 If possible, please send questions in advance.
 
-### Report by Thorsten
-
-- Postman is used of interface Validator
-
-- Team License is required and ordered ...
-
-### Report from Leo
-
-- PUT request could be fixed 
-
-- Candidate datastore is on its way
-
 ***
 
 ## Equipment topics
+
+### Fixed port model 
+
+* Ports which are not SFPs::=Equipment.
+
+* Typical Ethernet ports.
+
+* Connectors vs Equipment
+
+* LTP:PhysicalPortReference -> in case of Connector::=EthPort(RJ45) all Ports point to the same Equipment
+
+Idea:
+
+* RJ45 is represented as Connector
+
+
+=== Topics below not discussed ===
 
 ### plug'n'play (PnP) complexity for out-door-units (ODU)
 
