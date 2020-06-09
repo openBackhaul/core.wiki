@@ -1,0 +1,56 @@
+2020-05-26 | 03:00 EDT | **07:00 UTC** | 9:00 CEST | 10:00 EEST | 12:30 IST | 15:00 CST |
+
+Duration: 1h
+
+Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/j.php?MTID=madae79da623bad14311c12b975ac376f)
+
+# Agenda
+
+***
+
+## Questions of Mediator Development
+
+If possible, please send questions in advance.
+
+### Report by Thorsten
+
+- Postman is used of interface Validator
+
+- Team License is required and ordered ...
+
+### Report from Leo
+
+- PUT request could be fixed 
+
+- Candidate datastore is on its way
+
+***
+
+## Equipment topics
+
+### plug'n'play (PnP) complexity for out-door-units (ODU)
+
+- PnP: first ODU plugged -> 1+0 and its LTP creation
+
+- PnP: second ODU plugged -> next 1+0 is configured and its LTP are created
+
+- 2+0 is only possible by "plan-build-run" processes (or pre-configuration)
+
+### Plug'n'Play Ethernet Switch (SIAE feedback for TransmitterEquipment)
+
+- Use Case: Ethernet Switch with 4 interfaces (SFPs) is plugged
+
+- Result: Equipment, FD, FC, LTPs (EthernetContainer, PureEthernetStructure, MacInterfaces, ...) are created by PnP process (may be more :) ).
+
+- There are ObjectCreation notifications expected (if subscription exists)
+
+## Further discussion needed for notification handling
+
+- two mediator implementations
+
+  - no data stores at all even not in memory, only 
+ 
+
+
+
+ 
