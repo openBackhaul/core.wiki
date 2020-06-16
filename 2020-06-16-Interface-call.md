@@ -12,6 +12,10 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 If possible, please send questions in advance.
 
+TSP status report by Andreas: 
+- SDN running in life network - 2 links running as read-only
+- checking management load to check DCN load.
+
 ***
 
 ## Equipment topics
@@ -28,7 +32,10 @@ If possible, please send questions in advance.
 
 Idea:
 
-* RJ45 is represented as Connector
+* RJ45 is represented as Connector instead of Equipment
+
+-- The difference is
+--- creation of ExpectedEquipment per Connector vs creation of Connector based on "parent" ExpectedEquipment.
 
 
 === Topics below not discussed ===
