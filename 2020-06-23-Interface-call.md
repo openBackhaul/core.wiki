@@ -6,15 +6,21 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
+for next week RMON (Andreas)
+
 ***
 
 ## Questions of Mediator Development
 
 If possible, please send questions in advance.
 
-TSP status report by Andreas: 
-- SDN running in life network - 2 links running as read-only
-- checking management load to check DCN load.
+- Improvement raised by Leo and immediately addressed. 
+
+- General Problem in yang 'must' statements (see 'https://github.com/openBackhaul/ethernetContainer/issues/32')
+-- UML-to-yang tool updates
+-- Prathiba and Alex are going to verify the result in yang in preparation once UML is updated. 
+-- no new YANG modules just for issue 32 - new YANG modules will be delivered together with UML updates.
+
 
 ***
 
@@ -36,6 +42,10 @@ Idea:
 
 -- The difference is
 --- creation of ExpectedEquipment per Connector vs creation of Connector based on "parent" ExpectedEquipment.
+
+Thorsten guides to updates of the document based on review comments.
+
+- online update of the an 'equipment mismatch' between expected and actual equipment.
 
 
 === Topics below not discussed ===
