@@ -3,6 +3,7 @@ Welcome to the OpenBackhaul wiki!
 Table of Content
 
 * Meeting Minutes
+  * [2020-06-23](https://github.com/openBackhaul/core/wiki/2020-06-23-Interface-call) 
   * [2020-06-16](https://github.com/openBackhaul/core/wiki/2020-06-16-Interface-call) 
   * [2020-06-09](https://github.com/openBackhaul/core/wiki/2020-06-09-Interface-call) 
   * [2020-06-02](https://github.com/openBackhaul/core/wiki/2020-06-02-Interface-call) 
