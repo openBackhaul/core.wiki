@@ -8,6 +8,50 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 ***
 
+## TransmitterEquipment is out for review since 2 weeks
+
+-- Target: Agreement should be reached for tomorrows ONF-5G-xHaul
+
+@Roberto:
+
+**1. related to Page 4 - item 8**
+
+PhysicalPortReference and accessPortConnecttor
+
+Q: Is a new core-model.yang needed?
+
+A: No, a new augmentation yang for the CoreModel is needed. 
+
+**2. LTP creation**
+
+Process under question: 
+
+1st switch (FD) then LTPs(ethernet-container) are created. EthernetContainer are not associated to lower layers.
+
+2nd when expected equipment is created then the LTP server/client are created and the air-interface-LTPs
+
+Proposal: LTP EthernetContainer creation only created together structure and air-interface - meaning together after expected equipment.
+
+Potential issue: new uuids for EthernetContainer when new expected equipment is associated to ethernet-container
+
+No - not an issue - the EthernetContainer looks the same as before, because of sync between device and mediator
+
+Next potential issue: the connection is lost, because the EthernetContainer is temporarily lost. 
+
+>> will be addressed in implementation specific calls. It should be avoided to created complex mediators.
+
+**3. Profile on page 5**
+
+Q: Is a default WRED profile created by the mediator SW, based on configuration of the device read by the mediator.
+
+A: needed for model consistencies (no pointers to NULL).
+
+Conclusion: yes, default profile! Exception: Co-Channel-Profile - a note should be added to address this exception.
+
+
+### Continue with key/uuid handling for as started last week
+
+
 ## Questions of Mediator Development
 
 By Felix
