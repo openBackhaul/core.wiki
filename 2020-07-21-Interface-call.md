@@ -8,7 +8,8 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 ## RMON Counters
 
-
+- Status vs. History
+-- proposal to follow the RMON [RFC2819](https://tools.ietf.org/html/rfc2819)
 
 
 
