@@ -6,6 +6,22 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
+## Admin
+
+Calls will continue during European vacation seasons, focus on discussion, decisions most probably later. 
+
+## VLAN (per vlan-id per if-port???)
+
+Target for a VLAN-YANG-PAC soon.
+
+First minimal functions, more functions be added to along the way.
+
+
+
+
+# Backlog
+
+
 ## RMON Counters
 
 - Status vs. History
@@ -14,7 +30,6 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 ***
 
-# Backlog
 
 
 Subjects to be discussed next:
