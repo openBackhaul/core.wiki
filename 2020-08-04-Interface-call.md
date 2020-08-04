@@ -6,21 +6,18 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
-## Admin
+## Feedback regarding VLAN
 
-Calls will continue during European vacation seasons, focus on discussion, decisions most probably later. 
+- minor issues addressed in git issues -> fix will be available even today as "yang.2"
+
+
+# Backlog
 
 ## VLAN (per vlan-id per if-port???)
 
 Target for a VLAN-YANG-PAC soon.
 
 First minimal functions, more functions be added to along the way.
-
-
-
-
-# Backlog
-
 
 ## RMON Counters
 
