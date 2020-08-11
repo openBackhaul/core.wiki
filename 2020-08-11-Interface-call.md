@@ -8,12 +8,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 ## VLAN
 
-
-## RMON
-
-
-## Notification
-
+Please see issues in VLAN.
 
 ## How to set the "externalLabel"?
 
@@ -21,6 +16,17 @@ Please see the contribution by Alex.
 https://wiki.opennetworking.org/display/OTCC/2020-08-05+5G-xHaul+Meeting+notes
 
 Search for "SET externalLabel in ControlConstruct"
+
+## Notification
+
+notification streams should be tested.
+Alex will give a notification trigger sample. 
+
+## RMON
+
+
+
+
 
 # Backlog
 
