@@ -6,11 +6,14 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
-- excel file for VLAN and MAC
-  - low vlan-id
-  - high vlan-id
-- Notification handling for Apps northbound of the SDN-Controller
-  - reading from centralized database
-  - forwarded via WebSockets
-  - added to a message bus
-  AI: provide info to Pawel
+- current issues 
+
+- Firmware 
+
+- License
+
+- Websocket
+
+Subscription of websocket notification
+- ws://<controller-ip>:8181/websocket
+- {"data":"scopes","scopes":["ObjectCreationNotification","ObjectDeletionNotification","AttributeValueChangedNotification","ProblemNotification"]}
