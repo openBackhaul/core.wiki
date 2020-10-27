@@ -8,13 +8,19 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/join/andr
 
 - Current issues 
 
-
-
-
+none
 
 - Firmware 
 
+[See working document](https://wiki.opennetworking.org/download/attachments/265093121/200928-TEF-working-document-FirmwareModeling.pptx?api=v2)
+
+Working assumption:
+- Firmware points to equipment
+- Model should be challenged against use cases
+AI: use cases and operational task to be listed
+
 - License
+First into into the topic, to be continued
 
 - Websocket
 
