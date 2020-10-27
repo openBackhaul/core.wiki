@@ -2,11 +2,15 @@
 
 Duration: 1h
 
-Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/j.php?MTID=madae79da623bad14311c12b975ac376f)
+Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/join/andreas.lattoch.external)
 
 # Agenda
 
-- current issues 
+- Current issues 
+
+
+
+
 
 - Firmware 
 
