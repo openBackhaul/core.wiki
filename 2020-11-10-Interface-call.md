@@ -12,7 +12,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/join/andr
 
 If the Basekey of the microwave element contains either 25 or 27 as network element type (4th and 5th digit of the basekey)
 
-	mountname = 9 digit Device Planning Name
+        mountname = 9 digit Device Planning Name
 
 If the Basekey of the microwave element contains 55 as network element type (4th and 5th digit of the basekey)
 
