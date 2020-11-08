@@ -2,6 +2,7 @@ Welcome to the OpenBackhaul wiki!
 
 Table of Content
 
+* [Summary of issues](https://github.com/openBackhaul/core/wiki/summary-of-issues) 
 * Meeting Minutes
   * [2020-10-27](https://github.com/openBackhaul/core/wiki/2020-10-27-Interface-call) 
   * [2020-09-08](https://github.com/openBackhaul/core/wiki/2020-09-08-Interface-call) 
