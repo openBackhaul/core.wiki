@@ -3,7 +3,7 @@ List of "open" issues across openBackhaul.
 
 | Repo | Issue | Status  |
 |------|-------|---------|
-| Core | [ #1](https://github.com/openBackhaul/core/issues/1)   | ? |
+| [Core](https://github.com/openBackhaul/core/issues) | [ #1](https://github.com/openBackhaul/core/issues/1)   | ? |
 | Core | [ #8](https://github.com/openBackhaul/core/issues/8)   | ? |
 | Core | [ #9](https://github.com/openBackhaul/core/issues/9)   | ? |
 | Core | [#10](https://github.com/openBackhaul/core/issues/10)  | ? |
