@@ -6,3 +6,34 @@ List of "open" issues across openBackhaul.
 * [AirLink](https://github.com/openBackhaul/airLink/issues) 
 * [AirFc](https://github.com/openBackhaul/airFc/issues)
 * [EthernetContainer](https://github.com/openBackhaul/ethernetContainer/issues)
+* [EthernetContainer FD](https://github.com/openBackhaul/ethernetContainerFd/issues)
+* [EthernetContainer Link](https://github.com/openBackhaul/ethernetContainerLink/issues)
+* [EthernetContainer FC](https://github.com/openBackhaul/ethernetContainerFc/issues)
+* [Hybrid MW Structure](https://github.com/openBackhaul/hybridMwStructure/issues)
+* [Pure-Ethernet Structure](https://github.com/openBackhaul/pureEthernetStructure/issues)
+* [IP Interface](https://github.com/openBackhaul/ipInterface/issues)
+* [MAC Interface](https://github.com/openBackhaul/macInterface/issues)
+* [MAC FD](https://github.com/openBackhaul/macFd/issues)
+* [TDM Container](https://github.com/openBackhaul/tdmContainer/issues)
+* [TDM Container FD](https://github.com/openBackhaul/tdmContainerFd/issues)
+* [TDM Container FC](https://github.com/openBackhaul/tdmContainerFc/issues)
+* [VLAN Interface](https://github.com/openBackhaul/vlanInterface/issues)
+* [VLAN Link](https://github.com/openBackhaul/vlanLink/issues)
+* [VLNA Fc](https://github.com/openBackhaul/vlanFc/issues)
+* [Wire Internface](https://github.com/openBackhaul/wireInterface/issues)
+* [Wire Link](https://github.com/openBackhaul/wireLink/issues)
+* [Wire FC](https://github.com/openBackhaul/wireFc/issues)
+* [Co-Channel Profile](https://github.com/openBackhaul/coChannelProfile/issues)
+* [Layer3 VPN Profile](https://github.com/openBackhaul/l3vpnProfile/issues)
+* [QoS Profile](https://github.com/openBackhaul/qosProfile/issues)
+* [LTP Augment](https://github.com/openBackhaul/ltpAugment/issues)
+* [Equipment](https://github.com/openBackhaul/equipment/issues)
+
+
+
+
+
+
+
+
+
