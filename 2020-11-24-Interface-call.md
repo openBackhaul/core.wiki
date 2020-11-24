@@ -2,7 +2,7 @@
 
 Duration: 1h
 
-Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/join/andreas.lattoch.external)
+Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/j.php?MTID=m0c9a6052fcd749469b170ea6647e6f54)
 
 # Agenda
 
