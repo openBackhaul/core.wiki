@@ -1,4 +1,4 @@
-2020-11-24 | 03:00 EST | **08:00 UTC** | 9:00 CET | 10:00 EST | 13:30 IST | 16:00 CST |
+2020-12-10 | 03:00 EST | **08:00 UTC** | 9:00 CET | 10:00 EST | 13:30 IST | 16:00 CST |
 
 Duration: 1h
 
@@ -8,17 +8,26 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 - Current issues
 
--- INFO: In LAB and after new mountpoint names and mediator-IP/Port agreements the new AAA configuration is under test on "pre-test"
-         Once it is successful it will be later adopted on "primary".
+-- INFO: ResTConf fields to NetConf Subtree filtering now in TEF Lab available:
+         https://wiki.onap.org/display/DW/RestConf+RFC8040+fields-filtering+to+NetConf+Subtree+filtering 
+
+         confirmed by Wipro with the following Limitation: (Note: issue unterstood - but requires involvement of the ODL community)
+
+         filtering for leaf-list is not working
+         leaf-lists are also client-ltps and server-ltps
+
+         Workaround - iterate over LTP by requesting all LTPs config data
+
+
+         AI: Equipment examples > to be continued next 2020-12-07
+
+        
+
 
 - Firmware 
 
-Continue with the feed back by vendors...
-
-Questions:
-- how to activate the new SW?
--- proposal: a trigger on Firmware object class for activation
-- is a reboot trigger required/beneficial on control-construct/equipment
+Detailed introduction into firmware model and its parameters.
+(Add link to presentation)
 
 - License
 First into into the topic, to be continued
