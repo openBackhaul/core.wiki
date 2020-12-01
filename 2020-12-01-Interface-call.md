@@ -8,22 +8,22 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 - Current issues
 
--- INFO: ResTConf fields to NetConf Subtree filtering now in TEF Lab available:
-         https://wiki.onap.org/display/DW/RestConf+RFC8040+fields-filtering+to+NetConf+Subtree+filtering 
+-- INFO: 
 
-         confirmed by Wipro with the following Limitation: (Note: issue unterstood - but requires involvement of the ODL community)
+ResTConf fields to NetConf Subtree filtering now in TEF Lab available:
 
-         filtering for leaf-list is not working
-         leaf-lists are also client-ltps and server-ltps
+https://wiki.onap.org/display/DW/RestConf+RFC8040+fields-filtering+to+NetConf+Subtree+filtering 
 
-         Workaround - iterate over LTP by requesting all LTPs config data
+Confirmed by Wipro with the following **limitation**: (Note: issue understood - but requires involvement of the ODL community)
 
+Filtering for leaf-list is not working
+leaf-lists are also client-ltps and server-ltps
 
-         AI: Equipment examples > to be continued next 2020-12-07
+Workaround - iterate over LTP by requesting all LTPs config data
+
+AI: Equipment examples > to be continued next 2020-12-07
 
         
-
-
 - Firmware 
 
 Detailed introduction into firmware model and its parameters.
