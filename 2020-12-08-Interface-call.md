@@ -8,6 +8,8 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 - Current issues
 
+Question: creation of a repo for the controller.
+
 - Firmware 
 
 Continue with the feed back by vendors...
