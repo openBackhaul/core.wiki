@@ -6,6 +6,12 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
+- INFO
+-- Some priority to VLAN configuration including FC creation.
+
+- FC-VLAN creation
+-- PAC specific RPC due to specifc input parameters (VLAN-ID)
+
 - Current issues
 
 - Firmware 
