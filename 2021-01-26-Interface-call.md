@@ -7,13 +7,18 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 # Agenda
 
 - INFO
--- Some priority to VLAN configuration including FC creation.
+  by Prathiba
+-- CoreModel UML2YANG 
+--- expected changes
+---- YANG "must" statement for type "leafref"
+---- RPC and its generation from UML to YANG
+
 
 - FC-VLAN creation
--- PAC specific RPC due to specifc input parameters (VLAN-ID)
+-- PAC specific RPC due to specific input parameters (VLAN-ID)
 
 - Current issues
-
+-- none
 - Firmware 
 
 Continue with the feed back by vendors...
