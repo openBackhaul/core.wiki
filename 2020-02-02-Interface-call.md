@@ -7,27 +7,12 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 # Agenda
 
 - INFO
-  by Prathiba
--- CoreModel UML2YANG 
---- expected changes
----- YANG "must" statement for type "leafref"
----- RPC and its generation from UML to YANG
+from Alex
+- just for information - RPCs are addressing the "running" datastore - the typically NetConf features like "validate" and "commit" are not avaialble.
 
+from Prathiba
+- "must" statement
 
 - FC-VLAN creation
 -- PAC specific RPC due to specific input parameters (VLAN-ID)
-
-- Current issues
--- none
-- Firmware 
-
-Continue with the feed back by vendors...
-
-Questions:
-- how to activate the new SW?
--- proposal: a trigger on Firmware object class for activation
-- is a reboot trigger required/beneficial on control-construct/equipment
-
-- License
-First into into the topic, to be continued
-
+--- early feedback - could be implemented
