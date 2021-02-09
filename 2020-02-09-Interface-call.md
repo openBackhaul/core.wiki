@@ -7,13 +7,21 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 # Agenda
 
 - INFO
+
 -- How to control the mediators?
+
 --- Management interface for Mediators?
+
 ---- kubernetes/helm vs NetConf
+
 ------ instantiation with helm
+
 ------ health check with RestConf/NetConf 
+
 ---- current challenges - different mediator configurations
+
 ----- mapping required from planning to the different vendors mediator configuration
+
 ------ CSV files preferred for now
 
 
