@@ -7,12 +7,14 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 # Agenda
 
 - INFO
-from Alex
-- just for information - RPCs are addressing the "running" datastore - the typically NetConf features like "validate" and "commit" are not avaialble.
+-- How to control the mediators?
+--- Management interface for Mediators?
+---- kubernetes/helm vs NetConf
+------ instantiation with helm
+------ health check with RestConf/NetConf 
+---- current challenges - different mediator configurations
+----- mapping required from planning to the different vendors mediator configuration
+------ CSV files preferred for now
 
-from Prathiba
-- "must" statement
 
-- FC-VLAN creation
--- PAC specific RPC due to specific input parameters (VLAN-ID)
---- early feedback - could be implemented
+
