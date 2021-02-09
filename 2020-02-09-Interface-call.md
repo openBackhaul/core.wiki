@@ -25,4 +25,8 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 ------ CSV files preferred for now
 
 
+- Discussion 
 
+-- Firmware
+
+--- Associations to Equipment
