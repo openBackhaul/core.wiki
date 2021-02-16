@@ -7,6 +7,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 # Agenda
 
 - INFO
+-- implementation for RPCs (VLAN creation, FC-Port-Creation) possible based on existing yang
 
 - Firmware 
 
