@@ -11,6 +11,14 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 - Firmware 
 
+-- Notifications required?
+--- object deletion, object creation, status change, download/upload process (started, inProgess x%, finished)
+
+-- RPCs
+--- process
+---- download, activation, activation with confirmation
+
+
 Questions:
 - How to activate the new SW?
 -- proposal: a trigger on Firmware object class for activation
