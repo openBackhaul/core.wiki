@@ -6,7 +6,10 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
-- INFO
+- Mediator: Defintion and terms
+-- MediatorVM -> MediatorHost - after discussion we keep the term MediatorVM
+-- MediatorManager -> MediatorAgent
+-- MediatorOrchestrator -> an App on OSS layer to configure and instantiate MediatorInstances 
 
 - Firmware 
 
