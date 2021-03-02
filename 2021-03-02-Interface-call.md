@@ -10,7 +10,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 -- administrative state vs operational state - or is-on-attribute vs its state
 
---- NMDA [RFC8342](https://tools.ietf.org/html/rfc8342) -> just for NetConf ([RFC8526](https://tools.ietf.org/html/rfc8526) and RestConf ([RFC8527](https://tools.ietf.org/html/rfc8527)
+--- NMDA [RFC8342](https://tools.ietf.org/html/rfc8342) -> just for NetConf ([RFC8526](https://tools.ietf.org/html/rfc8526)) and RestConf ([RFC8527](https://tools.ietf.org/html/rfc8527))
 
 
 # Agenda
