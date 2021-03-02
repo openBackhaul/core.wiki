@@ -15,21 +15,15 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
-
 - Firmware 
 
--- Notifications required?
---- object deletion, object creation, status change, download/upload process (started, inProgess x%, finished)
+-- Firmware: inherit from global-class or local-class
 
--- RPCs
---- process
----- download, activation, activation with confirmation
+Local-class is sufficient.
 
 
-Questions:
-- How to activate the new SW?
--- proposal: a trigger on Firmware object class for activation
-- is a reboot trigger required/beneficial on control-construct/equipment
+
+
 
 - License
 First into into the topic, to be continued
