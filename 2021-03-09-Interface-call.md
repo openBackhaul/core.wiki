@@ -14,5 +14,5 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
-- AirInterface open issues
+- AirInterface open issues: https://github.com/openBackhaul/airInterface/issues
 
