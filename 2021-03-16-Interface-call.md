@@ -8,7 +8,10 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 - Firmware uml and yang published: https://github.com/openBackhaul/firmware/tree/tsp
 
-- to be agreed tomorrow
+-- Feedback
+
+--- several changes lead to a defer of the agreement by one week
+
 
 # Questions
 
