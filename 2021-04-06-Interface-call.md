@@ -14,29 +14,10 @@ Tomorrow, ONF 5G-xHaul will approve AirInterface issue: [#37](https://github.com
 
 - API-Protocol to Mediator Instance Manager
 
--- Would be NETCONF and option? - just a question - to be discussed also later
+->  Would be NETCONF and option? - just a question - to be discussed also later
 
 ## Topics
 
 - AirInterface open issues: https://github.com/openBackhaul/airInterface/issues
 
--- proposals were made
-
--- expectations: new airInterface UML - yang
-
--- backward compatibility issues expected -> alignment between all parties. 
-
--- NMDA?
-
---- NMDA support requires(?) extensions for NETCONF and RESTCONF.
-
---- addresses issue between config-data and operational-data
-
---- storage concept very much NETCONF specific
-
-References for NMDA: 
-- https://tools.ietf.org/html/rfc8342
-- https://datatracker.ietf.org/doc/rfc8526/
-- https://datatracker.ietf.org/doc/rfc8527/
-
-
+- NMDA and its alternatives
