@@ -16,5 +16,5 @@ Please note that such link is use from now on for all future ONF-5G-xHaul meetin
 
 ## Topics
 
-- NMDA and its alternatives
+- EthernetContainer Issues: 16, 17, 19, 20, 21, 22, 24, 25 to be prepared for closing
 
