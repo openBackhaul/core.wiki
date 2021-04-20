@@ -11,6 +11,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 In tomorrows ONF-5G-xHaul meeting the following issue are on the agenda:
 
 - EthernetContainer Issues: 16, 17, 19, 20, 21, 22, 24, 25 to be prepared for closing
+- frimware: 3, 4, 5
 
 ## Topics:
 
