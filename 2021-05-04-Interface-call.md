@@ -6,7 +6,26 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
-## Info: 
+## INFO 
 
-## Topics:
+https support
+
+## AirInterface
+
+### Findings by applications
+
+by Axel
+
+Modulation Schema
+
+Compare active running and configured modulation schema
+
+More details preferred such as code-rate, symbol-rate-reduction-factor, actual-channel-bandwidth
+
+### Feedback from vendors for parameters
+
+
+
+
+
 
