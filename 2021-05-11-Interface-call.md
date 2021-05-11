@@ -8,23 +8,21 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 ## INFO 
 
-https support
+https support in production and lab - all app developers are ask to update their URLs accordantly the port is 8443
 
 ## AirInterface
 
-### Findings by applications
+### clearingThresholdCrossAlarmsIsOn to be replaced by RPC
 
-by Axel
+Issue [50](https://github.com/openBackhaul/airInterface/issues/50)
 
-Modulation Schema
+-> closed
 
-Compare active running and configured modulation schema
+### interfaceStatus, PowerIsUp, LinkIsUp, OperationalState and AdministrativeState at the LTP
 
-More details preferred such as code-rate, symbol-rate-reduction-factor, actual-channel-bandwidth
+Issue [46](https://github.com/openBackhaul/airInterface/issues/46)
 
-### Feedback from vendors for parameters
-
-
+Finding: hardware operationState=disabled but LTP:operationState=enabled.
 
 
 
