@@ -6,6 +6,51 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
-OpenApiSpecification of the interface of the MediatorInstanceManager 
+## Synchronization model
 
-See releated EMail from Thorsten - 2021-05-17
+- doc as provided is ok
+
+- doc covers the TEF requirements
+
+- request to mark and prioritize the attributes directly in GenDoc
+
+- type of port available on this device SFP or fix port - synch port to equipment port (physicals port)
+
+- roadmap by vendors could be one of the next steps
+
+- on the agenda for next week
+
+## Mediator Instance Manager API
+
+- feedback given later
+
+- info by Thorsten for app data
+
+  - shared app database 
+
+  - application specific data on folder
+
+  - internal data structure
+
+  - init data in a file
+
+
+Function of the Mediator Instance Manager
+
+- Create/delete Mediator Instances
+
+- Give all running Mediator Instance and it status
+
+- Mapping from NETCONF end-point to device-end point(s)
+
+- further discussion required
+
+## generic Response code
+
+- https response code in case of wrong messages
+
+- in case the REST client sends data which is violating the API definition, it is expected that the server response with 400 (Bad Request) to indicate the wrong data send by the client which must not be processed by the REST server. 
+
+## EthernetContainer issues
+
+- #28
