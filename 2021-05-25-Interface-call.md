@@ -53,4 +53,16 @@ Function of the Mediator Instance Manager
 
 ## EthernetContainer issues
 
-- #28
+- #28 - leafref -> will come with MUST statement - no issue, because leafref will not be used in this case.
+
+- [#41](https://github.com/openBackhaul/ethernetContainer/issues/41)
+
+Issue could be closed without further actions
+
+should be closed - meaning it was never raised.
+
+
+
+
+
+
