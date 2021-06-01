@@ -38,11 +38,17 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
   - Alex prepared a first step
 
+  - basically all is required - just 1PpsPlusTod_Pac and transparent clock are not needed by TEF and a few couple of attributes.
+
+  - Proposal to implement/use model as is, because it meets the needs of TEF. "non required" attributes should be not validated. 
 
 ## EthernetContainer issues
 
+- [42](https://github.com/openBackhaul/ethernetContainer/issues/42)
 
+  - similar issue already decided for other interfaces (air-interface)
 
+  - Proposal made - to be decided in ONF 5G-xHaul call on 2021-06-16
 
 
 
