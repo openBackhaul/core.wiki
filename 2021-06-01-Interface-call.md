@@ -6,6 +6,12 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
+## Are the any open issues/question related to current implementation?
+
+## Info
+
+- for latest RMON spreadsheet, please see: https://github.com/openBackhaul/ethernetContainer/issues/45
+
 ## Synchronization model
 
 - request to mark and prioritize the attributes directly in GenDoc
