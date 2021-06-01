@@ -6,23 +6,38 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
-## Are the any open issues/question related to current implementation?
-
 ## Info
 
-- for latest RMON spreadsheet, please see: https://github.com/openBackhaul/ethernetContainer/issues/45
+- calls 
+
+  - Thursday this week is canceled due to a holiday in south of Germany
+
+  - Tuesday next week to be discussed - Thorsten and Martin are not available
+
+    - Topic: RMON and movement from MAC to ETH
+
+    - Thorsten needs to open the bridge
+
+    - for latest RMON spreadsheet, please see: https://github.com/openBackhaul/ethernetContainer/issues/45
+
+- public holiday tomorrow in Italy
+
+## Are the any open issues/question related to current implementation?
+
+- currently none
+
+- update from Thorsten about **Mediator Instance Manager**
+
+  - TEF internal discussions about app deployment with file based configurations of the apps (load file)
+
+  - template for app configuration
 
 ## Synchronization model
 
 - request to mark and prioritize the attributes directly in GenDoc
 
-- type of port available on this device SFP or fix port - synch port to equipment port (physicals port)
+  - Alex prepared a first step
 
-- roadmap by vendors could be one of the next steps
-
-- on the agenda for next week
-
-## Mediator Instance Manager API
 
 ## EthernetContainer issues
 
