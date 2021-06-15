@@ -8,16 +8,17 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 ## Info
 
-
-## RMON
-
+Question to the vendors - are there some now findings by mediator implementations to be discussed?
 
 ## Synchronization model
 
+Checks by vendors
 
-## EthernetContainer issues
+- model inconsistencies found
 
+- to be addressed 
 
+## RMON
 
-
+Please see issues listed in [excel](https://wiki.opennetworking.org/download/attachments/265093121/Proposed_Changes_on_PM_Data_for_Ethernet_and_Mac_If_1562021.xlsx?api=v2)
 
