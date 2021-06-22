@@ -10,6 +10,11 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Question to the vendors - are there some now findings by mediator implementations to be discussed?
 
+## RMON
+
+Please see issues listed in [excel](https://wiki.opennetworking.org/download/attachments/265093121/Proposed_Changes_on_PM_Data_for_Ethernet_and_Mac_If_1562021.xlsx?api=v2)
+
+
 ## Synchronization model
 
 Checks by vendors
@@ -52,8 +57,4 @@ Kam
 
 Scheduler Profile
 Could you please double check the status of the discussion, which is described here https://github.com/openBackhaul/ethernetContainer/issues/40, against your devices?
-
-## RMON
-
-Please see issues listed in [excel](https://wiki.opennetworking.org/download/attachments/265093121/Proposed_Changes_on_PM_Data_for_Ethernet_and_Mac_If_1562021.xlsx?api=v2)
 
