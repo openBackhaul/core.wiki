@@ -10,10 +10,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Question to the vendors - are there some now findings by mediator implementations to be discussed?
 
-## RMON
-
-Please see issues listed in [excel](https://wiki.opennetworking.org/download/attachments/265093121/Proposed_Changes_on_PM_Data_for_Ethernet_and_Mac_If_1562021.xlsx?api=v2)
-
+TEF internal meeting - Thorsten reported about SDN - and Mediators - Mediator VM host 30 to 50 instances increased to 7000 instances. 
 
 ## Synchronization model
 
@@ -21,7 +18,17 @@ Checks by vendors
 
 - model inconsistencies found
 
-- to be addressed 
+- to be addressed
+
+
+Info by Alexander
+
+- feedback from vendors
+
+- data type and access info (rw/ro) issue reported
+
+- 
+ 
 
 Feedback form KAM (ITU-T)
 
@@ -52,6 +59,14 @@ August 4, September 1, September 29, and November 3. The time of these meetings 
 Regards,
 Kam
 ```
+
+Please see https://www.itu.int/ITU-T/workprog/wp_search.aspx?Q=14/15.
+
+
+## RMON
+
+Please see issues listed in [excel](https://wiki.opennetworking.org/download/attachments/265093121/Proposed_Changes_on_PM_Data_for_Ethernet_and_Mac_If_1562021.xlsx?api=v2)
+
 
 ## Ethernet Container
 
