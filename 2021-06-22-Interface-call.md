@@ -48,6 +48,10 @@ Regards,
 Kam
 ```
 
+## Ethernet Container
+
+Scheduler Profile
+Could you please double check the status of the discussion, which is described here https://github.com/openBackhaul/ethernetContainer/issues/40, against your devices?
 
 ## RMON
 
