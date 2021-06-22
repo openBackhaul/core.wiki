@@ -26,8 +26,6 @@ Info by Alexander
 - feedback from vendors
 
 - data type and access info (rw/ro) issue reported
-
-- 
  
 
 Feedback form KAM (ITU-T)
@@ -62,11 +60,21 @@ Kam
 
 Please see https://www.itu.int/ITU-T/workprog/wp_search.aspx?Q=14/15.
 
-
 ## RMON
 
 Please see issues listed in [excel](https://wiki.opennetworking.org/download/attachments/265093121/Proposed_Changes_on_PM_Data_for_Ethernet_and_Mac_If_1562021.xlsx?api=v2)
 
+Request for approval tomorrow. 
+
+## Policing Profile
+
+- feedback from Eduardo
+
+- first answer - seems promising
+
+- further investigation ongoing
+
+## 
 
 ## Ethernet Container
 
