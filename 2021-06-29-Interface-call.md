@@ -6,9 +6,17 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
-## Info
+## Q/A
 
-Question to the vendors - are there some now findings by mediator implementations to be discussed?
+Are there some now findings by mediator implementations to be discussed?
+
+## RMON
+
+Tomorrow we will Approve RMON related issues:
+
+https://wiki.opennetworking.org/download/attachments/265093121/Proposed_Changes_on_PM_Data_for_Ethernet_and_Mac_If_2362021.xlsx?api=v2
+
+The Issue #24 is issue #34.
 
 ## Requests to vendors from ONF-5G-xhaul call
 
