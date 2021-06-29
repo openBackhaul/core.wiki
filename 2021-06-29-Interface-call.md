@@ -1,4 +1,4 @@
-2021-06-22 | 03:00 EDT | **07:00 UTC** | 08:00 BST | 09:00 CEST | 10:00 EEST | 12:30 IST | 15:00 CST |
+2021-06-29 | 03:00 EDT | **07:00 UTC** | 08:00 BST | 09:00 CEST | 10:00 EEST | 12:30 IST | 15:00 CST |
 
 Duration: 1h
 
@@ -16,11 +16,30 @@ Tomorrow we will Approve RMON related issues:
 
 https://wiki.opennetworking.org/download/attachments/265093121/Proposed_Changes_on_PM_Data_for_Ethernet_and_Mac_If_2362021.xlsx?api=v2
 
-The Issue [MAC Interface #34](https://github.com/openBackhaul/macInterface/issues/34) is issue [MAC Interface #24](https://github.com/openBackhaul/macInterface/issues/24).
+The Issue [EthernetContainer #34](https://github.com/openBackhaul/ethernetContainer/issues/34) is replaced issue [MAC Interface #24](https://github.com/openBackhaul/macInterface/issues/24).
+
+
+## Issues to be approved tomorrow for EthernetContainer
+
+Issues to be decided on 30th of June:
+EthernetContainer: 33, 34, 35, 36, 43, 45
+
+
+## new attribute
+
+
 
 ## Requests to vendors from ONF-5G-xhaul call
 
 - https://github.com/openBackhaul/macInterface/issues/38
 
 - https://github.com/openBackhaul/macInterface/issues/26
+
+## Equipment #14
+
+-  vendor feedbeck
+
+## ETC #40 #44 
+
+
 
