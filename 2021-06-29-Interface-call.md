@@ -24,6 +24,15 @@ The Issue [EthernetContainer #34](https://github.com/openBackhaul/ethernetContai
 Issues to be decided on 30th of June:
 EthernetContainer: 33, 34, 35, 36, 43, 45
 
+@Martin: prepare Agenda of all issues for tomorrow.
+
+
+## Equipment #14
+
+-  vendor feedback
+
+END OF MEETING ;(
+
 
 ## new attribute
 
@@ -35,9 +44,6 @@ EthernetContainer: 33, 34, 35, 36, 43, 45
 
 - https://github.com/openBackhaul/macInterface/issues/26
 
-## Equipment #14
-
--  vendor feedbeck
 
 ## ETC #40 #44 
 
