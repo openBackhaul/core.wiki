@@ -16,7 +16,7 @@ Tomorrow we will Approve RMON related issues:
 
 https://wiki.opennetworking.org/download/attachments/265093121/Proposed_Changes_on_PM_Data_for_Ethernet_and_Mac_If_2362021.xlsx?api=v2
 
-The Issue #24 is issue #34.
+The Issue [MAC Interface #34](https://github.com/openBackhaul/macInterface/issues/34) is issue [MAC Interface #24](https://github.com/openBackhaul/macInterface/issues/24).
 
 ## Requests to vendors from ONF-5G-xhaul call
 
