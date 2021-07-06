@@ -65,11 +65,11 @@ Discussion about traffic
 
      - if there is no equipment protection - traffic over this card is affected -> still it is considered as hot-swappable = true (under the condition to the proposal above). 
 
+Please send proposals until Thursday for consolidation.
 
-
-
-
-
+from Thorsten Heinze to everyone:    10:05 AM
+.... 
+Potential traffic interruption on the interfaces supported by the component, which is being replaced, shall not matter to the value of the is-hot-swappable attribute.
 
 
 ## Requests to vendors from ONF-5G-xhaul call
