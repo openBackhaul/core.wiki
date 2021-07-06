@@ -14,38 +14,38 @@ Are there some now findings by mediator implementations to be discussed?
 
 Tomorrow we will Approve RMON related issues:
 
-https://wiki.opennetworking.org/download/attachments/265093121/Proposed_Changes_on_PM_Data_for_Ethernet_and_Mac_If_2362021.xlsx?api=v2
-
-The Issue [EthernetContainer #34](https://github.com/openBackhaul/ethernetContainer/issues/34) is replaced issue [MAC Interface #24](https://github.com/openBackhaul/macInterface/issues/24).
-
-
 ## Issues to be approved tomorrow for EthernetContainer
 
-Issues to be decided on 30th of June:
-EthernetContainer: 33, 34, 35, 36, 43, 45
+RMON - [EthernetContainer #45](https://github.com/openBackhaul/ethernetContainer/issues/45)
 
-@Martin: prepare Agenda of all issues for tomorrow.
+[MacInterface #36](https://github.com/openBackhaul/macInterface/issues/36)
 
+[MacInterface #37](https://github.com/openBackhaul/macInterface/issues/37)
+
+## What about other issues?
+
+https://github.com/openBackhaul/airInterface/issues/46
+
+https://github.com/openBackhaul/ethernetContainer/issues/44
+https://github.com/openBackhaul/ethernetContainer/issues/40
+https://github.com/openBackhaul/ethernetContainer/issues/39
+https://github.com/openBackhaul/hybridMwStructure/issues/23
+https://github.com/openBackhaul/hybridMwStructure/issues/21
+
+https://github.com/openBackhaul/ipInterface/issues
+
+https://github.com/openBackhaul/pureEthernetStructure/issues
+
+https://github.com/openBackhaul/tdmContainer/issues
+
+https://github.com/openBackhaul/wireInterface/issues
 
 ## Equipment #14
 
 -  vendor feedback
-
-END OF MEETING ;(
-
-
-## new attribute
-
-
 
 ## Requests to vendors from ONF-5G-xhaul call
 
 - https://github.com/openBackhaul/macInterface/issues/38
 
 - https://github.com/openBackhaul/macInterface/issues/26
-
-
-## ETC #40 #44 
-
-
-
