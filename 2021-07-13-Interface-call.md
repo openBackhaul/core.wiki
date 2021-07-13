@@ -52,6 +52,20 @@ none
 
 - can be closed, because references are used - and the diagram shows this "missing" as association.
 
+## IP interfaces
+
+- deferred - not in the lab
+
+## Pure Ethernet Structure
+
+### Issue 20
+
+- Please see [Pure Ethernet Structure #20](https://github.com/openBackhaul/pureEthernetStructure/issues/20)
+
+- reuse concept and solution of [AirInterface #40](https://github.com/openBackhaul/airInterface/issues/40)
+
+- in addition in the description the references to comma separated will be removed.
+
 
 END OF THE MEETING
 --
@@ -71,8 +85,6 @@ https://github.com/openBackhaul/airInterface/issues/46
 https://github.com/openBackhaul/ethernetContainer/issues/44
 https://github.com/openBackhaul/ethernetContainer/issues/40
 https://github.com/openBackhaul/ethernetContainer/issues/39
-
-https://github.com/openBackhaul/ipInterface/issues
 
 https://github.com/openBackhaul/pureEthernetStructure/issues
 
