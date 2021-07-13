@@ -10,7 +10,7 @@ List of "open" issues across openBackhaul.
 * [EthernetContainer FC](https://github.com/openBackhaul/ethernetContainerFc/issues)
 * [Hybrid MW Structure](https://github.com/openBackhaul/hybridMwStructure/issues)
 * [Pure-Ethernet Structure](https://github.com/openBackhaul/pureEthernetStructure/issues)
-* [IP Interface](https://github.com/openBackhaul/ipInterface/issues)
+* [IP Interface](https://github.com/openBackhaul/ipInterface/issues) - deferred for future use
 * [MAC Interface](https://github.com/openBackhaul/macInterface/issues)
 * [MAC FD](https://github.com/openBackhaul/macFd/issues)
 * [TDM Container](https://github.com/openBackhaul/tdmContainer/issues)
