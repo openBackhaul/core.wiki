@@ -10,48 +10,53 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator implementations to be discussed?
 
+Answer: no
+
 ## Issues to be approved tomorrow 
 
 none
-
-## Synchronization
-
-- [repo](https://github.com/openBackhaul/synchronization/tree/tsi) exists - issues can be created - first issue is created
-
-- Procedure
-
-  - UML to be corrected -> YANG to be created from this UML -> Implementation -> feedback updates -> ...
 
 ## Equipment issue
 
 - Equipment [#14](https://github.com/openBackhaul/equipment/issues/14)
 
-- control-construct::equipment::actual-equipment::is-hot-swappable
+- please see updates of the proposal as discussed 2021-07-08
 
-  - requirement
-  
-    - equipment can be changed without rebooting the device controller card - rest of the system remains functionable
+## Ethernet Container
 
-Proposal
+### Issue 44
 
-"The control-construct::equipment::actual-equipment::is-hot-swappable attribute shall be set on true, if the described equipment could be inserted or removed from the running system, without causing damage or any effects on the performance of other components of the system. The aforementioned characteristic shall not require any manual change on other components of the system.
-Note: Traffic interruption on the interfaces supported by the card that is being replaced, is still considered hot-swappable."
+- Please see [EthernetContainer #44](https://github.com/openBackhaul/ethernetContainer/issues/44)
 
-Discussion about traffic
+- values seams to be supported by some devices and beneficial to the be used by operators, however with less priority as such configurations are done in other devices like Routers.
 
-- Example: damage -> traffic is interrupted anyhow
+- ... for EthernetContainer - and potential VLAN
 
-- Example: there is still traffic on the to be changed equipment 
+### Issue 40
 
-     - no issue in case of equipment protection - traffic is not affected -> hot-swappable = true
+- Please see [EthernetContainer #40](https://github.com/openBackhaul/ethernetContainer/issues/40)
 
-     - if there is no equipment protection - traffic over this card is affected -> still it is considered as hot-swappable = true (under the condition to the proposal above). 
+- work needs to continue ...
 
-Please send proposals until Thursday for consolidation.
+## Hybrid MW Structure
 
-from Thorsten Heinze to everyone:    10:05 AM
-.... 
-Potential traffic interruption on the interfaces supported by the component, which is being replaced, shall not matter to the value of the is-hot-swappable attribute.
+### Issue 23
+
+- Please see [Hybrid MW Structure #23](https://github.com/openBackhaul/hybridMwStructure/issues/23)
+
+- reuse concept and solution of [AirInterface #40](https://github.com/openBackhaul/airInterface/issues/40)
+
+### Issue 21
+
+- Please see [Hybrid MW Structure #21](https://github.com/openBackhaul/hybridMwStructure/issues/21)
+
+- can be closed, because references are used - and the diagram shows this "missing" as association.
+
+
+END OF THE MEETING
+--
+
+# Backup
 
 ## Requests to vendors from ONF-5G-xhaul call
 
@@ -66,8 +71,6 @@ https://github.com/openBackhaul/airInterface/issues/46
 https://github.com/openBackhaul/ethernetContainer/issues/44
 https://github.com/openBackhaul/ethernetContainer/issues/40
 https://github.com/openBackhaul/ethernetContainer/issues/39
-https://github.com/openBackhaul/hybridMwStructure/issues/23
-https://github.com/openBackhaul/hybridMwStructure/issues/21
 
 https://github.com/openBackhaul/ipInterface/issues
 
@@ -76,4 +79,12 @@ https://github.com/openBackhaul/pureEthernetStructure/issues
 https://github.com/openBackhaul/tdmContainer/issues
 
 https://github.com/openBackhaul/wireInterface/issues
+
+## Synchronization
+
+- [repo](https://github.com/openBackhaul/synchronization/tree/tsi) exists - issues can be created - first issue is created
+
+- Procedure
+
+  - UML to be corrected -> YANG to be created from this UML -> Implementation -> feedback updates -> ...
 
