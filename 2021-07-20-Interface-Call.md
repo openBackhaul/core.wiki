@@ -18,8 +18,31 @@ Answer: no
 
 * https://github.com/openBackhaul/equipment/issues/14
 
-## ??? issue
+Info: issues for next week: https://wiki.opennetworking.org/display/OTCC/2021-07-28+5G-xHaul+Meeting+notes
 
+## WireInterface issues
+
+- discussion last Thursday -> 5 issues #27 -30, #36
+
+### [Wire Interface #27](https://github.com/openBackhaul/wireInterface/issues/27)
+
+Title: transceiverIsOnList cannot be addressed
+
+### [Wire Interface #28](https://github.com/openBackhaul/wireInterface/issues/28)
+
+Title: wavelengthList cannot be addressed
+
+### [Wire Interface #29](https://github.com/openBackhaul/wireInterface/issues/29)
+
+Title: receiveSignalIsDetectedList is unordered
+
+### [Wire Interface #30](https://github.com/openBackhaul/wireInterface/issues/30)
+
+Title: rxLevelCurList is unordered
+
+### [Wire Interface #36](https://github.com/openBackhaul/wireInterface/issues/36)
+
+Title: Check the multiplicity of rxLevelCurList[0..4] and receiveSignalIsDetectedList [0..11] 
 
 
 END OF THE MEETING
