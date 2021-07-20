@@ -24,25 +24,49 @@ Info: issues for next week: https://wiki.opennetworking.org/display/OTCC/2021-07
 
 - discussion last Thursday -> 5 issues #27 -30, #36
 
+### [Wire Interface #28](https://github.com/openBackhaul/wireInterface/issues/28)
+
+Title: wavelengthList cannot be addressed
+
+Proposal made: Approval expected on Aug4.
+
 ### [Wire Interface #27](https://github.com/openBackhaul/wireInterface/issues/27)
 
 Title: transceiverIsOnList cannot be addressed
 
-### [Wire Interface #28](https://github.com/openBackhaul/wireInterface/issues/28)
+Solution bases on [Wire Interface #28](https://github.com/openBackhaul/wireInterface/issues/28)
 
-Title: wavelengthList cannot be addressed
+Proposal made: Approval expected on Aug4.
 
 ### [Wire Interface #29](https://github.com/openBackhaul/wireInterface/issues/29)
 
 Title: receiveSignalIsDetectedList is unordered
 
+Solution bases on [Wire Interface #28](https://github.com/openBackhaul/wireInterface/issues/28)
+
+Proposal made: Approval expected on Aug4.
+
 ### [Wire Interface #30](https://github.com/openBackhaul/wireInterface/issues/30)
 
 Title: rxLevelCurList is unordered
 
+Proposal made: Approval expected on Aug4.
+
 ### [Wire Interface #36](https://github.com/openBackhaul/wireInterface/issues/36)
 
 Title: Check the multiplicity of rxLevelCurList[0..4] and receiveSignalIsDetectedList [0..11] 
+
+Solution bases on [Wire Interface #28](https://github.com/openBackhaul/wireInterface/issues/28)
+
+Proposal made: Approval expected on Aug4.
+
+### [Wire Interface #32](https://github.com/openBackhaul/wireInterface/issues/32)
+
+Title: autoNegotiationPmdList cannot be addressed
+
+How to exclude pmdNames within the capabilities from the auto-negotiation?
+
+Discussion to be continued.
 
 
 END OF THE MEETING
