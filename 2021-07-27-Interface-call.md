@@ -16,6 +16,20 @@ Answer: no
 
 See Agenda ONF-5G-xHaul: https://wiki.opennetworking.org/display/OTCC/2021-07-28+5G-xHaul+Meeting+notes
 
+
+## WireInterface #32
+
+Issue: https://github.com/openBackhaul/wireInterface/issues/32
+
+Proposal made to aproval Aug10.
+
+
+END OF THE MEETING
+
+## MAC Example 
+
+by Andreas
+
 ## Synchronization
 
 - [repo](https://github.com/openBackhaul/synchronization/tree/tsi) exists - issues can be created - first issue is created
@@ -24,5 +38,3 @@ See Agenda ONF-5G-xHaul: https://wiki.opennetworking.org/display/OTCC/2021-07-28
 
   - UML to be corrected -> YANG to be created from this UML -> Implementation -> feedback updates -> ...
 
-
-END OF THE MEETING
