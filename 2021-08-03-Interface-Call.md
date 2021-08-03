@@ -10,7 +10,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator implementations to be discussed?
 
-Answer: ??no
+Answer: no
 
 ## Issues to be approved tomorrow 
 
@@ -28,6 +28,25 @@ Answer: ??no
 
 by Andreas
 
+- MAC address table
+
+  - related to VLAN? 
+
+    - not just VLAN - but bridging domain (which is often VLAN related)
+
+    - mac bridging table -> new attribute in the model 
+
+    - @Martin: to create an issue with existing input by email from Andreas
+
+  - auto-discovery? 
+  
+    - yes - mac learning
+
+  - same MAC diff VLAN?
+
+    - possible 
+
+
 ## Synchronization
 
 - [repo](https://github.com/openBackhaul/synchronization/tree/tsi) exists - issues can be created - first issue is created
@@ -35,5 +54,11 @@ by Andreas
 - Procedure
 
   - UML to be corrected -> YANG to be created from this UML -> Implementation -> feedback updates -> ...
+
+## relation between planning and actual data from the network
+
+- planning identifiers <-??-> network managed object identifiers
+
+- goes to Thursday 16:00 CEST
 
 END OF THE MEETING
