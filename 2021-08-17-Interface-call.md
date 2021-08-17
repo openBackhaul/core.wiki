@@ -18,8 +18,6 @@ Answer: no
 
 * https://github.com/openBackhaul/wireInterface/issues/35
 
-* 
-
 ## MAC Example 
 
 by Andreas
