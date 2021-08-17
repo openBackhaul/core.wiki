@@ -18,6 +18,8 @@ Are there some now findings by mediator implementations to be discussed?
 
 - solution: provide default values from yang
 
+- latest yang: https://github.com/openBackhaul/firmware/blob/tsp/Firmware_1.0.0-tsp.210401.1700+yang.1.zip
+
 ## Issues to be approved tomorrow 
 
 * https://github.com/openBackhaul/wireInterface/issues/32
@@ -28,7 +30,26 @@ Are there some now findings by mediator implementations to be discussed?
 
 Questions during the conversion to yang.
 
-How to attach the synch objects to the core-model?
+1. Duplicated object classes
+
+   - UML needs to be changes - maybe related to the "missing data-type issue" - composite/shared?
+
+   - uml files difference between itu-t version - and tef version  - AI: Martin
+
+   - at the same time Prathiba is checking the reason, why the containers are not created in tef version.
+
+2. Same leaf identifier for 2 descriptions.
+
+   - UML issue: ptp-local-priority is twice. needs to be aligned with IEEE/ITU-T.
+
+
+3. How to attach the synch objects to the core-model?
+
+   - sync-lp-spec as augmentation to layer-protocol class.
+
+   - condition is needed. 
+
+
 
 ## MAC Example 
 
