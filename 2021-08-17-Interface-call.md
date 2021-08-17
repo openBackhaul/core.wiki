@@ -10,7 +10,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator implementations to be discussed?
 
-### firmware component
+### Firmware component
 
 - some parameters are not supported be the equipment
 
