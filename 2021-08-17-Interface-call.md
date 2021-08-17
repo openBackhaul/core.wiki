@@ -32,7 +32,7 @@ Next step:
 
 conversion to yang
 
-## relation between planning and actual data from the network
+## Relation between planning and actual data from the network
 
 - planning identifiers <-??-> network managed object identifiers
 
