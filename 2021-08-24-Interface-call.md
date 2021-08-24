@@ -9,35 +9,37 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 ## Q/A
 
 Are there some now findings by mediator implementations to be discussed?
+none for today
 
 ## Issues to be approved tomorrow 
 
-none?
+none
 
 ## Synchronization
 
 Questions during the conversion to yang.
 
-1. Duplicated object classes
+5. How to add SynchProtectionSpec to the CoreModel?
 
-   - UML needs to be changes - maybe related to the "missing data-type issue" - composite/shared?
+In File:
+https://github.com/OpenNetworkingFoundation/5G-xHaul/blob/experimental/models/tools/pruning-and-refactoring/core-model/src/main/resources/xslt/pruning-control.xml
 
-   - uml files difference between itu-t version - and tef version  - AI: Martin
+the line #532 must be change to prune="false" ...
+<class id="_k1gHQJo5EeOyHKqw-cQ_eg" name="ConfigurationAndSwitchControl" prune="true"/>
 
-   - at the same time Prathiba is checking the reason, why the containers are not created in tef version.
+... and then we need to trouble shoot potential yang issues. 
 
-2. Same leaf identifier for 2 descriptions.
+6. ClockSpec - where we have to augment clock
 
-   - UML issue: ptp-local-priority is twice. needs to be aligned with IEEE/ITU-T.
+Task find out where the Clock Class is created in CoreModel.
 
+Analyze by non pruning the UML...
 
-3. How to attach the synch objects to the core-model?
+7. SynchCdSpec 
 
-   - sync-lp-spec as augmentation to layer-protocol class.
+Same as #6.
 
-   - condition is needed. 
-
-
+END OF THE MEETING
 
 ## MAC Example 
 
@@ -51,5 +53,3 @@ A table of learned-mac-address, vlan-id, physical-port-reference on MAC-FD level
 
 - planning identifiers <-??-> network managed object identifiers
 
-
-END OF THE MEETING
