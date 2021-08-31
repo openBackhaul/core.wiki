@@ -9,6 +9,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 ## Q/A
 
 Are there some now findings by mediator implementations to be discussed?
+
 none for today
 
 ## Issues to be approved tomorrow 
@@ -16,6 +17,50 @@ none for today
 none
 
 ## Synchronization
+
+Three open question regarding augmentation
+
+1. synch-protection-spec can be resolved by "unpruning -> pruning flag to false" - related object classes
+
+2. clock / clock-spec 
+
+Proposal: The augmentation of the ControlContruct with a list of clocks
+LTP/embeddedClock would reference one instance of the list of clocks from ControlConstruct.
+This means a specify association to within the SynchModel. 
+Same process as for "profiles" -> "clocks"
+
+Alternative:
+Modifying the CoreModel directly and adding a composite association. 
+
+Decision depend on additional changes on the core-model.
+
+> The LTP/embeddedClock "issue" can be fix only be modification of the core-model
+
+LTP (Synch) -> with a reference to physical interfaces (wire-interface, air-interface)
+
+LTP (MW:2.0:logical-interfaces-> layer-protocol-name)
+
+Example
+-- wire-interface (LTP)
+ |-- pure-ethernet-structure (LTP)
+ | |-- ethernet-container (LTP)
+ |- synch (LTP)
+
+
+
+
+
+
+
+ 
+
+3. sync-cd-spec (cd: constrain-domain - which is part of the ProcessingConstructModel - which is not part of the CoreModel
+
+The Processing-Construct is parallel to the ControlConstruct
+
+This means a addition yang root container within the "core-model.yang".
+
+
 
 
 
