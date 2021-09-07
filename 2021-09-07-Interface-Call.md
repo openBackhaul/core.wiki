@@ -16,6 +16,42 @@ none for today
 
 none
 
+## MAC Example 
+
+Option A)
+Modeling with FD and FC -> issue high dynamics
+
+Option B)
+A table of learned-mac-address, vlan-id, physical-port-reference. 
+Mac-FD or somewhere else
+Brakes the model
+attribute value chance notification handling must be defined
+
+Option C)
+RPC (including filtering) to gather the infos. 
+- filtering for VLAN should be feasible as expected that VLAN-IDs are used in the device-oam-model as key.
+- filtering for other values is problematic.
+- filtering is optional
+-- the use case prefers filtering for MAC-Addresses
+
+For the use-case was the MAC-Address learned in the the last (aging time) 5min it might be sufficient to send back a boolean.
+
+RPC get-learned-mac-addresses
+- input (not used for this RPC)
+- output
+-- list learned-mac-addresses
+--- leaf mac-fd-reference (type leafref) 
+--- leaf mac-address
+--- leaf vlan-id uint (type as used in VLAN-FC)
+--- leaf ltp-reference - type leafref -> from her the app knows the MAC-FD and the physical port
+
+AI: Thorsten
+- add to existing issue -> MAC-FD - 
+- send info per email
+
+
+
+
 ## Synchronization
 
 Three open question regarding augmentation
@@ -47,31 +83,12 @@ Example
  |- synch (LTP)
 
 
-
-
-
-
-
- 
-
 3. sync-cd-spec (cd: constrain-domain - which is part of the ProcessingConstructModel - which is not part of the CoreModel
 
 The Processing-Construct is parallel to the ControlConstruct
 
 This means a addition yang root container within the "core-model.yang".
 
-
-
-
-
-
-## MAC Example 
-
-by Andreas
-
-current favorite: Option 4
-
-A table of learned-mac-address, vlan-id, physical-port-reference on MAC-FD level (like aging time).  
 
 ## Relation between planning and actual data from the network
 
