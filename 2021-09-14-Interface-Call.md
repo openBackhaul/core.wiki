@@ -15,7 +15,12 @@ none for today
 ## MAC Example 
 
 UML for MAC-FD model should get such RPC
+
 Draft proposal by Thorsten: [MAC-FD](https://github.com/openBackhaul/macFd/issues/5)
+
+- Discussion on VLAN-ID
+
+- 
 
 ## Synchronization
 
