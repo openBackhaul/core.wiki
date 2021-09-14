@@ -59,4 +59,12 @@ This means a addition yang root container within the "core-model.yang".
 
 - planning identifiers <-??-> network managed object identifiers
 
+- link-id into LTP vs handling on controller/app level
+
+  - Proposal based on inventory data
+
+  - How to address the right air-interface if only the polarization is different? -Which cannot be remotely configured → cabling matters.
+
+  -  identification could base on the sequence of ordered holder labels. 
+
 END OF THE MEETING
