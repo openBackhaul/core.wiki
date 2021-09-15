@@ -18,6 +18,7 @@ List of "open" issues across openBackhaul.
 * [TDM Container FC](https://github.com/openBackhaul/tdmContainerFc/issues)
 * [VLAN Interface](https://github.com/openBackhaul/vlanInterface/issues)
 * [VLAN Link](https://github.com/openBackhaul/vlanLink/issues)
+* [VLAN Fd](https://github.com/openBackhaul/vlanFd/issues)
 * [VLAN Fc](https://github.com/openBackhaul/vlanFc/issues)
 * [Wire Interface](https://github.com/openBackhaul/wireInterface/issues)
 * [Wire Link](https://github.com/openBackhaul/wireLink/issues)
