@@ -1,0 +1,39 @@
+2021-09-21 | 03:00 EDT | **07:00 UTC** | 08:00 BST | 09:00 CEST | 10:00 EEST | 12:30 IST | 15:00 CST |
+
+Duration: 1h
+
+Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/j.php?MTID=m0c9a6052fcd749469b170ea6647e6f54)
+
+# Agenda
+
+## Q/A
+
+Are there some now findings by mediator implementations to be discussed?
+
+none for today
+
+## MAC Example 
+
+UML for MAC-FD model should get such RPC
+
+Draft proposal by Thorsten: [MAC-FD](https://github.com/openBackhaul/macFd/issues/5)
+
+
+## Synchronization
+
+on hold?
+
+
+## Relation between planning and actual data from the network
+
+- planning identifiers <-??-> network managed object identifiers
+
+- link-id into LTP vs handling on controller/app level
+
+  - Proposal based on inventory data
+
+  - How to address the right air-interface if only the polarization is different? -Which cannot be remotely configured → cabling matters.
+
+  -  identification could base on the sequence of ordered holder labels. 
+
+END OF THE MEETING
