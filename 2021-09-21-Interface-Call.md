@@ -21,7 +21,7 @@ Draft proposal by Thorsten: [MAC-FD](https://github.com/openBackhaul/macFd/issue
 
 ## Synchronization
 
-on hold?
+on hold...
 
 
 ## Relation between planning and actual data from the network
@@ -35,5 +35,10 @@ on hold?
   - How to address the right air-interface if only the polarization is different? -Which cannot be remotely configured → cabling matters.
 
   -  identification could base on the sequence of ordered holder labels. 
+
+For discussion in tomorrow's call
+
+## Open Issues
+
 
 END OF THE MEETING
