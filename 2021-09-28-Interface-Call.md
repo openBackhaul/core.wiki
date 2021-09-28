@@ -12,11 +12,12 @@ Are there some now findings by mediator implementations to be discussed?
 
 none for today
 
-## MAC Example 
+## Issue to be approved tomorrow 
 
-UML for MAC-FD model should get such RPC
+  * https://github.com/openBackhaul/vlanFd/issues/12
+  * https://github.com/openBackhaul/vlanFd/issues/15
+  * https://github.com/openBackhaul/macFd/issues/5
 
-Draft proposal by Thorsten: [MAC-FD](https://github.com/openBackhaul/macFd/issues/5)
 
 
 ## Synchronization
