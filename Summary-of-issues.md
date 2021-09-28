@@ -23,6 +23,7 @@ List of "open" issues across openBackhaul.
 * [Wire Interface](https://github.com/openBackhaul/wireInterface/issues)
 * [Wire Link](https://github.com/openBackhaul/wireLink/issues)
 * [Wire FC](https://github.com/openBackhaul/wireFc/issues)
+* [Synchronization](https://github.com/openBackhaul/synchronization/issues)
 * [Co-Channel Profile](https://github.com/openBackhaul/coChannelProfile/issues)
 * [Layer3 VPN Profile](https://github.com/openBackhaul/l3vpnProfile/issues)
 * [QoS Profile](https://github.com/openBackhaul/qosProfile/issues)
