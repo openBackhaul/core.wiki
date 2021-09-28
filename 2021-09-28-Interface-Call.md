@@ -14,11 +14,9 @@ none for today
 
 ## Issue to be approved tomorrow 
 
-  * https://github.com/openBackhaul/vlanFd/issues/12
-  * https://github.com/openBackhaul/vlanFd/issues/15
-  * https://github.com/openBackhaul/macFd/issues/5
-
-
+  * [VLAN-FD #12](https://github.com/openBackhaul/vlanFd/issues/12) 
+  * [VLAN-FD #15](https://github.com/openBackhaul/vlanFd/issues/15)
+  * [MAC-FD #5](https://github.com/openBackhaul/macFd/issues/5)
 
 ## Synchronization
 
