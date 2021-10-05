@@ -52,6 +52,6 @@ END OF THE MEETING
 
   -  identification could base on the sequence of ordered holder labels. 
 
-For discussion in tomorrow's call
+
 
 
