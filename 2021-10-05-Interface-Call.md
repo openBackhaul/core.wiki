@@ -16,6 +16,23 @@ Are there some now findings by mediator implementations to be discussed?
     * status in git are current
     * Prathiba: Status "YANG to be delivered" is correct and can be done any time.
 
+### rxSettings (Axel Lauer)
+
+- near-end vs far-end
+
+- atpc settings settings to the radio
+
+  - rx threshold min and max
+
+  - setting is related sometimes to far-end to sometimes to near-end
+
+     - [near-end] [tx] ---> [rx] [far-end]
+     - [near-end] [rx] <--- [tx] [far-end]
+
+new issue created for this finding: https://github.com/openBackhaul/airInterface/issues/53
+
+Proposal made - approval expected Oct20.
+
 ## Issue to be approved tomorrow 
 
   * none
