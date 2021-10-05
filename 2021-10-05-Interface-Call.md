@@ -14,30 +14,27 @@ Are there some now findings by mediator implementations to be discussed?
     * to be discussed with Thorsten next week...
   * Pending YANG changes 
     * status in git are current
+    * Prathiba: Status "YANG to be delivered" is correct and can be done any time.
 
 ## Issue to be approved tomorrow 
 
-  * [VLAN-FD #12](https://github.com/openBackhaul/vlanFd/issues/12) 
-  * [VLAN-FD #15](https://github.com/openBackhaul/vlanFd/issues/15)
-  * [MAC-FD #5](https://github.com/openBackhaul/macFd/issues/5) - (learned MAC Addresses)
+  * none
 
 ## Synchronization
 
-Topics to be discussed:
+Some answer about modeling and mappings can be found here
 
-PTP vs. “Sync-E”
-- Type (PTP, “Sync-E”) as part of SyncIF 
+  * https://www.itu.int/rec/dologin_pub.asp?lang=s&id=T-REC-G.7721-201811-I!!PDF-E&type=items
 
-Answer in the figures of 
- * https://www.itu.int/rec/dologin_pub.asp?lang=s&id=T-REC-G.7721-201811-I!!PDF-E&type=items
+Working Assumption to be proven about figure 7-21 – UML model diagram – CdSpecificView
 
-PTP-clock-port? 
-Physical port would be the “physical port reference of the Server LTP”
-Logical port – to be checked ….
+  * PtpDomainConstraint_Pac is a model OUTSIDE of the device (control-construct)
 
-Transparent, boundary, slave-clock
+    * There is the first expectation that all attributes are already in the LTP(Sync) and CLOCK object class.
 
-To be continued tomorrow...
+  * NeSync_Pac
+        
+    * under the assumption that "Ne..." mean "NetworkElement..." the "NeSync_Pac" could be called "ControlConstructSync_Pac" and attached to the ControlConstruct itself
 
 
 END OF THE MEETING
