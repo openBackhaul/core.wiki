@@ -10,9 +10,24 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator implementations to be discussed?
 
+ * wire-interface 2.5G - new issue #37
+
 ## Issue to be approved tomorrow 
 
   * none
+
+## Relation between planning and actual data from the network
+
+ * Marian explained the process from adopting planning to SDN means. 
+ * How to address equipment instance? -> Proposal
+   * sequencing child object instances
+   * starting with 0
+   * sequence-id as part of name["value-name":"sequence-id", "value": {connector: 0..n-1; holder: n..m-1}]
+
+
+
+
+
 
 ## Synchronization
 
@@ -31,21 +46,8 @@ Working Assumption to be proven about figure 7-21 – UML model diagram – CdSp
     * under the assumption that "Ne..." mean "NetworkElement..." the "NeSync_Pac" could be called "ControlConstructSync_Pac" and attached to the ControlConstruct itself
 
 
+## Mediator Instance manager REST interface
+
+
+
 END OF THE MEETING
-
-
-## Relation between planning and actual data from the network
-
-- planning identifiers <-??-> network managed object identifiers
-
-- link-id into LTP vs handling on controller/app level
-
-  - Proposal based on inventory data
-
-  - How to address the right air-interface if only the polarization is different? -Which cannot be remotely configured → cabling matters.
-
-  -  identification could base on the sequence of ordered holder labels. 
-
-
-
-
