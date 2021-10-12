@@ -23,9 +23,12 @@ Are there some now findings by mediator implementations to be discussed?
    * sequencing child object instances
    * starting with 0
    * sequence-id as part of name["value-name":"sequence-id", "value": {connector: 0..n-1; holder: n..m-1}]
+     * n: number of connectors for THIS equipment object instance
+     * m: number of holders for THIS equipment object instance
 
-
-
+updated proposal
+ * holders identified by a, c, ...
+ * connectors identified by 0, 1, ...
 
 
 
