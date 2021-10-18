@@ -35,7 +35,9 @@ updated proposal
 ## Synchronization
 
   * first generation done by Prathiba 
-  * several findings to be analyzed
+  * several findings to be analyzed and addresses
+    * augment path, when path...
+
 
 
 ## Mediator Instance manager REST interface
