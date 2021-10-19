@@ -12,9 +12,21 @@ Are there some now findings by mediator implementations to be discussed?
 
   ? none
 
+### Announcement of the activities addressed by Andreas
+
+  * report to ONF about large scale of the model in production
+  * testing 
+  * beyond PoC
+  * ONF Activities -> AI Martin: reach out to Lyndon
+  * TIP 
+
+AI Martin: create a word doc and share with Senthivel and Eduardo first before sharing with bigger group.
+
 ## Issue to be approved tomorrow 
 
   * [atpcThreshUpper and atpcThreshLower to be related to local site - AirInterface #53](https://github.com/openBackhaul/airInterface/issues/53)
+  * [performance-data is empty for historical and current performances in UML - TDM Container #13](https://github.com/openBackhaul/tdmContainer/issues/13)
+  * [VlanInterfaceStatus class to be removed from the modeling - VLAN-IF #25](https://github.com/openBackhaul/vlanInterface/issues/25)
 
 ## Relation between planning and actual data from the network
 
@@ -27,8 +39,18 @@ Are there some now findings by mediator implementations to be discussed?
      * m: number of holders for THIS equipment object instance
 
 updated proposal
- * holders identified by a, c, ...
- * connectors identified by 0, 1, ...
+ * holders identified by a, b, c, ...
+   * links to equipment by occupying-fru
+ * connectors identified by 0, 1, 2, ...
+
+Current Experience from implementation
+  * Mapping of equipment from onf:CoreModel/MW2.0 model to app-internal-model(s)
+  * not possible? so a trigger for this discussion
+  * planning view vs. SDN view (onf:CoreModel/MW2.0)
+  * due to big difference no mapping on port and equipment
+  * different mappings required for different app-internal-model(s)
+    * need to base on relations inside the onf:CoreModel/MW2.0)
+    * onf:CoreModel hierarchical equipment matters
 
 ## Synchronization
 
