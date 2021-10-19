@@ -14,7 +14,7 @@ Are there some now findings by mediator implementations to be discussed?
 
 ## Issue to be approved tomorrow 
 
-  * none
+  * [atpcThreshUpper and atpcThreshLower to be related to local site - AirInterface #53](https://github.com/openBackhaul/airInterface/issues/53)
 
 ## Relation between planning and actual data from the network
 
