@@ -52,6 +52,8 @@ Current Experience from implementation
     * need to base on relations inside the onf:CoreModel/MW2.0)
     * onf:CoreModel hierarchical equipment matters
 
+Please see the latest version of the proposal: https://wiki.opennetworking.org/download/attachments/265093121/proposal-sequence-id.docx?api=v2
+
 ## Synchronization
 
   * first generation done by Prathiba 
