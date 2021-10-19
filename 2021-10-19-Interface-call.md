@@ -30,18 +30,11 @@ updated proposal
  * holders identified by a, c, ...
  * connectors identified by 0, 1, ...
 
-
-
 ## Synchronization
 
   * first generation done by Prathiba 
   * several findings to be analyzed and addresses
     * augment path, when path...
 
-
-
-## Mediator Instance manager REST interface
-
-
-
 END OF THE MEETING
+
