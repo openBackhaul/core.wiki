@@ -70,10 +70,3 @@ Current Experience from implementation
 
 Please see the latest version of the proposal: https://wiki.opennetworking.org/download/attachments/265093121/proposal-sequence-id.docx?api=v2
 
-## Synchronization
-
-  * first generation done by Prathiba 
-  * several findings to be analyzed and addresses
-    * augment path, when path...
-
-
