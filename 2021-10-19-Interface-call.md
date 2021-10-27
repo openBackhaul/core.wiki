@@ -20,7 +20,7 @@ Are there some now findings by mediator implementations to be discussed?
   * ONF Activities -> AI Martin: reach out to Lyndon
   * TIP 
 
-AI Martin: create a word doc and share with Senthivel and Eduardo first before sharing with bigger group.
+AI Martin: create a word doc and share with Senthilvel and Eduardo first before sharing with bigger group.
 
 ## Issue to be approved tomorrow 
 
