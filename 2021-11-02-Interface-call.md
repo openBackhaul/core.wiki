@@ -18,23 +18,53 @@ Are there some now findings by mediator implementations to be discussed?
 
  * none
 
-### Issues to be approved next week (10th? instead of 11th)
+### Issues to be approved next week
 
  * https://github.com/openBackhaul/ethernetContainer/issues/46
  * https://github.com/openBackhaul/tdmContainer/issues/17
  * https://github.com/openBackhaul/wireInterface/issues/37
+ * https://github.com/openBackhaul/wireInterface/issues/38
 
-### proposal made
+### Proposal made
 
   * https://github.com/openBackhaul/ethernetContainerFd/issues/2
   * https://github.com/openBackhaul/vlanFd/issues/11
   * https://github.com/openBackhaul/vlanFd/issues/10
   * https://github.com/openBackhaul/vlanFd/issues/8
 
+## Info by Thorsten
+
+  * REST for Mediator Instance Manager
+  * Functions for such interface
+  * first implementation experience using OpenAPI Specification
+    * access control
+    * logging
+    * other common functions
+  * results in "application pattern" (dev guidance) 
+  * on the agenda on meetings ...
+    * introduction on a Thursday call
+  * version in a github
+
 ## Centralized Alarm list
 
-  * there seams to be an agreement possible to use a centralized alarm list
+  * There seams to be an agreement possible to use a centralized alarm list
   * Further discussion on TAPI notifications (fm, oam)
+  * Thanks Alfredo for joining :)
+  * Issue to be addressed:
+    * Alarm model per LTP conditional package
+    * but Alarm model is "common" for all LTPs and should not be defined per conditional package
+    * idea of a Alarm Inventory/Alarm Dictionary 
+    * idea of a Alarm History (raised/cleared alarms using a "is-cleared" flag - or using sperate lists for "current" vs. "history" list)
+  * TAPI discussion
+    * list of storing TAPI notifications
+    * new fields inspired by openconfig
+
+
+
+## Announcement of the activities addressed by Andreas
+
+  * report under construction
+  * to be forwarded to the small group first for review.
 
 ## Synchronization
 
@@ -42,12 +72,6 @@ Are there some now findings by mediator implementations to be discussed?
   * several findings to be analyzed and addresses
   * after discussion with AlexW and his colleges the Clock/encapsulated-fc* [uuid] 
   * next step is the generation of core-model - first version for further discussion target for next weeks
-
-## Announcement of the activities addressed by Andreas
-
-  * report under construction
-  * to be forwarded to the small group first for review.
-
 
 END OF THE MEETING
 
