@@ -32,6 +32,21 @@ Are there some now findings by mediator implementations to be discussed?
   * https://github.com/openBackhaul/vlanFd/issues/10
   * https://github.com/openBackhaul/vlanFd/issues/8
 
+.. to be reviewed and to get on an agenda to be approved or ....
+
+## Announcement of the activities addressed by Andreas
+
+  * report under construction
+  * to be forwarded to the small group first for review
+  * Lyndon is "waiting"
+
+## Synchronization
+
+  * first generation done by Prathiba 
+  * several findings to be analyzed and addresses
+  * after discussion with AlexW and his colleges the Clock/encapsulated-fc* [uuid] 
+  * next step is the generation of core-model - first version for further discussion target for next weeks
+  * generation is ongoing
 
 ## Centralized Alarm list
 
@@ -47,17 +62,20 @@ Are there some now findings by mediator implementations to be discussed?
     * list of storing TAPI notifications
     * new fields inspired by openconfig
 
-## Announcement of the activities addressed by Andreas
+  * How to add ietf-alarm classes to core-model?
+    * first idea
+      - control-construct
+        - alarms (container from ietf-algoarms)
+    * issues
+      * xpath filtering needed to get current-alarms only -> 
+      * leads to xml response only and the usually RESTCONF URL info goes into an HTTP POST body
+    * second idea
+      - uml:ControlConstruct <--<<specify>>-- Alarm_PAC 
+      *  AI Martin: AlarmIdentity in UML??
+        * See current IISOMI UML YANG Guidelines draft: https://wiki.opennetworking.org/download/attachments/376340491/Draft_TR-531_UML-YANG_Mapping_Gdls_v1.1.03.docx?api=v2 - 5.5.4 Mapping of Enumeration Types
+        
 
-  * report under construction
-  * to be forwarded to the small group first for review.
 
-## Synchronization
-
-  * first generation done by Prathiba 
-  * several findings to be analyzed and addresses
-  * after discussion with AlexW and his colleges the Clock/encapsulated-fc* [uuid] 
-  * next step is the generation of core-model - first version for further discussion target for next weeks
 
 END OF THE MEETING
 
