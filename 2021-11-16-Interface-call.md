@@ -56,12 +56,6 @@ We have to further discuss on the importance or need of this container inside fc
 [sko] also here I would go first for removal.
 
 
-
-## Announcement of the activities addressed by Andreas
-
-  * first draft text Telefonica Production experience available.
-  * Lyndon is "waiting"
-
 ## Centralized Alarm list
 
   UML Modeling
