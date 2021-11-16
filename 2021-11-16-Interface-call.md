@@ -64,13 +64,9 @@ container configuration-and-switch-control {
 We have to further discuss on the importance or need of this container inside fc-switch to come to a conclusion.
 [sko] also here I would go first for removal.
 
-
-## Centralized Alarm list
-
-  UML Modeling
-
-END OF THE MEETING
-
+by Michael: looking into the documents of the CoreModel there is a description of the use cases.
+AI  Martin and Michael to check the use cases for MW.
+Working Assumption: removal of the container. 
 
 ## Relation between planning and actual data from the network
 
@@ -97,6 +93,22 @@ Current Experience from implementation
     * onf:CoreModel hierarchical equipment matters
 
 Please see the latest version of the proposal: https://wiki.opennetworking.org/download/attachments/265093121/proposal-sequence-id.docx?api=v2
+
+Request for feedback.
+
+Introduction for sequence-id
+
+AI Thomas: to check if the link above is the latest document
+Answer: link above is latest version 
+
+AI Vendors: Please prepare questions to continue.
+
+## Centralized Alarm list
+
+  UML Modeling
+  - probableCause vs alarmTypeId
+
+END OF THE MEETING
 
 ## Mediator Instance Manager
 
