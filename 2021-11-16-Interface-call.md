@@ -22,6 +22,15 @@ Are there some now findings by mediator implementations to be discussed?
 
  * none
 
+### Info
+
+"Proposal made" to "Need to be changed" for:
+
+ * https://github.com/openBackhaul/ethernetContainerFd/issues/2
+ * https://github.com/openBackhaul/vlanFd/issues/11
+ * https://github.com/openBackhaul/vlanFd/issues/10
+ * https://github.com/openBackhaul/vlanFd/issues/8
+
 ## Synchronization
 
 ### Further findings by Prathiba
