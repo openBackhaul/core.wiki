@@ -45,6 +45,21 @@ by Michael: looking into the documents of the CoreModel there is a description o
 AI  Martin and Michael to check the use cases for MW.
 Working Assumption: removal of the container. 
 
+### TR 512.5 Resilience (Protection, Restoration and Recovery)
+
+- 2.1 Some working definitions
+  See difference between 
+  - Resilience
+    - Protection
+    - Restoration
+
+- 3 Resilience model detail
+  - 3.4 Further explanation of the model
+    - 3.4.4 Resilience Attributes
+      - 3.4.4.3 **ConfigurationAndSwitchControl**
+
+ * Looking to the diagram only it already seams that a lot of function are effected.
+
 
 
 
