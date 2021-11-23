@@ -76,6 +76,13 @@ Working Assumption: removal of the container.
 
 ### TR 512.5 Resilience (Protection, Restoration and Recovery)
 
+Please find the ONF specs here:
+https://opennetworking.org/software-defined-standards/models-apis/ (look for "Previous Versions")
+
+CoreModel 1.4 TR 512.5 – which is part of the zip file
+https://opennetworking.org/wp-content/uploads/2018/12/TR-512_v1.4_OnfCoreIm-info.zip
+
+
 - 2.1 Some working definitions
   See difference between 
   - Resilience
