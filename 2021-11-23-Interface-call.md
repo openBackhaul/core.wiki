@@ -1,4 +1,4 @@
-2021-11-16 | 03:00 EST | **08:00 UTC** | 08:00 GMT | 09:00 CET | 10:00 EET | 13:30 IST | 16:00 CST |
+2021-11-23 | 03:00 EST | **08:00 UTC** | 08:00 GMT | 09:00 CET | 10:00 EET | 13:30 IST | 16:00 CST |
 
 Duration: 1h
 
@@ -21,6 +21,35 @@ Are there some now findings by mediator implementations to be discussed?
 ### Issues to be approved next week
 
  * none
+
+## Project Management request
+
+- update sequence to pre-MW-2.0-yangs
+  1 all currently implemented pre-MW 2.0 -> PACs   (existing today, including RMON, PM)
+  2 Sync and the updates of the CoreModel 1.4 yang (target to be available as YANG in 2021-12)
+  3 Centralized Alarm List                         (target to be available as YANG in 2022-02)
+  4 Mediator Instance Manager                      (target to be available as OpenAPI, LoadFile, test-cases in 2021-12(?))
+    (REST for Mediators not for devices)
+    (reusable component to be prepared)             
+
+- proposed official ONF MW 2.0
+  - Sync and the updates of the CoreModel 1.4 yang
+  - Centralized Alarm List - needs to be in 2.0 because it has impact on all PACs
+  - Mediator Instance Manager (REST)
+  - all currently implemented pre-MW 2.0 -> PACs
+
+- proposed official ONF MW 2.1
+  - LLDP
+
+- proposed official ONF MW 3.0
+  - CoreModel 1.5
+  - NMDA alternative
+
+## ONF Blog/News
+
+- Text for TEF is on the way 
+- waiting for confirmation (this week)
+- next to convert it to ONF for ONF blog/news page
 
 ## Synchronization
 
@@ -59,9 +88,6 @@ Working Assumption: removal of the container.
       - 3.4.4.3 **ConfigurationAndSwitchControl**
 
  * Looking to the diagram only it already seams that a lot of function are effected.
-
-
-
 
 ## Relation between planning and actual data from the network
 
