@@ -50,6 +50,40 @@ Are there some now findings by mediator implementations to be discussed?
 - Text for TEF is on the way 
 - waiting for confirmation (this week)
 - next to convert it to ONF for ONF blog/news page
+- proposal available on Thursday
+
+## Mediator Instance Manager
+
+  * REST for Mediator Instance Manager
+  * Functions for such interface
+  * first implementation experience using OpenAPI Specification
+    * access control
+    * logging
+    * other common functions
+  * results in "application pattern" (dev guidance) 
+  * on the agenda on meetings ...
+    * introduction on a Thursday call
+  * version in a github
+
+2021-11-30 Presentation by Prathiba
+
+- 2 step approach for App development
+  1. interfacing with other components
+  2. Business logic within the application
+
+>> idea: app-template with item #1
+
+App-template acts as a reference implementation
+
+TODO: add link to presentation and recording
+
+
+
+
+
+END OF THE MEETING
+
+
 
 ## Synchronization
 
@@ -68,11 +102,7 @@ container configuration-and-switch-control {
         "A ConfigurationAndSwitchController that is external to the switch (it is coordinating many switches and hence cannot be encapsulated in the FcSwitch.";
     }
 We have to further discuss on the importance or need of this container inside fc-switch to come to a conclusion.
-[sko] also here I would go first for removal.
-
-by Michael: looking into the documents of the CoreModel there is a description of the use cases.
-AI  Martin and Michael to check the use cases for MW.
-Working Assumption: removal of the container. 
+[sko] also here I would go first for removal
 
 ### TR 512.5 Resilience (Protection, Restoration and Recovery)
 
@@ -95,6 +125,8 @@ https://opennetworking.org/wp-content/uploads/2018/12/TR-512_v1.4_OnfCoreIm-info
       - 3.4.4.3 **ConfigurationAndSwitchControl**
 
  * Looking to the diagram only it already seams that a lot of function are effected.
+
+Update tomorrow in ONF 5G-xHaul call
 
 ## Relation between planning and actual data from the network
 
@@ -123,17 +155,4 @@ AI Vendors: Please prepare questions to continue.
   UML Modeling
   - probableCause vs alarmTypeId
 
-END OF THE MEETING
 
-## Mediator Instance Manager
-
-  * REST for Mediator Instance Manager
-  * Functions for such interface
-  * first implementation experience using OpenAPI Specification
-    * access control
-    * logging
-    * other common functions
-  * results in "application pattern" (dev guidance) 
-  * on the agenda on meetings ...
-    * introduction on a Thursday call
-  * version in a github
