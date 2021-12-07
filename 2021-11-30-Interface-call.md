@@ -75,11 +75,7 @@ Are there some now findings by mediator implementations to be discussed?
 
 App-template acts as a reference implementation
 
-TODO: add link to presentation and recording
-
-
-
-
+- Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
 
 END OF THE MEETING
 
