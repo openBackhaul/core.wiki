@@ -54,6 +54,14 @@ App-template acts as a reference implementation
 
 TODO: add link to presentation and recording
 
+Questions
+- LoadFile -> configuration file
+- Why is the file ControlConstruct based? 
+
+
+  - reuse o
+
+
 END OF THE MEETING
 
 ## Synchronization
