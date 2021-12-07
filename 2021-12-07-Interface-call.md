@@ -52,14 +52,37 @@ Are there some now findings by mediator implementations to be discussed?
 
 App-template acts as a reference implementation
 
-TODO: add link to presentation and recording
+- Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
 
+2021-12-07
 Questions
 - LoadFile -> configuration file
 - Why is the file ControlConstruct based? 
+  - Concerns
+    - lots of lines, may lead to lots of config errors
+    - structure/topology between app is unknown to app and needs to be feed into that app from outside - so there is "knowledge" outside of the app: 
+    - apps are "processing" not much "forwarding"
+
+  - Answers
+    - reuse of the models and data files (data structure) across applications
+    - the ONF:CoreModel fulfils the requirements of the needed "app-topology" (relations in terms of connectivity between apps)
+    - reuse of known terms and definitions 
+    - load file needed for automation across apps
+    - management of apps is very close (target - the same) to the management of devices 
+      - allows management using the same tools
+
+    - a Mediator Instance is a (virtualized) network function, as a consequence the "management" requires similar functions
+    - IP connectivity between apps can be expressed as Links
+    - "processing" needs to be considered and evaluated ... 
+
+    - app operation layer
+      - app-a is consuming a service of app-b 
+      - such things should be documented (as part of the LoadFile)
+      - re-configure the end-points between the apps
+        - to app-a: please use new app-b end-point (url)
+        - use case: live-cycle management of apps (update of apps, instantiations/embedding of apps)
 
 
-  - reuse o
 
 
 END OF THE MEETING
