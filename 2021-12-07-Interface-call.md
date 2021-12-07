@@ -22,29 +22,6 @@ Are there some now findings by mediator implementations to be discussed?
 
  * none
 
-## Project Management request
-
-- update sequence to pre-MW-2.0-yangs
-  1 all currently implemented pre-MW 2.0 -> PACs   (existing today, including RMON, PM)
-  2 Sync and the updates of the CoreModel 1.4 yang (target to be available as YANG in 2021-12)
-  3 Centralized Alarm List                         (target to be available as YANG in 2022-02)
-  4 Mediator Instance Manager                      (target to be available as OpenAPI, LoadFile, test-cases in 2021-12(?))
-    (REST for Mediators not for devices)
-    (reusable component to be prepared)             
-
-- proposed official ONF MW 2.0
-  - Sync and the updates of the CoreModel 1.4 yang
-  - Centralized Alarm List - needs to be in 2.0 because it has impact on all PACs
-  - Mediator Instance Manager (REST)
-  - all currently implemented pre-MW 2.0 -> PACs
-
-- proposed official ONF MW 2.1
-  - LLDP
-
-- proposed official ONF MW 3.0
-  - CoreModel 1.5
-  - NMDA alternative
-
 ## ONF Blog/News
 
 - Text for TEF is on the way 
@@ -77,13 +54,7 @@ App-template acts as a reference implementation
 
 TODO: add link to presentation and recording
 
-
-
-
-
 END OF THE MEETING
-
-
 
 ## Synchronization
 
