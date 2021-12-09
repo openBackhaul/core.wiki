@@ -15,19 +15,21 @@ Are there some now findings by mediator implementations to be discussed?
 ### ltpName
 
 Q: Where shall we document the usage and definition of the "ltpName"? 
-`            {`
-                `"uuid": " LTP-ETC-TTP-LAN-2`
-                `"name": [`
-                    `{`
-                        `"value-name": "ltpName",`
-                        `"value": "LAN-2"`
-                    `},`
-                    `{`
-                        `"value-name": "externalLabel",`
-                        `"value": "202322466"`
-                    `}`
-                `]`
-            `},`
+```
+            {
+                "uuid": " LTP-ETC-TTP-LAN-2
+                "name": [
+                    {
+                        "value-name": "ltpName",
+                        "value": "LAN-2"
+                    },
+                    {
+                        "value-name": "externalLabel",
+                        "value": "202322466"
+                    }
+                ]
+            },
+```
 
 A: we defined also for equipment the "top-level-equipment". Conceptual the ltpName follows the same concept.
 
