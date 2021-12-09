@@ -29,8 +29,8 @@ Q: Where shall we document the usage and definition of the "ltpName"?
                 ]
             },
 
-A
-:
+A: we defined also for equipment the "top-level-equipment". conceptual the ltpName follows the same concept.
+
 ## Issue tracking
 
 ### Issue to be approved tomorrow 
