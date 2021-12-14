@@ -136,4 +136,30 @@ AI Vendors: Please prepare questions to continue.
   UML Modeling
   - probableCause vs alarmTypeId
 
+## Modeling Roadmap
+
+- update sequence to pre-MW-2.0-yangs
+
+  1 all currently implemented pre-TR532 2.0 -> PACs   (existing today, including RMON, PM)
+
+  2 Sync and the updates of the CoreModel 1.4 yang (target to be available as YANG in 2021-12)
+
+  3 Centralized Alarm List                         (target to be available as YANG in 2022-02)
+
+  4 Mediator Instance Manager                      (target to be available as OpenAPI, LoadFile, test-cases in 2021-12(?))
+    (REST for Mediators not for devices)
+    (reusable component to be prepared)             
+
+- proposed official ONF **TR532 2.0**
+  - Sync and the updates of the CoreModel 1.4 yang
+  - Centralized Alarm List - needs to be in 2.0 because it has impact on all PACs
+  - Mediator Instance Manager (REST)
+  - all currently implemented pre-TR532 2.0 -> PACs
+
+- proposed official ONF **TR532 2.1**
+  - LLDP
+
+- proposed official ONF **TR532 3.0**
+  - CoreModel 1.5
+  - NMDA alternative
 
