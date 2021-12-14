@@ -33,6 +33,12 @@ Q: Where shall we document the usage and definition of the "ltpName"?
 
 A: we defined also for equipment the "top-level-equipment". Conceptual the ltpName follows the same concept.
 
+Conclusion:
+
+Chapter 9 in TransmitterEquipment document has a description for "externalLabel".
+At this position also the "ltpName" should be documented.
+An issue should be created in "equipment" [repo](https://github.com/openBackhaul/equipment/issues).
+
 ## Issue tracking
 
 ### Issue to be approved tomorrow 
@@ -45,7 +51,9 @@ A: we defined also for equipment the "top-level-equipment". Conceptual the ltpNa
 
 ## Synchronization
 
-Status: YANG generation CoreModel as needed to integrate Sync to TR532 2.0
+Status: YANG generation CoreModel 1.4 as needed to integrate Sync to TR532 2.0
+
+yang path statement - target tomorrow for the core-model-1-4.yang
 
 ## ONF Blog/News
 
@@ -56,30 +64,9 @@ Status: YANG generation CoreModel as needed to integrate Sync to TR532 2.0
 
 ## Mediator Instance Manager
 
-  * REST for Mediator Instance Manager
-  * Functions for such interface
-  * first implementation experience using OpenAPI Specification
-    * access control
-    * logging
-    * other common functions
-  * results in "application pattern" (dev guidance) 
-  * on the agenda on meetings ...
-    * introduction on a Thursday call
-  * version in a github
-
-2021-11-30 Presentation by Prathiba
-
-- 2 step approach for App development
-  1. interfacing with other components
-  2. Business logic within the application
-
->> idea: app-template with item #1
-
-App-template acts as a reference implementation
-
 - Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
 
-2021-12-07
+**2021-12-07**
 Questions
 - LoadFile -> configuration file
 - Why is the file ControlConstruct based? 
@@ -107,6 +94,36 @@ Questions
         - to app-a: please use new app-b end-point (url)
         - use case: live-cycle management of apps (update of apps, instantiations/embedding of apps)
 
+**2021-12-14**
+
+Info by Thorsten
+
+- TEF internal meeting related to SDN and automation
+- MW domain was reporting yesterday to TEF-TSC 
+- Mediator Instance Manager concepts was explained
+
+Info by Andreas
+
+- NetworkElementId (name, mountpoint, node-id) is used for identification - not IP-address.
+
+Question by Roberto
+
+- ErrorMessageHandling - no error-codes are harmonized yet
+
+- node-js code - loggingHandling? execution and trace log application is used - local logging is in charge of the development (trace and debug logging)
+- node-js server - REST proxy - ngx - will handle the "security" layer  - no need for app provider to care about. 
+
+## Centralized Alarm list
+
+  UML Modeling
+  - probableCause vs alarmTypeId
+
+**2021-12-14**
+
+- Alignment between alarm types in capability and configuration
+- Preference to have the same number of entries in capability and configuration
+
+
 END OF THE MEETING
 
 ## Relation between planning and actual data from the network
@@ -130,11 +147,6 @@ AI Thomas: to check if the link above is the latest document
 Answer: link above is latest version 
 
 AI Vendors: Please prepare questions to continue.
-
-## Centralized Alarm list
-
-  UML Modeling
-  - probableCause vs alarmTypeId
 
 ## Modeling Roadmap
 
