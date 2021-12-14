@@ -43,6 +43,10 @@ A: we defined also for equipment the "top-level-equipment". Conceptual the ltpNa
 
  * none
 
+## Synchronization
+
+Status: YANG generation CoreModel as needed to integrate Sync to TR532 2.0
+
 ## ONF Blog/News
 
 - Text for TEF is on the way 
@@ -103,53 +107,7 @@ Questions
         - to app-a: please use new app-b end-point (url)
         - use case: live-cycle management of apps (update of apps, instantiations/embedding of apps)
 
-
-
-
 END OF THE MEETING
-
-## Synchronization
-
-**2.3**:
-[PJ] In the current published core-model , in the fc-switch , we have the attribute “configuration-and-switch-control” as a list of string as below ,
-leaf-list configuration-and-switch-control {
-      type string; // the default type if the referenced object was pruned. 
-      description
-        "Reference to a ConfigurationAndSwitchController that coordinates switches encapsulated in the FC.
-         The controller coordinates multiple switches in the same FC.";
-    }
-In the recent tool generated one , (after unpruned configuration-and-switch-control) , now fc-switch/configuration-and-switch-control got impacted and changed as below,
-container configuration-and-switch-control {
-      uses configuration-and-switch-control;
-      description
-        "A ConfigurationAndSwitchController that is external to the switch (it is coordinating many switches and hence cannot be encapsulated in the FcSwitch.";
-    }
-We have to further discuss on the importance or need of this container inside fc-switch to come to a conclusion.
-[sko] also here I would go first for removal
-
-### TR 512.5 Resilience (Protection, Restoration and Recovery)
-
-Please find the ONF specs here:
-https://opennetworking.org/software-defined-standards/models-apis/ (look for "Previous Versions")
-
-CoreModel 1.4 TR 512.5 – which is part of the zip file
-https://opennetworking.org/wp-content/uploads/2018/12/TR-512_v1.4_OnfCoreIm-info.zip
-
-
-- 2.1 Some working definitions
-  See difference between 
-  - Resilience
-    - Protection
-    - Restoration
-
-- 3 Resilience model detail
-  - 3.4 Further explanation of the model
-    - 3.4.4 Resilience Attributes
-      - 3.4.4.3 **ConfigurationAndSwitchControl**
-
- * Looking to the diagram only it already seams that a lot of function are effected.
-
-Update tomorrow in ONF 5G-xHaul call
 
 ## Relation between planning and actual data from the network
 
