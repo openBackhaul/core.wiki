@@ -140,13 +140,10 @@ AI Vendors: Please prepare questions to continue.
 
 - update sequence to pre-MW-2.0-yangs
 
-  1 all currently implemented pre-TR532 2.0 -> PACs   (existing today, including RMON, PM)
-
-  2 Sync and the updates of the CoreModel 1.4 yang (target to be available as YANG in 2021-12)
-
-  3 Centralized Alarm List                         (target to be available as YANG in 2022-02)
-
-  4 Mediator Instance Manager                      (target to be available as OpenAPI, LoadFile, test-cases in 2021-12(?))
+  * all currently implemented pre-TR532 2.0 -> PACs   (existing today, including RMON, PM)
+  * Sync and the updates of the CoreModel 1.4 yang (target to be available as YANG in 2021-12)
+  * Centralized Alarm List                         (target to be available as YANG in 2022-02)
+  * Mediator Instance Manager                      (target to be available as OpenAPI, LoadFile, test-cases in 2021-12(?))
     (REST for Mediators not for devices)
     (reusable component to be prepared)             
 
