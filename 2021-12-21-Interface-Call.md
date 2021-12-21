@@ -24,17 +24,37 @@ Are there some now findings by mediator implementations to be discussed?
 
 ## Synchronization
 
-YANG generation CoreModel 1.4 -> positive feedback from Alex who implemented the current versions in NTSim
+YANG generation CoreModel 1.4 -> positive feedback from Alex who implemented the current versions in NTSim for sync and core (checking must statement)
+
+- revision date in sync model -> UML should add the revision date
+- contact statement -> UML should get such info
+  - UML profile to be checked 
+
+Expected next changes
+- work on embedded clock -> move from core to synch
+
+- yang model to be uploaded in git hub
 
 ## Centralized Alarm list
 
   UML Modeling
   - probableCause vs alarmTypeId
 
-**2021-12-14**
-
+ **2021-12-14**
 - Alignment between alarm types in capability and configuration
 - Preference to have the same number of entries in capability and configuration
+
+ **2021-12-21**
+  - open question regarding severity level
+    - by alarmType
+    - by alarmType and objectClass (resourceType) 
+    - by alarmType and objectClass (resourceType) and instance (implementation by several devices available today)
+
+  - Discussion
+    - pointer from resource (LTP, ...) to alarmType with its severity
+    - using profile ids as reference from resources (LTP, ...)
+    - config of severity per profile and config for all resources pointing to a profile
+
 
 ## Mediator Instance Manager
 
