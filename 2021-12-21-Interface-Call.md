@@ -24,9 +24,7 @@ Are there some now findings by mediator implementations to be discussed?
 
 ## Synchronization
 
-Status: YANG generation CoreModel 1.4 as needed to integrate Sync to TR532 2.0
-
-yang path statement - target tomorrow for the core-model-1-4.yang
+YANG generation CoreModel 1.4 -> positive feedback from Alex who implemented the current versions in NTSim
 
 ## Mediator Instance Manager
 
