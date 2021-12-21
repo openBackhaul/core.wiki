@@ -26,10 +26,6 @@ Are there some now findings by mediator implementations to be discussed?
 
 YANG generation CoreModel 1.4 -> positive feedback from Alex who implemented the current versions in NTSim
 
-## Mediator Instance Manager
-
-- Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
-
 ## Centralized Alarm list
 
   UML Modeling
@@ -39,6 +35,10 @@ YANG generation CoreModel 1.4 -> positive feedback from Alex who implemented the
 
 - Alignment between alarm types in capability and configuration
 - Preference to have the same number of entries in capability and configuration
+
+## Mediator Instance Manager
+
+- Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
 
 
 END OF THE MEETING
