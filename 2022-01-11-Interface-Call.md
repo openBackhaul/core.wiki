@@ -24,16 +24,10 @@ Are there some now findings by mediator implementations to be discussed?
 
 ## Synchronization
 
-YANG generation CoreModel 1.4 -> positive feedback from Alex who implemented the current versions in NTSim for sync and core (checking must statement)
-
-- revision date in sync model -> UML should add the revision date
-- contact statement -> UML should get such info
-  - UML profile to be checked 
-
-Expected next changes
-- work on embedded clock -> move from core to synch
-
-- yang model to be uploaded in git hub
+YANG generation CoreModel 1.4 
+- update expected here: https://github.com/openBackhaul/core
+YANG generation SyncPac
+- update expected here: https://github.com/openBackhaul/synchronization
 
 ## Centralized Alarm list
 
