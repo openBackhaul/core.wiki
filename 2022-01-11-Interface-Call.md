@@ -25,9 +25,14 @@ Are there some now findings by mediator implementations to be discussed?
 ## Synchronization
 
 YANG generation CoreModel 1.4 
-- update expected here: https://github.com/openBackhaul/core
+- RC#1: https://github.com/openBackhaul/core
 YANG generation SyncPac
 - update expected here: https://github.com/openBackhaul/synchronization
+  - embedded-clock handling
+
+New issue to be addressed,
+Please follow: https://github.com/openBackhaul/core/issues/23
+AI for Martin: Create a proper proposal.
 
 ## Centralized Alarm list
 
@@ -49,13 +54,20 @@ YANG generation SyncPac
     - using profile ids as reference from resources (LTP, ...)
     - config of severity per profile and config for all resources pointing to a profile
 
+ **2022-01-11**
+  - List of AlarmType Definitions
+  - Configuration section for severity 
+    - config per instance required 
+
+  - AI to Operator representatives: use case description for severity assignment
+    - shall the severity be defined by network/topology applications only? 
+
+END OF THE MEETING
+
 
 ## Mediator Instance Manager
 
 - Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
-
-
-END OF THE MEETING
 
 ## Relation between planning and actual data from the network
 
