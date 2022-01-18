@@ -32,7 +32,8 @@ YANG generation SyncPac
   - embedded-clock handling
 
 Meeting (Prathiba, AlexW) was proponed to WED)
-[Core #22](https://github.com/openBackhaul/core/issues/22)
+
+ * [Core #22](https://github.com/openBackhaul/core/issues/22)
 
 
 ## Centralized Alarm list
