@@ -12,6 +12,40 @@ Are there some now findings by mediator implementations to be discussed?
 
  * none
 
+## Mediator Instance Manager
+
+- Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
+
+### Info and Updates
+
+by Thorsten - Spec published - https://github.com/openBackhaul/MediatorInstanceManager
+
+first server side implementation by Prathiba
+
+- https://github.com/openBackhaul/MediatorInstanceManager/tree/tsi/server
+
+- OAM layer implementation
+
+- Service layer implementation
+
+- App layer implementation
+
+- assumption: rest needs to be implemented by vendors
+
+- further implementation by Prathiba (and team) - common service for apps for release management and its traffic relationship - (pointers and data updates) for app handover
+
+Plan by vendors for Implementation
+
+- Clarification Process
+
+- general topics to by handled in this call
+
+- vendor specifics handled in individual calls 
+
+Further info
+
+- TEF internal meeting - all-hands-meeting - 150 participants - 5 most relevant projects for 2021 were high-lighted - 39k devices in live network - intent: to add more life to this projects - increased interested by transport business unit. Mediator instance manager will be first app in this software environment. 
+
 ## Issue tracking
 
 ### Issue to be approved tomorrow 
@@ -31,7 +65,7 @@ YANG generation SyncPac
 - update expected here: https://github.com/openBackhaul/synchronization
   - embedded-clock handling
 
-Meeting (Prathiba, AlexW) was proponed to WED)
+Meeting (Prathiba, AlexW) was proponed to WED
 
  * [Core #22](https://github.com/openBackhaul/core/issues/22)
 
@@ -64,12 +98,16 @@ Meeting (Prathiba, AlexW) was proponed to WED)
   - AI to Operator representatives: use case description for severity assignment
     - shall the severity be defined by network/topology applications only? 
 
+ **2022-01-18**
+
+ - severity configuration required
+ -  
+
+
+
 END OF THE MEETING
 
 
-## Mediator Instance Manager
-
-- Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
 
 ## Relation between planning and actual data from the network
 
