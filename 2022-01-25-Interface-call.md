@@ -10,7 +10,9 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator implementations to be discussed?
 
- * none
+### Question
+
+Need for a clarification regarding the expected handling of the "external-to-internal-vlan-id-mapping-list" parameter in "vlan-interface-configuration".
 
 ## ONF 5G-xHaul Group text
 
