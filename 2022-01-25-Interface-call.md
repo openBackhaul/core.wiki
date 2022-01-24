@@ -12,6 +12,22 @@ Are there some now findings by mediator implementations to be discussed?
 
  * none
 
+## ONF 5G-xHaul Group text
+
+_Another breakthrough in Software Defined Networking (SDN) for microwave transmission._
+
+_Mobile network automation presents a significant opportunity for the telecom industry to further reduce cost and improve service quality.  With thousands of network elements, the radio access network is a prime area of focus for automation innovation by mobile operators today._
+
+_An essential component of modern mobile network deployments, microwave links provide a cost efficient, rapid deployment option to connect radio units that can be sited for optimal coverage and performance.  As 5G networks continue to grow, this flexibility becomes more important and the volume and complexity of mobile backhaul continues to increase, placing ever more value on mobile network automation._
+
+_Achieving automation of microwave transmission requires a standardized management interface. The information and data models developed by ONF OTCC 5G-xHaul group resulted in a reference implementation integrating 40.000 microwave devices into an Open Daylight Controller,  operating in the Telefónica production network. _
+
+_All microwave devices in Telefónica’s mobile backhaul network are now accessible via a single harmonised API (ONF TR-532), which is the key enabler of a microservices architecture._
+
+_Special thanks to the ONF OTCC 5G-xHaul group contributors **and the partners of Telefónica**: Ericsson, highstreet technologies, Huawei, NEC, Nokia, SIAE Microelettronica, Telefónica, TechMahindra, ZTE_
+
+
+
 ## Mediator Instance Manager
 
 - Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
