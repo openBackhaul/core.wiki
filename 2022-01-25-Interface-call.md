@@ -14,6 +14,8 @@ Are there some now findings by mediator implementations to be discussed?
 
 ## ONF 5G-xHaul Group text
 
+Please see last modification in the last sentence highlighted in _**bold**_.
+
 _Another breakthrough in Software Defined Networking (SDN) for microwave transmission._
 
 _Mobile network automation presents a significant opportunity for the telecom industry to further reduce cost and improve service quality.  With thousands of network elements, the radio access network is a prime area of focus for automation innovation by mobile operators today._
