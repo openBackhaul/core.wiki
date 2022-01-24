@@ -28,42 +28,6 @@ _All microwave devices in Telefónica’s mobile backhaul network are now access
 
 _Special thanks to the ONF OTCC 5G-xHaul group contributors **and the partners of Telefónica**: Ericsson, highstreet technologies, Huawei, NEC, Nokia, SIAE Microelettronica, Telefónica, TechMahindra, ZTE_
 
-
-
-## Mediator Instance Manager
-
-- Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
-
-### Info and Updates
-
-by Thorsten - Spec published - https://github.com/openBackhaul/MediatorInstanceManager
-
-first server side implementation by Prathiba
-
-- https://github.com/openBackhaul/MediatorInstanceManager/tree/tsi/server
-
-- OAM layer implementation
-
-- Service layer implementation
-
-- App layer implementation
-
-- assumption: rest needs to be implemented by vendors
-
-- further implementation by Prathiba (and team) - common service for apps for release management and its traffic relationship - (pointers and data updates) for app handover
-
-Plan by vendors for Implementation
-
-- Clarification Process
-
-- general topics to by handled in this call
-
-- vendor specifics handled in individual calls 
-
-Further info
-
-- TEF internal meeting - all-hands-meeting - 150 participants - 5 most relevant projects for 2021 were high-lighted - 39k devices in live network - intent: to add more life to this projects - increased interested by transport business unit. Mediator instance manager will be first app in this software environment. 
-
 ## Issue tracking
 
 ### Issue to be approved tomorrow 
@@ -86,6 +50,11 @@ YANG generation SyncPac
 Meeting (Prathiba, AlexW) was proponed to WED
 
  * [Core #22](https://github.com/openBackhaul/core/issues/22)
+
+The meeting has happened. 
+- The fields are required and must not be removed.
+- The proposal by Prathiba was validated by AlexS.
+- The Issue should be updated according for further proceeding . 
 
 
 ## Centralized Alarm list
@@ -120,6 +89,10 @@ Meeting (Prathiba, AlexW) was proponed to WED
 
  - severity configuration required
  -  
+## Mediator Instance Manager
+
+- Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
+
 
 
 
