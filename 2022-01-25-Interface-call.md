@@ -19,7 +19,7 @@ Modifications in the document:
  * Gaps are allowed
  * No difference between holder object and connector object (both integer)
 
-Link to the updated [document](https://wiki.opennetworking.org/download/attachments/265093121/proposal-sequence-id.0.2.docx?api=v2) in ONF OTCC 5G-XHaul working documents.
+Link to the updated [document](https://wiki.opennetworking.org/download/attachments/265093121/proposal-sequence-id.0.2.docx?api=v2) in [ONF OTCC 5G-XHaul working documents](https://wiki.opennetworking.org/display/OTCC/5G-xHaul+working+documents).
 
 
 ### Question
