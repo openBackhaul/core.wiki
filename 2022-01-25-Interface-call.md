@@ -29,6 +29,8 @@ Related issue [Equipment #17](https://github.com/openBackhaul/equipment/issues/1
 
 Need for a clarification regarding the expected handling of the "external-to-internal-vlan-id-mapping-list" parameter in "vlan-interface-configuration".
 
+Please see: [document](https://wiki.opennetworking.org/download/attachments/265093121/ExternalToInternalVlanIdTranslation.pdf?api=v2)
+
  * The use case for C-VLAN/S-VLAN mapping is currently not supported by the VLAN Interface PAC
 
  * The modification on the external-to-internal-vlan-mapping-list will be done using standard NETCONF functions (no extra yang-RPC).
