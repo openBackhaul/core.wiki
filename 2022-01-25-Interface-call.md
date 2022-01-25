@@ -25,12 +25,13 @@ The content of the document should be/could be integrated into TransmitterEquipm
 
 Related issue [Equipment #17](https://github.com/openBackhaul/equipment/issues/17) - further tasks should be documented in GitHub. 
 
-
-
-
 ### Question
 
 Need for a clarification regarding the expected handling of the "external-to-internal-vlan-id-mapping-list" parameter in "vlan-interface-configuration".
+
+ * The use case for C-VLAN/S-VLAN mapping is currently not supported by the VLAN Interface PAC
+
+ * The modification on the external-to-internal-vlan-mapping-list will be done using standard NETCONF functions (no extra yang-RPC).
 
 ## ONF 5G-xHaul Group text
 
@@ -48,34 +49,7 @@ _All microwave devices in Telefónica’s mobile backhaul network are now access
 
 _Special thanks to the ONF OTCC 5G-xHaul group contributors **and the partners of Telefónica**: Ericsson, highstreet technologies, Huawei, NEC, Nokia, SIAE Microelettronica, Telefónica, TechMahindra, ZTE_
 
-## Issue tracking
-
-### Issue to be approved tomorrow 
-
- * none
-
-### Issues to be approved next week
-
- * [Core #23](https://github.com/openBackhaul/core/issues/23)
- * [Equipment #16](https://github.com/openBackhaul/equipment/issues/16)
-
-## Synchronization
-
-YANG generation CoreModel 1.4 
-- RC#1: https://github.com/openBackhaul/core
-YANG generation SyncPac
-- update expected here: https://github.com/openBackhaul/synchronization
-  - embedded-clock handling
-
-Meeting (Prathiba, AlexW) was proponed to WED
-
- * [Core #22](https://github.com/openBackhaul/core/issues/22)
-
-The meeting has happened. 
-- The fields are required and must not be removed.
-- The proposal by Prathiba was validated by AlexS.
-- The Issue should be updated according for further proceeding . 
-
+Next step: Martin provide text to Lyndon.
 
 ## Centralized Alarm list
 
@@ -108,13 +82,44 @@ The meeting has happened.
  **2022-01-18**
 
  - severity configuration required
- -  
+
+ **2022-01-25**
+ 
+ - agreement of modelling reached on Thursday 2022-01-20
+
+## Issue tracking
+
+### Issue to be approved tomorrow 
+
+ * [Core #23](https://github.com/openBackhaul/core/issues/23)
+ * [Equipment #16](https://github.com/openBackhaul/equipment/issues/16)
+
+### Issues to be approved next week
+
+ * ?
+
+## Synchronization
+
+YANG generation CoreModel 1.4 
+- RC#1: https://github.com/openBackhaul/core
+YANG generation SyncPac
+- update expected here: https://github.com/openBackhaul/synchronization
+  - embedded-clock handling
+
+Meeting (Prathiba, AlexW) was proponed to WED
+
+ * [Core #22](https://github.com/openBackhaul/core/issues/22)
+
+The meeting has happened. 
+- The fields are required and must not be removed.
+- The proposal by Prathiba was validated by AlexS.
+- The Issue should be updated according for further proceeding . 
+
 ## Mediator Instance Manager
 
 - Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
 
-
-
+- Clarification questions can be raised in future call. 
 
 END OF THE MEETING
 
