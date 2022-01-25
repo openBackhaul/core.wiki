@@ -19,6 +19,8 @@ Modifications in the document:
  * Gaps are allowed
  * No difference between holder object and connector object (both integer)
 
+Link to the updated [document](https://wiki.opennetworking.org/download/attachments/265093121/proposal-sequence-id.0.2.docx?api=v2):
+
 
 ### Question
 
