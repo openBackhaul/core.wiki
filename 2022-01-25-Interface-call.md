@@ -21,6 +21,12 @@ Modifications in the document:
 
 Link to the updated [document](https://wiki.opennetworking.org/download/attachments/265093121/proposal-sequence-id.0.2.docx?api=v2) in [ONF OTCC 5G-XHaul working documents](https://wiki.opennetworking.org/display/OTCC/5G-xHaul+working+documents).
 
+The content of the document should be/could be integrated into TransmitterEquipment document. 
+
+Related issue [Equipment #17](https://github.com/openBackhaul/equipment/issues/17) - further tasks should be documented in GitHub. 
+
+
+
 
 ### Question
 
