@@ -15,9 +15,9 @@ Are there some now findings by mediator implementations to be discussed?
 Update regarding "sequence-id" document
 
 Modifications in the document:
-•	value-name: "sequence-id" : integer
-•	Gaps are allowed
-•	No difference between holder object and connector object (both integer)
+ * value-name: "sequence-id" : integer
+ * Gaps are allowed
+ * No difference between holder object and connector object (both integer)
 
 
 ### Question
