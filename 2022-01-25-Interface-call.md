@@ -10,6 +10,16 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator implementations to be discussed?
 
+### Info
+
+Update regarding "sequence-id" document
+
+Modifications in the document:
+•	value-name: "sequence-id" : integer
+•	Gaps are allowed
+•	No difference between holder object and connector object (both integer)
+
+
 ### Question
 
 Need for a clarification regarding the expected handling of the "external-to-internal-vlan-id-mapping-list" parameter in "vlan-interface-configuration".
