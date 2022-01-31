@@ -22,7 +22,7 @@ Are there some now findings by mediator implementations to be discussed?
 
 ## Synchronization
 
-Impact on SynchModel
+Impact on SyncModel
 
 - Proposal for UML related to [Sync #8](https://github.com/openBackhaul/synchronization/issues/8)
   
