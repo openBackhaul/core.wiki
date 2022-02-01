@@ -8,7 +8,11 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 ## Q/A
 
-Are there some now findings by mediator implementations to be discussed?
+Are there some now findings by mediator and mediator instance manager implementations to be discussed?
+
+ * none
+
+ * Info: Nokia, NEC both native support - no mediator instance manager implementation necessary 
 
 ## Issue tracking
 
@@ -44,7 +48,7 @@ END OF THE MEETING
 
 Related issue [Equipment #17](https://github.com/openBackhaul/equipment/issues/17) - further tasks should be documented in GitHub. 
 
-Examples by AlexW
+Examples by AlexW for tomorrow - 2022-02-02
 
 ## Mediator Instance Manager
 
