@@ -1,4 +1,4 @@
-2022-01-25 | 03:00 EST | **08:00 UTC** | 08:00 GMT | 09:00 CET | 10:00 EET | 13:30 IST | 16:00 CST |
+2022-02-01 | 03:00 EST | **08:00 UTC** | 08:00 GMT | 09:00 CET | 10:00 EET | 13:30 IST | 16:00 CST |
 
 Duration: 1h
 
@@ -14,11 +14,15 @@ Are there some now findings by mediator implementations to be discussed?
 
 ### Issue to be approved tomorrow 
 
- *  none
+ * none
 
 ### Issues to be approved next week
 
  * none
+
+## Centralized Alarm list
+
+  UML Modeling
 
 ## Synchronization
 
@@ -33,15 +37,14 @@ Impact on SyncModel
 
   But values for encompassed-clock and phase-aligned-clock should be "constrained" by the values for embedded-clock.
   Such concept should lead to a must statement in YANG.
-  
 
-## Centralized Alarm list
-
-  UML Modeling
+END OF THE MEETING  
 
 ## Sequence-ID
 
 Related issue [Equipment #17](https://github.com/openBackhaul/equipment/issues/17) - further tasks should be documented in GitHub. 
+
+Examples by AlexW
 
 ## Mediator Instance Manager
 
@@ -49,7 +52,7 @@ Related issue [Equipment #17](https://github.com/openBackhaul/equipment/issues/1
 
 - Clarification questions can be raised in future call. 
 
-END OF THE MEETING
+
 
 
 
