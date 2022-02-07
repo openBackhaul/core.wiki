@@ -39,6 +39,7 @@ Impact on SyncModel
 
   But values for encompassed-clock and phase-aligned-clock should be "constrained" by the values for embedded-clock.
   Such concept should lead to a must statement in YANG.
+  The model above was confirmed by IISOMI ([2022-02-04]())
 
 END OF THE MEETING  
 
