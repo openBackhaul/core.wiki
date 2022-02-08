@@ -10,7 +10,13 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator and mediator instance manager implementations to be discussed?
 
- * none
+ * [ONF blog](https://opennetworking.org/news-and-events/blog/telefonica-manages-40k-microwave-5g-backhaul-systems-using-tr-532-standard-management-interface/) 
+
+ * Firmware model implementation
+ * Backup and restore
+   * on the list for subjects to be discussed
+   * pre-condition for firmware updates
+   * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
 
 ## Issue tracking
 
@@ -25,6 +31,15 @@ Are there some now findings by mediator and mediator instance manager implementa
 ## Centralized Alarm list
 
   UML Modeling
+
+  * alarm type uniqueness across device-firmware-versions (device firmware will be vendor and device type specific)
+    * string vs yang-identities
+    * info: yang and other schema formats are available northbound of the controller for applications. 
+    * for yang-identities there is some effort to create and yang module in addition
+
+  * How to automate consequence actions for device-specific alarms?
+    * external document (customer documentation)
+
 
 ## Synchronization
 
