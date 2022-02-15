@@ -10,27 +10,34 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator and mediator instance manager implementations to be discussed?
 
- * [ONF blog](https://opennetworking.org/news-and-events/blog/telefonica-manages-40k-microwave-5g-backhaul-systems-using-tr-532-standard-management-interface/) 
-
- * Firmware model implementation
- * Backup and restore
-   * on the list for subjects to be discussed
-   * pre-condition for firmware updates
-   * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
+- none
 
 ## Issue tracking
 
 ### Issue to be approved tomorrow 
 
- * none
+ * [Equipment # 17](https://github.com/openBackhaul/equipment/issues/17)
 
 ### Issues to be approved next week
 
- * none
+ * [Equipment #19](https://github.com/openBackhaul/equipment/issues/19)
 
 ## Centralized Alarm list
 
   UML Modeling
+
+  * Result of discussion last Thursday
+    - Severity configuration for service-affecting and non-service-affecting alarms
+    - Definition for "service-affecting" and "non-service-affecting"
+      - Definition is "node dependent"?? 
+      - Terms were mentioned by ITU-T X.733.
+        - service-affecting -> is traffic (payload/user-plane/data-plane) affecting (??)
+        - https://forge.etsi.org/api/nfv/sol005-master/19/SOL005-NSFaultManagement-API.pdf (thanks Nader)
+
+      - Example: 1+1 Protection - a LOS is "non-service-affecting" due to the protection configuration
+
+      
+
 
   * alarm type uniqueness across device-firmware-versions (device firmware will be vendor and device type specific)
     * string vs yang-identities
@@ -55,6 +62,10 @@ Impact on SyncModel
   But values for encompassed-clock and phase-aligned-clock should be "constrained" by the values for embedded-clock.
   Such concept should lead to a must statement in YANG.
   The model above was confirmed by IISOMI ([2022-02-04]())
+
+## Backup and restore
+   * pre-condition for firmware updates
+   * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
 
 END OF THE MEETING  
 
@@ -83,7 +94,7 @@ Examples by AlexW for tomorrow - 2022-02-02
   * Centralized Alarm List                         (target to be available as YANG in 2022-02)
   * Mediator Instance Manager                      (target to be available as OpenAPI, LoadFile, test-cases in 2021-12(?))
     (REST for Mediators not for devices)
-    (reusable component to be prepared)             
+    (reusable component to be prepared)        
 
 - proposed official ONF **TR532 2.0**
   - Sync and the updates of the CoreModel 1.4 yang
