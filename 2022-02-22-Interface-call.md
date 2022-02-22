@@ -18,35 +18,31 @@ Are there some now findings by mediator and mediator instance manager implementa
 
  * [Equipment #19](https://github.com/openBackhaul/equipment/issues/19)
 
+INFO: 
+ * SFP is already in the CoreModel 1.4
+ * CIRCUT_PACKs are cards.
+
 ### Issues to be approved next week
 
  * none
 
 ## Centralized Alarm list
 
-  UML Modeling
+ UML Modeling
 
-  * Result of discussion last Thursday
-    - Severity configuration for service-affecting and non-service-affecting alarms
-    - Definition for "service-affecting" and "non-service-affecting"
-      - Definition is "node dependent"?? 
-      - Terms were mentioned by ITU-T X.733.
-        - service-affecting -> is traffic (payload/user-plane/data-plane) affecting (??)
-        - https://forge.etsi.org/api/nfv/sol005-master/19/SOL005-NSFaultManagement-API.pdf (thanks Nader)
+ * Configuration part finalized last Thursday
 
-      - Example: 1+1 Protection - a LOS is "non-service-affecting" due to the protection configuration
+ * Next step: Notification Syntax
+   * What are the attributes of the AlarmNotification?
+   * All attributes for the AlarmRecord should be notified.
+   * enum with severity without "cleared" are used for configuration and capability
+   * enum with severity including "cleared" are used for current-alarm-records and alarm-notifications
 
-      
-
-
-  * alarm type uniqueness across device-firmware-versions (device firmware will be vendor and device type specific)
-    * string vs yang-identities
-    * info: yang and other schema formats are available northbound of the controller for applications. 
-    * for yang-identities there is some effort to create and yang module in addition
-
-  * How to automate consequence actions for device-specific alarms?
-    * external document (customer documentation)
-
+ * Modelling principals are completed
+   * UML model will be placed here: https://github.com/openBackhaul/alarms
+   * Prathiba is going to generate a yang. 
+   * all previous Alarm Models per PAC will be removed - documented by Issues. 
+     * changes expected in configuration, capability, removal of CurrentAlarmLists 
 
 ## Synchronization
 
@@ -62,6 +58,11 @@ Impact on SyncModel
   But values for encompassed-clock and phase-aligned-clock should be "constrained" by the values for embedded-clock.
   Such concept should lead to a must statement in YANG.
   The model above was confirmed by IISOMI ([2022-02-04]())
+
+* SyncModel and CoreModel are stable
+  * "must" statement are going to be implemented by uml-to-yang tool
+  * Prathiba is going to provide a new yang
+
 
 ## Backup and restore
    * pre-condition for firmware updates
