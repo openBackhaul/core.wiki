@@ -104,7 +104,8 @@ Examples by AlexW for tomorrow - 2022-02-02
   - all currently implemented pre-TR532 2.0 -> PACs
 
 - proposed official ONF **TR532 2.1**
-  - LLDP
+  - Backup and Restore 
+  - LLDP -> related automatic link discovery 
 
 - proposed official ONF **TR532 3.0**
   - CoreModel 1.5
