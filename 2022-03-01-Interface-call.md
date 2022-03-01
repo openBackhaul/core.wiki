@@ -14,7 +14,7 @@ Are there some now findings by mediator and mediator instance manager implementa
 * Possible Solutions
   * see comment by Daniela: type instance-identifier
   * discussion about union, string, instance-identifier and how to translate
-  * working assumption: go with uml:InstanceIdentifier to be translatated to yang build-in type "instance-identifier". In this case the sub-resource (local-id) can be removed. 
+  * working assumption: go with uml:InstanceIdentifier to be translated to yang build-in type "instance-identifier". In this case the sub-resource (local-id) can be removed. 
 
 ## Issue tracking
 
