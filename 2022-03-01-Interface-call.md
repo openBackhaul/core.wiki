@@ -10,7 +10,11 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator and mediator instance manager implementations to be discussed?
 
-- none
+* new issue related to alarms: [Alarms #6](https://github.com/openBackhaul/alarms/issues/6)
+* Possible Solutions
+  * see comment by Daniela: type instance-identifier
+  * discussion about union, string, instance-identifier and how to translate
+  * working assumption: go with uml:InstanceIdentifier to be translatated to yang build-in type "instance-identifier". In this case the sub-resource (local-id) can be removed. 
 
 ## Issue tracking
 
