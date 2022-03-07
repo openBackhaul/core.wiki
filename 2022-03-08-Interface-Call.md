@@ -28,6 +28,7 @@ Are there some now findings by mediator and mediator instance manager implementa
  * [Alarms #6](https://github.com/openBackhaul/alarms/issues/6) is CLOSED - YANG available
  * [Alarms #7](https://github.com/openBackhaul/alarms/issues/7) is CLOSED - YANG available
  * [Alarms #8](https://github.com/openBackhaul/alarms/issues/8) is CLOSED - YANG available 
+ * Issues were created to remove AlarmModel from PACs.
 
 ## Synchronization
 
