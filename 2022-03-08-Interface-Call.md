@@ -25,8 +25,9 @@ Are there some now findings by mediator and mediator instance manager implementa
 ## Centralized Alarm list
 
  * Please see: https://github.com/openBackhaul/alarms/tree/tsi
- * [Alarms #6](https://github.com/openBackhaul/alarms/issues/6) is CLOSED
-
+ * [Alarms #6](https://github.com/openBackhaul/alarms/issues/6) is CLOSED - YANG available
+ * [Alarms #7](https://github.com/openBackhaul/alarms/issues/7) is CLOSED - YANG available
+ * [Alarms #8](https://github.com/openBackhaul/alarms/issues/8) is CLOSED - YANG available 
 
 ## Synchronization
 
@@ -49,10 +50,6 @@ Examples by AlexW for tomorrow - 2022-02-02
 - Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
 
 - Clarification questions can be raised in future call. 
-
-
-
-
 
 ## Modeling Roadmap
 
