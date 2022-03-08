@@ -30,6 +30,16 @@ Are there some now findings by mediator and mediator instance manager implementa
  * [Alarms #8](https://github.com/openBackhaul/alarms/issues/8) is CLOSED - YANG available 
  * Issues were created to remove AlarmModel from PACs.
 
+## Open issues: Air Interface
+
+ * Please see comments: [AirInterface #46](https://github.com/openBackhaul/airInterface/issues/46)
+
+
+END OF THE MEETING  
+
+
+
+
 ## Synchronization
 
  * Please see: https://github.com/openBackhaul/synchronization/tree/tsi
@@ -38,7 +48,6 @@ Are there some now findings by mediator and mediator instance manager implementa
    * pre-condition for firmware updates
    * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
 
-END OF THE MEETING  
 
 ## Sequence-ID
 
