@@ -20,34 +20,25 @@ Are there some now findings by mediator and mediator instance manager implementa
 
 ### Issues to be approved next week
 
- * none
-
-## Centralized Alarm list
-
- * Please see: https://github.com/openBackhaul/alarms/tree/tsi
- * [Alarms #6](https://github.com/openBackhaul/alarms/issues/6) is CLOSED - YANG available
- * [Alarms #7](https://github.com/openBackhaul/alarms/issues/7) is CLOSED - YANG available
- * [Alarms #8](https://github.com/openBackhaul/alarms/issues/8) is CLOSED - YANG available 
- * Issues were created to remove AlarmModel from PACs.
-
-## Open issues: Air Interface
-
- * Please see comments: [AirInterface #46](https://github.com/openBackhaul/airInterface/issues/46)
+ * [AirInterface #46](https://github.com/openBackhaul/airInterface/issues/46)
+ * [Ethernet Container #39](https://github.com/openBackhaul/ethernetContainer/issues/39)
 
 
 END OF THE MEETING  
 
+## Centralized Alarm list
 
-
+ * no content
 
 ## Synchronization
 
- * Please see: https://github.com/openBackhaul/synchronization/tree/tsi
+ * no content
 
 ## Backup and restore
-   * pre-condition for firmware updates
-   * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
 
+ * pre-condition for firmware updates
+ * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
+ * [Requirements from TEF](https://github.com/openBackhaul/firmware/blob/tsp/BackUpAndRestore/BackUpAndRestoreRequirements.md)
 
 ## Sequence-ID
 
