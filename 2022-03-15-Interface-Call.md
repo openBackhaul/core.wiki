@@ -23,6 +23,17 @@ Are there some now findings by mediator and mediator instance manager implementa
  * [AirInterface #46](https://github.com/openBackhaul/airInterface/issues/46)
  * [Ethernet Container #39](https://github.com/openBackhaul/ethernetContainer/issues/39)
 
+## Further YANG generations
+
+ *  wire interface
+ * ...
+
+## Backup and restore
+
+ * pre-condition for firmware updates
+ * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
+ * [Requirements from TEF](https://github.com/openBackhaul/firmware/blob/tsp/BackUpAndRestore/BackUpAndRestoreRequirements.md)
+
 
 END OF THE MEETING  
 
@@ -33,12 +44,6 @@ END OF THE MEETING
 ## Synchronization
 
  * no content
-
-## Backup and restore
-
- * pre-condition for firmware updates
- * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
- * [Requirements from TEF](https://github.com/openBackhaul/firmware/blob/tsp/BackUpAndRestore/BackUpAndRestoreRequirements.md)
 
 ## Sequence-ID
 
