@@ -25,14 +25,33 @@ Are there some now findings by mediator and mediator instance manager implementa
 
 ## Further YANG generations
 
- *  wire interface
- * ...
+... after all issues are resolved for PACs
+
+ * Wire interface
+ * MAC interface
+
+YANG should be provided until end of this week.
+
+Next PACs (PAC name, open issues / total number of issues)
+
+ *    tdmContainer 0/3
+ *    hybridMwStructure 0/2
+ *    pureEthernetStructure 0/1
+ *    vlanInterface 0/1
+ *    airInterface 1/18
+ *    ethernetContainer 1/20
 
 ## Backup and restore
 
  * pre-condition for firmware updates
  * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
  * [Requirements from TEF](https://github.com/openBackhaul/firmware/blob/tsp/BackUpAndRestore/BackUpAndRestoreRequirements.md)
+
+ * Backup and Restore Operations
+   * backup configuration to FTP server
+   * restore configuration from FTP server AND activate
+   * abord operation individual for backup and restore
+   * rollback to previous configuration stored in the device
 
 
 END OF THE MEETING  
