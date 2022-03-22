@@ -27,10 +27,9 @@ Are there some now findings by mediator and mediator instance manager implementa
 
 ... after all issues are resolved for PACs
 
- * Wire interface
- * MAC interface
+ * Wire interface [new yangs](https://github.com/openBackhaul/wireInterface/blob/tsp/WireInterface_2.0.0-tsp.220314.1810+yang.1.zip)
+ * MAC interface [new yangs](https://github.com/openBackhaul/macInterface/blob/tsp/MacInterface_1.0.0-tsp.220314.1200%2Byang.1.zip)
 
-YANG should be provided until end of this week.
 
 Next PACs (PAC name, open issues / total number of issues)
 
