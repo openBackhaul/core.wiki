@@ -17,6 +17,7 @@ Are there some now findings by mediator and mediator instance manager implementa
 ### Issue to be approved tomorrow 
 
  * [AirInterface #46](https://github.com/openBackhaul/airInterface/issues/46)
+   * plus similar issues for other PACs
  * [Ethernet Container #39](https://github.com/openBackhaul/ethernetContainer/issues/39)
 
 ### Issues to be approved next week
@@ -29,7 +30,6 @@ Are there some now findings by mediator and mediator instance manager implementa
 
  * Wire interface [new yangs](https://github.com/openBackhaul/wireInterface/blob/tsp/WireInterface_2.0.0-tsp.220314.1810+yang.1.zip)
  * MAC interface [new yangs](https://github.com/openBackhaul/macInterface/blob/tsp/MacInterface_1.0.0-tsp.220314.1200%2Byang.1.zip)
-
 
 Next PACs (PAC name, open issues / total number of issues)
 
@@ -46,11 +46,27 @@ Next PACs (PAC name, open issues / total number of issues)
  * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
  * [Requirements from TEF](https://github.com/openBackhaul/firmware/blob/tsp/BackUpAndRestore/BackUpAndRestoreRequirements.md)
 
- * Backup and Restore Operations
-   * backup configuration to FTP server
-   * restore configuration from FTP server AND activate
-   * abord operation individual for backup and restore
-   * rollback to previous configuration stored in the device
+ * Feedback from Nader 
+   * further feedback expected form NEC experts
+   * expectations the the device is FTP client might be different (FTP server on the device)
+     * trigger needed to collect the backup (first idea: same backup operation for all cases but would require optional parameters for the different cases)
+     * file transfer is triggered by app layer
+   * rollback might be automatically in case of failure
+     * no manual rollback after successful operations (which might be ok, because a new restore could be triggered)
+
+ * Continue with the UML specifications
+   * Feedback from vendors about the operations discussed 2 weeks ago 
+     * especially restart operation is not available for now (as currently available in implementations)
+     * restore operator in some(!) implementation is "only" file downlead - manually "apply" which triggers a restart is required. 
+     * applyRestoreOperation (opetional, and with no parameters)
+
+   * status
+     * backupOperationStatus
+     * restartOperationStatus
+
+
+
+
 
 
 END OF THE MEETING  
