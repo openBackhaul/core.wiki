@@ -62,12 +62,7 @@ Next PACs (PAC name, open issues / total number of issues)
 
    * status
      * backupOperationStatus
-     * restartOperationStatus
-
-
-
-
-
+     * restoreOperationStatus
 
 END OF THE MEETING  
 
