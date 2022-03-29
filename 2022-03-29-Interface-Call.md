@@ -27,6 +27,7 @@ Are there some now findings by mediator and mediator instance manager implementa
 Note:
  * Empty repos where from the "[overview](https://github.com/openBackhaul/Overview)"
  * bold marked repos on the "overview" are available - meaning all issues are addressed in UML and YANG
+ * VLAN-FD issues needs to be addressed next for 2.0 version
 
 ## Backup and restore
 
