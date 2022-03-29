@@ -10,7 +10,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator and mediator instance manager implementations to be discussed?
 
- * none
+ * by Prathiba: [Ethernet Container #36](https://github.com/openBackhaul/ethernetContainer/issues/36)
 
 ## Issue tracking
 
