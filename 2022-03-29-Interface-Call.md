@@ -24,19 +24,9 @@ Are there some now findings by mediator and mediator instance manager implementa
 
 ## Further YANG generations
 
-... after all issues are resolved for PACs
-
- * Wire interface [new yangs](https://github.com/openBackhaul/wireInterface/blob/tsp/WireInterface_2.0.0-tsp.220314.1810+yang.1.zip)
- * MAC interface [new yangs](https://github.com/openBackhaul/macInterface/blob/tsp/MacInterface_1.0.0-tsp.220314.1200%2Byang.1.zip)
-
-Next PACs (PAC name, open issues / total number of issues)
-
- *    tdmContainer 0/3
- *    hybridMwStructure 0/2
- *    pureEthernetStructure 0/1
- *    vlanInterface 0/1
- *    airInterface 1/18
- *    ethernetContainer 1/20
+Note:
+ * Empty repos where from the "[overview](https://github.com/openBackhaul/Overview)"
+ * bold marked repos on the "overview" are available - meaning all issues are addressed in UML and YANG
 
 ## Backup and restore
 
