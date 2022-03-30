@@ -81,6 +81,7 @@ Examples by AlexW for tomorrow - 2022-02-02
 - proposed official ONF **TR532 2.1**
   - Backup and Restore 
   - LLDP -> related automatic link discovery 
+  - SVLAN
 
 - proposed official ONF **TR532 3.0**
   - CoreModel 1.5
