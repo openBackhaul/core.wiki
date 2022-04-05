@@ -10,8 +10,8 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator and mediator instance manager implementations to be discussed?
 
-
  * Action item for Alex about leaf-list filtering 
+ * QoS topic
 
 ## Issue tracking
 
