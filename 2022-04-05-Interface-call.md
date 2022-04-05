@@ -45,7 +45,9 @@ Authorization: Basic {{sdnrUsername}} {{sdnrPassword}}
 ```
 
 
- * QoS topic
+ * HQoS topic
+ 
+   * complex HQoS configuration in TEF Germany network will be reverted.
 
 ## Issue tracking
 
@@ -55,7 +57,26 @@ Authorization: Basic {{sdnrUsername}} {{sdnrPassword}}
 
 ### Issues to be approved next week
 
- * none
+ * 2 issues vlanInterface
+
+## Scheduler Profiles required?
+
+ * [EthernetContainer #40](https://github.com/openBackhaul/ethernetContainer/issues/40)
+ * new profile in UML for scheduler
+ * new repo is available
+ * AI to all: please check
+
+## ingress-policing-profile needs to be removed from both UML and YANG 
+
+ * [EthernetContainer #39](https://github.com/openBackhaul/ethernetContainer/issues/39)
+ * new profile in UML for scheduler
+ * new repo is available
+ * AI to all: please check
+
+## Synchronization
+
+ * issue with setting the stereotype, which require deep review.
+ * reason for the issue: categories capability/status/configuration are missing 
 
 ## Further YANG generations
 
