@@ -27,6 +27,7 @@ List of "open" issues across openBackhaul.
 * [Synchronization](https://github.com/openBackhaul/synchronization/issues)
 * [Co-Channel Profile](https://github.com/openBackhaul/coChannelProfile/issues)
 * [Layer3 VPN Profile](https://github.com/openBackhaul/l3vpnProfile/issues)
+* [Policing Profile](https://github.com/openBackhaul/policingProfile)
 * [QoS Profile](https://github.com/openBackhaul/qosProfile/issues)
 * [Scheduler Profile](https://github.com/openBackhaul/schedulerProfile/issues)
 * [LTP Augment](https://github.com/openBackhaul/ltpAugment/issues)
