@@ -1,4 +1,4 @@
-2022-04-05 | 03:00 EST | **08:00 UTC** | 08:00 GMT | 09:00 CET | 10:00 EET | 13:30 IST | 16:00 CST |
+2022-04-05 | 03:00 EST | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
 
 Duration: 1h
 
@@ -9,6 +9,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 ## Q/A
 
 Are there some now findings by mediator and mediator instance manager implementations to be discussed?
+
 
  * Action item for Alex about leaf-list filtering 
 
