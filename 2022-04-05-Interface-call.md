@@ -11,6 +11,40 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 Are there some now findings by mediator and mediator instance manager implementations to be discussed?
 
  * Action item for Alex about leaf-list filtering 
+   * restconf:GET entire list using ?fields=<leaf-list-name> // Note addressing a single entire does not make much sense because the key=value must be known in advance. 
+   * add -> restconf:PUT request with ../<leaf-list-name>="new-value"
+   * delete -> restconf:DELETE request with ../<leaf-list-name>="value"
+   * conclusion same behavior as for list
+
+**Example with core-model-1-4:control-construct/address**
+
+```
+### @name getControlConstructAddress
+GET {{baseUrl}}/rests/data/network-topology:network-topology/topology=topology-netconf/node={{mountpointName}}/yang-ext:mount/core-model-1-4:control-construct?fields=address
+Content-Type: {{contentType}}
+Accept: {{accept}}
+Authorization: Basic {{sdnrUsername}} {{sdnrPassword}}
+
+### @name putControlConstructAddress
+PUT {{baseUrl}}/rests/data/network-topology:network-topology/topology=topology-netconf/node={{mountpointName}}/yang-ext:mount/core-model-1-4:control-construct/address=cdef
+Content-Type: {{contentType}}
+Accept: {{accept}}
+Authorization: Basic {{sdnrUsername}} {{sdnrPassword}}
+
+{
+    "address": [
+      "cdef"
+    ]
+}
+
+### @name deleteControlConstructAddress
+DELETE {{baseUrl}}/rests/data/network-topology:network-topology/topology=topology-netconf/node={{mountpointName}}/yang-ext:mount/core-model-1-4:control-construct/address=1234
+Content-Type: {{contentType}}
+Accept: {{accept}}
+Authorization: Basic {{sdnrUsername}} {{sdnrPassword}}
+```
+
+
  * QoS topic
 
 ## Issue tracking
