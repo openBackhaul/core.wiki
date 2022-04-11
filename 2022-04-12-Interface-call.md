@@ -23,31 +23,10 @@ Are there some now findings by mediator and mediator instance manager implementa
 
  * none
 
-## Scheduler Profiles required?
-
- * [EthernetContainer #40](https://github.com/openBackhaul/ethernetContainer/issues/40)
- * new profile in UML for scheduler
- * new repo is available
- * AI to all: please check
-
-## ingress-policing-profile needs to be removed from both UML and YANG 
-
- * [EthernetContainer #39](https://github.com/openBackhaul/ethernetContainer/issues/39)
- * new profile in UML for scheduler
- * new repo is available
- * AI to all: please check
-
 ## Synchronization
 
  * issue with setting the stereotype, which require deep review.
  * reason for the issue: categories capability/status/configuration are missing 
-
-## Further YANG generations
-
-Note:
- * Empty repos where from the "[overview](https://github.com/openBackhaul/Overview)"
- * bold marked repos on the "overview" are available - meaning all issues are addressed in UML and YANG
- * VLAN-FD issues needs to be addressed next for 2.0 version
 
 ## Backup and restore
 
