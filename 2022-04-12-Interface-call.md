@@ -23,11 +23,44 @@ Are there some now findings by mediator and mediator instance manager implementa
 
  * none
 
+## influencing yang output by UML
+
+ * mandatory statement in yang by UML to YANG
+   * useful for RPCs
+   * useful in notifications
+     * issue when shared association are used? 
+     * type leafref is used or instance-identifier
+       * in case of instance-identifier 
+       * so the instance-identifier attributes must get the mandatory statement = true
+            ??? UML for all: multiplicity should be [1] or [1..*] or [2..*]
+
+         *  create-object notification and attribute-value-change-notification
+            must get required-instance = true 
+         *  delete-object-notification
+            must get required-instance = false 
+
+   * Proposal: new value in uml-profile - or even a new profile - gives an indication how yang to be generated
+   * AI: Martin/Bernd: check existing solution and/or create such uml-profile > gendoc 
+   * Prathiba: multiplicity + default value and tool-intelligence 
+
 ## Synchronization
 
  * issue with setting the stereotype, which require deep review.
  * reason for the issue: categories capability/status/configuration are missing 
  * https://github.com/openBackhaul/synchronization/issues
+
+ * "refactoring" the "structure" for the sync-model
+ * draft available in repo by Prathiba
+ * [gendoc](https://github.com/openBackhaul/synchronization/blob/tsi/Synchronization_1.0.0-tsp.220406.1230+gendoc.1.doc) 
+   * to be commented with units, integer-bit-length, default values,  ...
+   *  which enums are default - "not-yet-defined" used to indicate "not supported" - what if mandatory?
+
+## Equipment
+
+ * SDN vs tool vs legacy
+ * info in key/value pairs
+ * requires a separate document for explanation - no code automation
+ * better way might equipment augmentation model
 
 ## Backup and restore
 
