@@ -41,26 +41,6 @@ Are there some now findings by mediator and mediator instance manager implementa
 
 END OF THE MEETING  
 
-## Centralized Alarm list
-
- * no content
-
-## Synchronization
-
- * no content
-
-## Sequence-ID
-
-Related issue [Equipment #17](https://github.com/openBackhaul/equipment/issues/17) - further tasks should be documented in GitHub. 
-
-Examples by AlexW for tomorrow - 2022-02-02
-
-## Mediator Instance Manager
-
-- Link to [recording](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/ldr.php?RCID=1f53dcea407cc04ed306d361bac7cf5b)
-
-- Clarification questions can be raised in future call. 
-
 ## Modeling Roadmap
 
 - update sequence to pre-MW-2.0-yangs
