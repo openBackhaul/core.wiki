@@ -27,6 +27,7 @@ Are there some now findings by mediator and mediator instance manager implementa
 
  * issue with setting the stereotype, which require deep review.
  * reason for the issue: categories capability/status/configuration are missing 
+ * https://github.com/openBackhaul/synchronization/issues
 
 ## Backup and restore
 
