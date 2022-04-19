@@ -10,7 +10,47 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator and mediator instance manager implementations to be discussed?
 
- * none
+### Question about profiles
+
+ * Handling of profile
+   * no capabilities if no profile 
+   * first assumption 
+     * a "default" profile exists always, (if the device is managed by profiles) 
+     * maybe a default profile with default values only 
+
+ * note: profile configuration is in-variant after creation
+
+Discussion:
+
+List of Profiles
+
+**coChannelProfile** : Groups of microwave radio interfaces, which are using the same frequency channel
+- is there a co-channel-profile by default?
+-- first comment: exists only if xpic (xpic_is_on = true) is configured 
+   -> further details to be checked as behavior and implementation is device type specific.
+
+**l3vpnProfile** : Layer 3 Virtual Private Networks
+- skip
+
+**policingProfile** :
+- to be checked by vendors
+
+**qosProfile** : Quality of Service based on 802.1p, MPLS Exp and IP DSCP
+**schedulerProfile** : Scheduler for sending frames
+**wredProfile** : WRED (Weighted Random Early Detection)
+- Is there a doubt that for the 3 profiles a default profile is mandatory once the functionality is enabled?
+-- Answer (init): (ethernet-container) interface configuration could be used only -> so not always a profile is needed. 
+
+Different implementations
+- native vs mediator
+- legacy vs new
+
+Current workaround: addressing missing capabilities once the applications announce some issues of missing capabilities
+
+
+### issue reported with respect to EthernetContainer
+
+- please see: https://github.com/openBackhaul/ethernetContainer/issues/50
 
 ## Issue tracking
 
