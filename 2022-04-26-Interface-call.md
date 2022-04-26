@@ -59,6 +59,12 @@ Are there some now findings by mediator and mediator instance manager implementa
    * to be commented with units, integer-bit-length, default values,  ...
    *  which enums are default - "not-yet-defined" used to indicate "not supported" - what if mandatory?
 
+  [2022-04-26]
+  * AlexW is working on #11 ... #14
+  * #21: after discussion: "yang to be provided"
+  * #22: after discussion: closed
+  * #23: idea to be discussed: new layer-protocol-name - updates of the [document](https://wiki.opennetworking.org/download/attachments/265093121/210831%20SynchObjectSketch.pptx?api=v2)
+
 ## Equipment
 
  * SDN vs tool vs legacy
