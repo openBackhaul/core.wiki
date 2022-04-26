@@ -20,49 +20,8 @@ Are there some now findings by mediator and mediator instance manager implementa
 
 ### Issues to be approved next week
 
- * none
+ * [EthernetContainer #50](https://github.com/openBackhaul/ethernetContainer/issues/50)
 
-## Question about profiles
-
- * Handling of profile
-   * no capabilities if no profile 
-   * first assumption 
-     * a "default" profile exists always, (if the device is managed by profiles) 
-     * maybe a default profile with default values only 
-
- * note: profile configuration is in-variant after creation
-
-Discussion:
-
-List of Profiles
-
-**coChannelProfile** : Groups of microwave radio interfaces, which are using the same frequency channel
-- is there a co-channel-profile by default?
--- first comment: exists only if xpic (xpic_is_on = true) is configured 
-   -> further details to be checked as behavior and implementation is device type specific.
-
-**l3vpnProfile** : Layer 3 Virtual Private Networks
-- skip
-
-**policingProfile** :
-- to be checked by vendors
-
-**qosProfile** : Quality of Service based on 802.1p, MPLS Exp and IP DSCP
-**schedulerProfile** : Scheduler for sending frames
-**wredProfile** : WRED (Weighted Random Early Detection)
-- Is there a doubt that for the 3 profiles a default profile is mandatory once the functionality is enabled?
--- Answer (init): (ethernet-container) interface configuration could be used only -> so not always a profile is needed. 
-
-Different implementations
-- native vs mediator
-- legacy vs new
-
-Current workaround: addressing missing capabilities once the applications announce some issues of missing capabilities
-
-
-### issue reported with respect to EthernetContainer
-
-- please see: https://github.com/openBackhaul/ethernetContainer/issues/50
 
 ## influencing yang output by UML
 
@@ -82,6 +41,10 @@ Current workaround: addressing missing capabilities once the applications announ
 
    * Proposal: new value in uml-profile - or even a new profile - gives an indication how yang to be generated
    * AI: Martin/Bernd: check existing solution and/or create such uml-profile > gendoc 
+     * [UML-YANG-Guidelines (draft)](https://wiki.opennetworking.org/display/OIMT/IISOMI+Deliverables?preview=/376340494/766219737/Draft_TR-531_UML-YANG_Mapping_Gdls_v1.1.03.docx)
+  
+![image](https://user-images.githubusercontent.com/9154981/165232842-1a08ffe4-9582-444b-ae4c-75014143c9fc.png)
+
    * Prathiba: multiplicity + default value and tool-intelligence 
 
 ## Synchronization
