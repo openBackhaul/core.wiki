@@ -1,0 +1,99 @@
+2022-05-10 | 03:00 EST | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
+
+Duration: 1h
+
+Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/j.php?MTID=m0c9a6052fcd749469b170ea6647e6f54)
+
+# Agenda
+
+## Q/A
+
+Are there some now findings by mediator and mediator instance manager implementations to be discussed?
+
+ * none
+
+## Issue tracking
+
+### Issue to be approved tomorrow 
+
+ * none
+
+### Issues to be approved next week
+
+ * none
+
+## Synchronization
+
+Adding new layer-protocol discussion [Sketch](https://wiki.opennetworking.org/download/attachments/265093121/220427%20SynchObjectSketch.pptx?api=v2)
+
+
+Current Assumption - not agreed - just for discussion purposes:
+
+* a split between SyncE LTPs and PTP LTPs is useful
+  
+  [AlexW] agreed
+* a split between SyncE Clocks and PTP Clocks is useful
+  
+  [AlexW) agreed
+
+* There is a difference between Boundary Clocks and Transparent clocks and MasterClocks and Client Clocks?
+ 
+  [AlexW] Boundary Clocks are specified in G8275. But it makes sense to distinguish between telecom boundary clocks (T-BC) and telecom transparent clocks (T-TC)
+
+* There is no need to address grand-master clocks in the 5G-xHaul model, because the addresses devices are not (and never will be Grand-Master Clocks)
+
+  [AlexW] to be discussed in the meeting
+
+* An FC for PTP is needed to express the status of the selected source
+
+  [AlexW] agreed
+
+* An FC for SyncE is needed to express the status of the selected source and the configuration of possible sources
+
+  [AlexW] agreed
+
+END OF THE MEETING  
+
+## Equipment
+
+ * SDN vs tool vs legacy
+ * info in key/value pairs
+ * requires a separate document for explanation - no code automation
+ * better way might equipment augmentation model
+
+## Backup and restore
+
+ * pre-condition for firmware updates
+ * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
+ * [Requirements from TEF](https://github.com/openBackhaul/firmware/blob/tsp/BackUpAndRestore/BackUpAndRestoreRequirements.md)
+
+ * status
+   * backupOperationStatus
+   * restoreOperationStatus
+
+## Modeling Roadmap
+
+- update sequence to pre-MW-2.0-yangs
+
+  * all currently implemented pre-TR532 2.0 -> PACs   (existing today, including RMON, PM)
+  * Sync and the updates of the CoreModel 1.4 yang (target to be available as YANG in 2021-12)
+  * Centralized Alarm List                         (target to be available as YANG in 2022-02)
+  * Mediator Instance Manager                      (target to be available as OpenAPI, LoadFile, test-cases in 2021-12(?))
+    (REST for Mediators not for devices)
+    (reusable component to be prepared)        
+
+- proposed official ONF **TR532 2.0**
+  - Sync and the updates of the CoreModel 1.4 yang
+  - Centralized Alarm List - needs to be in 2.0 because it has impact on all PACs
+  - Mediator Instance Manager (REST)
+  - all currently implemented pre-TR532 2.0 -> PACs
+
+- proposed official ONF **TR532 2.1**
+  - Backup and Restore 
+  - LLDP -> related automatic link discovery 
+  - SVLAN
+
+- proposed official ONF **TR532 3.0**
+  - CoreModel 1.5
+  - NMDA alternative
+
