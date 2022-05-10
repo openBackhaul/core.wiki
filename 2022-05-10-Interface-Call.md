@@ -10,7 +10,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some now findings by mediator and mediator instance manager implementations to be discussed?
 
- * none
+ * Roberto?
 
 ## Issue tracking
 
@@ -20,7 +20,7 @@ Are there some now findings by mediator and mediator instance manager implementa
 
 ### Issues to be approved next week
 
- * none
+ * Eth51
 
 ## Synchronization
 
@@ -32,6 +32,7 @@ Current Assumption - not agreed - just for discussion purposes:
 * a split between SyncE LTPs and PTP LTPs is useful
   
   [AlexW] agreed
+
 * a split between SyncE Clocks and PTP Clocks is useful
   
   [AlexW) agreed
@@ -39,18 +40,33 @@ Current Assumption - not agreed - just for discussion purposes:
 * There is a difference between Boundary Clocks and Transparent clocks and MasterClocks and Client Clocks?
  
   [AlexW] Boundary Clocks are specified in G8275. But it makes sense to distinguish between telecom boundary clocks (T-BC) and telecom transparent clocks (T-TC)
+  * Ordinary clock -> just one ptp clock port -> e.g. grandmaster clock - client clock maybe a base station 
 
 * There is no need to address grand-master clocks in the 5G-xHaul model, because the addresses devices are not (and never will be Grand-Master Clocks)
 
   [AlexW] to be discussed in the meeting
 
+  * TEF internal discussion about handling of grand-master clocks with SDN interface
+  * no SDN-interfaces specification for grandmaster clocks
+
 * An FC for PTP is needed to express the status of the selected source
 
   [AlexW] agreed
+  [info] PTP parent data-set -> information could be in a clock/port attributes
+  ptp port selection from configured potential clock/ltp sources
+  selection process: manual or automatic
+  Q: forwarding? in:ltp#2 (source, incoming) -> out:ltp#2 (sink, outgoing) -answer: yes
+  to be check: delay configuration - untouched signal for boundary clocks
+
+  UML - PTP_PAC -> layer-protocol-name defined here, which is reused by core-FC
+  UML - there is currently no need for a FC-PTP-PAC
 
 * An FC for SyncE is needed to express the status of the selected source and the configuration of possible sources
 
   [AlexW] agreed
+  Working assumption: 
+  We need a FC-SyncE-PAC - for configuration of possible sources and for status which is the current selected clock.
+  
 
 END OF THE MEETING  
 
