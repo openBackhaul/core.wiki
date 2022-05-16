@@ -1,0 +1,115 @@
+2022-05-1 | 03:00 EST | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
+
+Duration: 1h
+
+Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/j.php?MTID=m0c9a6052fcd749469b170ea6647e6f54)
+
+# Agenda
+
+## Q/A
+
+Are there some now findings by mediator and mediator instance manager implementations to be discussed?
+
+ * none
+
+## Issue tracking
+
+### Issue to be approved tomorrow 
+
+ * [EthernetContainer #51](https://github.com/openBackhaul/ethernetContainer/issues/51)
+
+### Issues to be approved next week
+
+ * [EthernetContainer #52](https://github.com/openBackhaul/ethernetContainer/issues/52)
+
+## Synchronization
+
+Adding new layer-protocol discussion [Sketch](https://wiki.opennetworking.org/download/attachments/265093121/220427%20SynchObjectSketch.pptx?api=v2)
+
+
+Current Assumption - not agreed - just for discussion purposes:
+
+* a split between SyncE LTPs and PTP LTPs is useful
+  
+  [AlexW] agreed
+
+* a split between SyncE Clocks and PTP Clocks is useful
+  
+  [AlexW) agreed
+
+* There is a difference between Boundary Clocks and Transparent clocks and MasterClocks and Client Clocks?
+ 
+  [AlexW] Boundary Clocks are specified in G8275. But it makes sense to distinguish between telecom boundary clocks (T-BC) and telecom transparent clocks (T-TC)
+  * Ordinary clock -> just one ptp clock port -> e.g. grandmaster clock - client clock maybe a base station 
+
+* There is no need to address grand-master clocks in the 5G-xHaul model, because the addresses devices are not (and never will be Grand-Master Clocks)
+
+  [AlexW] to be discussed in the meeting
+
+  * TEF internal discussion about handling of grand-master clocks with SDN interface
+  * no SDN-interfaces specification for grandmaster clocks
+
+* An FC for PTP is needed to express the status of the selected source
+
+  [AlexW] agreed
+  [info] PTP parent data-set -> information could be in a clock/port attributes
+  ptp port selection from configured potential clock/ltp sources
+  selection process: manual or automatic
+  Q: forwarding? in:ltp#2 (source, incoming) -> out:ltp#2 (sink, outgoing) -answer: yes
+  to be check: delay configuration - untouched signal for boundary clocks
+
+  UML - PTP_PAC -> layer-protocol-name defined here, which is reused by core-FC
+  UML - there is currently no need for a FC-PTP-PAC
+
+* An FC for SyncE is needed to express the status of the selected source and the configuration of possible sources
+
+  [AlexW] agreed
+  Working assumption: 
+  We need a FC-SyncE-PAC - for configuration of possible sources and for status which is the current selected clock.
+  
+
+END OF THE MEETING  
+
+## Equipment
+
+ * SDN vs tool vs legacy
+ * info in key/value pairs
+ * requires a separate document for explanation - no code automation
+ * better way might equipment augmentation model
+
+## Backup and restore
+
+ * pre-condition for firmware updates
+ * starting point somewhere here: https://github.com/openBackhaul/firmware/tree/tsp
+ * [Requirements from TEF](https://github.com/openBackhaul/firmware/blob/tsp/BackUpAndRestore/BackUpAndRestoreRequirements.md)
+
+ * status
+   * backupOperationStatus
+   * restoreOperationStatus
+
+## Modeling Roadmap
+
+- update sequence to pre-MW-2.0-yangs
+
+  * all currently implemented pre-TR532 2.0 -> PACs   (existing today, including RMON, PM)
+  * Sync and the updates of the CoreModel 1.4 yang (target to be available as YANG in 2021-12)
+  * Centralized Alarm List                         (target to be available as YANG in 2022-02)
+  * Mediator Instance Manager                      (target to be available as OpenAPI, LoadFile, test-cases in 2021-12(?))
+    (REST for Mediators not for devices)
+    (reusable component to be prepared)        
+
+- proposed official ONF **TR532 2.0**
+  - Sync and the updates of the CoreModel 1.4 yang
+  - Centralized Alarm List - needs to be in 2.0 because it has impact on all PACs
+  - Mediator Instance Manager (REST)
+  - all currently implemented pre-TR532 2.0 -> PACs
+
+- proposed official ONF **TR532 2.1**
+  - Backup and Restore 
+  - LLDP -> related automatic link discovery 
+  - SVLAN
+
+- proposed official ONF **TR532 3.0**
+  - CoreModel 1.5
+  - NMDA alternative
+
