@@ -21,7 +21,7 @@ Are there some now findings by mediator and mediator instance manager implementa
 ### Issues to be approved next week
 
  * [EthernetContainer #52](https://github.com/openBackhaul/ethernetContainer/issues/52)
- * [Equipement #20](https://github.com/openBackhaul/equipement/issues/20)
+ * [Equipment #20](https://github.com/openBackhaul/equipement/issues/20)
  * [MacInterface #40](https://github.com/openBackhaul/macinterface/issues/40)
 
 
@@ -70,6 +70,19 @@ Current Assumption - not agreed - just for discussion purposes:
   Working assumption: 
   We need a FC-SyncE-PAC - for configuration of possible sources and for status which is the current selected clock.
   
+ * Discussion Eduardo/AlexW
+   * Implementation support by looking into PTP vendor implementation
+   * concept of a "group interface" (multi carrier links) assigned to a clock - not single LTP
+   * Is there a need for such "group interface" in modeling?
+     * Current Groups:
+       * MicroWave Section
+       * Ethernet Structure
+       * Co-Channel Group 
+       * 
+
+
+
+
 
 END OF THE MEETING  
 
