@@ -127,6 +127,6 @@ END OF THE MEETING
   - SVLAN
 
 - proposed official ONF **TR532 3.0**
-  - CoreModel 1.5
+  - CoreModel 1.6
   - NMDA alternative
 
