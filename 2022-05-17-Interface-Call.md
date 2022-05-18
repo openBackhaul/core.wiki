@@ -118,6 +118,7 @@ END OF THE MEETING
   - Sync and the updates of the CoreModel 1.4 yang
   - Centralized Alarm List - needs to be in 2.0 because it has impact on all PACs
   - Mediator Instance Manager (REST)
+  - Equipment Augment Module
   - all currently implemented pre-TR532 2.0 -> PACs
 
 - proposed official ONF **TR532 2.1**
