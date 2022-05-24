@@ -103,22 +103,28 @@ Current Assumption - not agreed - just for discussion purposes:
 
 Frequency Synchronization. 
 a) Sync Ethernet (G.8261/G.8262/G.8264)
-Server LTP could be Wire-Interface LTP.
+
+Server LTP could be Wire-Interface, Air-Interface LTP.
+
 Server LTP could also be Ethernet Container LTP - which could be used for aggregated radio (but also for single radio)
 
-Radio link:
-Server LTP would be Air Interface LTP.
-but also: the Sync LTP would not have a server LTP. 
+There is NO need for Client LTPs.
 
-There is need for client LTPs.
+// To be checked the case of EthernetContainer in agg- scenario and the configuration of the individual IF
+// Please differentiate PTP and FreqSync
 
 
 2. What is the possibility LTP/layer-protocol-names of LTPs which can act as ServerLTP/ClientLTP for PTP?
 
-Server LTP could be VlanInterface LTP or even a VLAN-FC.
+Server LTP could be VlanInterface LTP or even a VLAN-FC - (VLAN-ID).
+
+// Configuration for PTP packets via VLAN? 
+- pointer to VLAN-FC with an EthernetContainer as ServerLTP
+- vs new instantiation of VLAN-FC
+
 Server LTP could be Ethernet Container LTP. 
 
-There is need for client LTPs.
+There is NO need for Client LTPs.
 
 
 3. What kind of information are required to associate a LTP:SyncE to its ServerLTP/ClientLTP? Are there default assumptions about such association? I assume that the ServerLTP/ClientLTP can be configured on runtime – do you share this view?
@@ -126,11 +132,18 @@ There is need for client LTPs.
 “Sync source candidates” (source LTPs) are reported by the device and the operator can select a subset for the clock source selection process.
 In addition the priority of the source LTP can be configured. 
 
+manually vs automatic (device does clock source selection) -> configurable default values (e.g. wait-to-restore timer)
+via interface API selection of a subset of freq-sync Source LTPs.
+
 
 4. What kind of information are required to associate a LTP:PTP to its ServerLTP/ClientLTP? 
 Are there default assumptions about such association? I assume that the ServerLTP/ClientLTP can be configured on runtime – do you share this view? 
 
 PTP clock ports are created by the operator and assigned to LTPs of VLAN-FCs.
+
+almost the same as for SynchE (freq-sync) but without priority configuration.
+Note: don't mix with the priority of the clock itself.  
+
 
 
 
