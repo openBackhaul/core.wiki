@@ -17,7 +17,7 @@ Are there some now findings by mediator and mediator instance manager implementa
 ### Issue to be approved tomorrow 
 
  * [EthernetContainer #52](https://github.com/openBackhaul/ethernetContainer/issues/52)
- * [Equipment #20](https://github.com/openBackhaul/equipement/issues/20)
+ * [Equipment #20](https://github.com/openBackhaul/equipment/issues/20)
  * [MacInterface #40](https://github.com/openBackhaul/macinterface/issues/40)
 
 ### Issues to be approved next week
