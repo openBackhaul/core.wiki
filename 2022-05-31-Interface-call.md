@@ -8,7 +8,7 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 ## Q/A
 
-Are there some now findings by mediator and mediator instance manager implementations to be discussed?
+Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
  * none
 
@@ -144,7 +144,48 @@ almost the same as for SynchE (freq-sync) but without priority configuration.
 Note: don't mix with the priority of the clock itself.  
 
 
+**2022-05-31**
 
+Info: AlexW
+1) How to configure SyncE/PTP for aggregated links?
+- in some cases "virtual ports" are used to combine link
+- in other cases each link must be configured individual
+>> Conclusion - we are going to use the LTP(EthernetContainer) to aggregated physical links  
+
+
+2) Handling of PTP over VLAN (transport for PTP message) and sync?
+- not used by TEF.
+- however, needed in other networks 
+>> Conclusion - we are adding a "pointer attribute" from Clock(?) to a VlanId
+
+
+Info: Nader about PTP over VLAN in xHaul from O-RAN Alliance
+- PTP over VLAN: optional for Transparent Clock - but must not be used used for Boundary Clocks
+  (source: ORAN-WG9.XTRP-SYN.0-v02.00 Chapter chapter 6.2.4)
+
+Question: 
+- Is the "conclusion" above "ok"?
+- Do we want or need to differ from O-RAN Alliance WG9? 
+   - highstreet and NEC would prefer to stay in sync with O-RAN-Alliance WG9. 
+   - Nokia uses PTP over VLAN - there are valid use cases 
+
+>> We stay with the "Conclusion" above.
+
+Next question:
+- How to select a subset for sync-source-LTPs for the selection mechanism?
+- sync-if (LTP) is a sync-source-LTP (LTP with SynchLpSpec, PtpLsSpec)
+- PTP -> all LTPs with PtpLpSpec are used for the selection mechanism by the PTP-Clock (no chance by the operator to select a subset)
+- SyncE -> only in this case the operator has the chance to define subset of the LTP with SynchLpSpec for the selection mechanism by the SyncE-Clock
+
+
+
+Next: Configuration to select SyncE for PTP?
+- a dependency between SyncE and PTP. 
+
+- FC:systemClockSourcePriorityList (rw) -> to be investigated: could be used for definition of a subset
+    Working assumption: UML -> data-type with prio and LTP-ref.
+
+- FC:externalClockSourcePriorityList (ro) -> to be investigated: could be used as potential list of clock sources
 
 
 END OF THE MEETING  
