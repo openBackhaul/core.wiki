@@ -16,18 +16,17 @@ Are there some now findings by mediator and mediator instance manager implementa
 
 ### Issue to be approved tomorrow 
 
- * [EthernetContainer #52](https://github.com/openBackhaul/ethernetContainer/issues/52)
- * [Equipment #20](https://github.com/openBackhaul/equipment/issues/20)
- * [MacInterface #40](https://github.com/openBackhaul/macinterface/issues/40)
-
-### Issues to be approved next week
-
  * [Equipment #15](https://github.com/openBackhaul/equipment/issues/15) 
  * [Equipment #21](https://github.com/openBackhaul/equipment/issues/21)
  * [Equipment #23](https://github.com/openBackhaul/equipment/issues/23)
  * [VLAN Interface #29](https://github.com/openBackhaul/vlanInterface/issues/29)
  * [QoS Profile #9](https://github.com/openBackhaul/qosProfile/issues/9)
  * [Scheduler Profile](https://github.com/openBackhaul/schedulerProfile/issues/1)
+
+
+### Issues to be approved next week
+
+ *  none 
 
 ### Open issues:
 
