@@ -4,6 +4,7 @@ Table of Content
 
 * [Summary of issues](https://github.com/openBackhaul/core/wiki/summary-of-issues) 
 * Meeting Minutes
+  * [2022-06-07](https://github.com/openBackhaul/core/wiki/2022-06-07-Interface-call) 
   * [2022-05-31](https://github.com/openBackhaul/core/wiki/2022-05-31-Interface-call) 
   * [2022-05-24](https://github.com/openBackhaul/core/wiki/2022-05-24-Interface-call) 
   * [2022-05-17](https://github.com/openBackhaul/core/wiki/2022-05-17-Interface-call) 
