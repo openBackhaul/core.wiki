@@ -16,10 +16,18 @@ Are there some new findings by mediator and mediator instance manager implementa
 
    Link for tomorrow's webex?
 
+  Join the Meeting
+  (https://thorsten-heinze-telefonica-de.webex.com/thorsten-heinze-telefonica-de/j.php?MTID=m849236edb092dffd10071725f5b8839f)
+
+
 ## Questions related to the alarm-model:
 
 a)    No value is defined for type alarm-type-id-type.
 [sko] This points to an extensible enum – please add your proprietary alarm-types, to be consistent with your ElementManagementSystem. Otherwise we would confuse operations when looking to different UIs – so it is intended NOT to specific the alarm-types in the model but to provide a mechanism how to consume device proprietary alarm-types.
+
+Note: there was an offline discussion with Prathiba about the association from extensible enum to the core-model - UML-to-YANG fix in "post processing". 
+
+For "alarm-type-id-type" the description should be improve - issue to be created.
 
 b)    We need an xpath example of the resource-list node.
 [sko] here an Example for an LTP (air-interface which it the emitter object for an alarm.
@@ -43,6 +51,23 @@ e)    Why is the severity level defined in severity-level-list a list?
 
 [sko] … because we want to have thresholds for alarms – example: temperature-too-high – for 60°C the severity of the alarm is “major” for 90°C it is “critical” – in this case the list should be filled with [“major”, “critical”].
 
+## Mediator (MW2.0 - UML/YANG)
+
+- notification handling as in YANG
+  - Download, Upload, ...
+    - attribute value change notification - of several status values 
+      - further discussion with the related development needed.
+      - issue: some notification missing in existing devices. 
+
+    - missing in UML/YANG might be the processing/percentage notifications 
+      - long running transaction
+      - conclusion: no change on the model.
+ 
+## Mediator Instance Manager
+
+- shall 'error messages' be defined? 
+  - answer: yes would be a good of idea
+    - preferred to use the same/similar set of error message as in the ONF MW2.0 model(s)
 
 ## Issue tracking
 
@@ -65,7 +90,7 @@ e)    Why is the severity level defined in severity-level-list a list?
  * [Policing Profile](https://github.com/openBackhaul/policingProfile/issues) (proposal made?)
  * [LTP Augment](https://github.com/openBackhaul/ltpAugment/issues)
  * [Equipment](https://github.com/openBackhaul/equipment/issues)
-
+   // Martin: Please update list.
 
 ## Synchronization
 
@@ -182,7 +207,10 @@ Info: AlexW
 2) Handling of PTP over VLAN (transport for PTP message) and sync?
 - not used by TEF.
 - however, needed in other networks 
->> Conclusion - we are adding a "pointer attribute" from Clock(?) to a VlanId
+>> Conclusion - we are adding a "pointer attribute" from LTP(PTP-PAC) to a VlanId
+   -> ptpMacEncapsulation 
+      -> VLAN-Configuration (string) -> should it be a pointer to an VLAN-FC?
+      -> macAddress -> UML-to-YANG -> ietf-yang-type
 
 
 Info: Nader about PTP over VLAN in xHaul from O-RAN Alliance
