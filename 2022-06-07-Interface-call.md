@@ -10,7 +10,11 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * info: ONF wiki - seams to be broken :( (https://wiki.opennetworking.org/pages/viewpage.action?pageId=306184213&src=sidebar)
+ * info: ONF wiki - seams to be broken :( 
+
+   (https://wiki.opennetworking.org/pages/viewpage.action?pageId=306184213&src=sidebar)
+
+   Link for tomorrow's webex?
 
 ## Questions related to the alarm-model:
 
