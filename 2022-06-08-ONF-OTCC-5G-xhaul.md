@@ -126,6 +126,26 @@ Info: AlexW
       -> macAddress -> UML-to-YANG -> ietf-yang-type
 
 
+**2022-06-08 ONF OTCC 5G-xHaul**
+
+Is there a need for IP-layer specified first to add the right Server-LTP to PTP over VLAN?
+- stack
+-- ../IP/UDP/PTP (?) - usually done with server/client between the LTPs 
+-- at min we would need an LTP with a related related layer-protocol-name but not a conditional PAC
+-- The Transport Mechanism is independent of the Sync-signal.
+
+- Telecom Profile goes until L2
+- need for complete transport option description for the different synch option (freq, ptp and its combination) 
+- How to express "destination" MAC/IP
+
+Working Assumption: none for now
+- Martin: write some open questions for sync experts?
+- Discussion needs to continue with sync-experts.
+
+=== end of 2022-06-08 ONF OTCC 5G-xHaul
+
+
+
 Info: Nader about PTP over VLAN in xHaul from O-RAN Alliance
 - PTP over VLAN: optional for Transparent Clock - but must not be used used for Boundary Clocks
   (source: ORAN-WG9.XTRP-SYN.0-v02.00 Chapter chapter 6.2.4)
@@ -143,7 +163,6 @@ Next question:
 - sync-if (LTP) is a sync-source-LTP (LTP with SynchLpSpec, PtpLsSpec)
 - PTP -> all LTPs with PtpLpSpec are used for the selection mechanism by the PTP-Clock (no chance by the operator to select a subset)
 - SyncE -> only in this case the operator has the chance to define subset of the LTP with SynchLpSpec for the selection mechanism by the SyncE-Clock
-
 
 
 Next: Configuration to select SyncE for PTP?
@@ -179,9 +198,9 @@ END OF THE MEETING
 - update sequence to pre-MW-2.0-yangs
 
   * all currently implemented pre-TR532 2.0 -> PACs   (existing today, including RMON, PM)
-  * Sync and the updates of the CoreModel 1.4 yang (target to be available as YANG in 2021-12)
+  * Sync and the updates of the CoreModel 1.4 yang (target to be available as YANG in 2022-??)
   * Centralized Alarm List                         (target to be available as YANG in 2022-02)
-  * Mediator Instance Manager                      (target to be available as OpenAPI, LoadFile, test-cases in 2021-12(?))
+  * Mediator Instance Manager                      (target to be available as OpenAPI, LoadFile, test-cases in 2022-08(?))
     (REST for Mediators not for devices)
     (reusable component to be prepared)        
 
