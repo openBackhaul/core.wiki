@@ -15,6 +15,7 @@ Martin wont be available next week -> Thorsten/Alex to cover?
 Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
  * A problem with a must statement in the Air Interface model - on the agenda tomorrow.
+ * others?
 
 ## Issue tracking
 
@@ -34,12 +35,11 @@ Are there some new findings by mediator and mediator instance manager implementa
  * [VLAN FD](https://github.com/openBackhaul/vlanFd/issues) (-> Prathiba?)
    *  both issues are "yang-fixed"
  * [VLAN FC](https://github.com/openBackhaul/vlanFc/issues)
- * [WireInterface](https://github.com/openBackhaul/wireInterface/issues)
+ * [WireInterface](https://github.com/openBackhaul/wireInterface/issues) (-> issue can be closed)
  * [Synchronization](https://github.com/openBackhaul/synchronization/issues)
  * [Policing Profile](https://github.com/openBackhaul/policingProfile/issues) (proposal made?)
  * [LTP Augment](https://github.com/openBackhaul/ltpAugment/issues)
  * [Equipment](https://github.com/openBackhaul/equipment/issues)
-   // Martin: Please update list.
 
 ## Mediator (MW2.0 - UML/YANG)
 
