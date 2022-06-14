@@ -8,14 +8,14 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 ## Info
 
-Martin wont be available next week -> Thorsten/Alex to cover?
+Martin wont be available next week -> Thorsten/Alex to cover
 
 ## Q/A
 
 Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
  * A problem with a must statement in the Air Interface model - on the agenda tomorrow.
- * others?
+ * others? 
 
 ## Issue tracking
 
@@ -32,14 +32,16 @@ Are there some new findings by mediator and mediator instance manager implementa
 
  * [Ethernet Container FD](https://github.com/openBackhaul/ethernetContainerFd/issues)
  * [VLAN Interface](https://github.com/openBackhaul/vlanInterface/issues)
- * [VLAN FD](https://github.com/openBackhaul/vlanFd/issues) (-> Prathiba?)
-   *  both issues are "yang-fixed"
  * [VLAN FC](https://github.com/openBackhaul/vlanFc/issues)
- * [WireInterface](https://github.com/openBackhaul/wireInterface/issues) (-> issue can be closed)
  * [Synchronization](https://github.com/openBackhaul/synchronization/issues)
  * [Policing Profile](https://github.com/openBackhaul/policingProfile/issues) (proposal made?)
  * [LTP Augment](https://github.com/openBackhaul/ltpAugment/issues)
  * [Equipment](https://github.com/openBackhaul/equipment/issues)
+
+ * [VLAN FD](https://github.com/openBackhaul/vlanFd/issues) (-> Prathiba?)
+   * one issue is "yang-fixed" -closed - reopen -> new stereotype - open-interface model profile? in IISOMI? in ONF-5G-xHaul - a new profile.
+   * last issue remains open
+ * [WireInterface](https://github.com/openBackhaul/wireInterface/issues) (-> issue can be closed -> closed)
 
 END OF THE MEETING  
 
@@ -60,6 +62,7 @@ END OF THE MEETING
 - shall 'error messages' be defined? 
   - answer: yes would be a good of idea
     - preferred to use the same/similar set of error message as in the ONF MW2.0 model(s)
+- error messages are listed and will be discussed with operations (https://github.com/openBackhaul/ApplicationPattern/issues/125)
 
 ## Synchronization
 
