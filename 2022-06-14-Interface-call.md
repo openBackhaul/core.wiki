@@ -44,26 +44,34 @@ Are there some new findings by mediator and mediator instance manager implementa
    * last issue remains open
  * [WireInterface](https://github.com/openBackhaul/wireInterface/issues) (-> issue can be closed -> closed)
 
-END OF THE MEETING  
 
-## Mediator (MW2.0 - UML/YANG)
-
-- notification handling as in YANG
-  - Download, Upload, ...
-    - attribute value change notification - of several status values 
-      - further discussion with the related development needed.
-      - issue: some notification missing in existing devices. 
-
-    - missing in UML/YANG might be the processing/percentage notifications 
-      - long running transaction
-      - conclusion: no change on the model.
- 
 ## Mediator Instance Manager
 
 - shall 'error messages' be defined? 
   - answer: yes would be a good of idea
     - preferred to use the same/similar set of error message as in the ONF MW2.0 model(s)
 - error messages are listed and will be discussed with operations (https://github.com/openBackhaul/ApplicationPattern/issues/125)
+
+## Alarms
+
+ * https://github.com/openBackhaul/alarms/issues/9 - is proposal ok with Leo and team? 
+
+## Profiles with capability
+
+ * How indicate the profile capability if not profile instance exists?
+ * Profiles are created by server/device or client/operator?
+   * Instantiation of profiles - from transmitter equipment (please see document chapter 6 profile)
+   => at least one default profile
+ * Issue: there is the exceptional case that existing devices can follow this requirement.
+   * an RPC to create a default profile will solve the issue. 
+   * profile parameters differ - issue per profile to be created for detailed discussion - Thanks Thorsten.
+   
+
+
+
+
+END OF THE MEETING
+
 
 ## Synchronization
 
