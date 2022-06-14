@@ -37,6 +37,7 @@ Are there some new findings by mediator and mediator instance manager implementa
  * [Policing Profile](https://github.com/openBackhaul/policingProfile/issues) (proposal made?)
  * [LTP Augment](https://github.com/openBackhaul/ltpAugment/issues)
  * [Equipment](https://github.com/openBackhaul/equipment/issues)
+ * [ApplicationPattern](https://github.com/openBackhaul/ApplicationPattern/issues)
 
  * [VLAN FD](https://github.com/openBackhaul/vlanFd/issues) (-> Prathiba?)
    * one issue is "yang-fixed" -closed - reopen -> new stereotype - open-interface model profile? in IISOMI? in ONF-5G-xHaul - a new profile.
