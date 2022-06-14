@@ -41,6 +41,8 @@ Are there some new findings by mediator and mediator instance manager implementa
  * [LTP Augment](https://github.com/openBackhaul/ltpAugment/issues)
  * [Equipment](https://github.com/openBackhaul/equipment/issues)
 
+END OF THE MEETING  
+
 ## Mediator (MW2.0 - UML/YANG)
 
 - notification handling as in YANG
@@ -58,8 +60,6 @@ Are there some new findings by mediator and mediator instance manager implementa
 - shall 'error messages' be defined? 
   - answer: yes would be a good of idea
     - preferred to use the same/similar set of error message as in the ONF MW2.0 model(s)
-
-
 
 ## Synchronization
 
@@ -201,7 +201,6 @@ Next question:
 - SyncE -> only in this case the operator has the chance to define subset of the LTP with SynchLpSpec for the selection mechanism by the SyncE-Clock
 
 
-
 Next: Configuration to select SyncE for PTP?
 - a dependency between SyncE and PTP. 
 
@@ -209,16 +208,6 @@ Next: Configuration to select SyncE for PTP?
     Working assumption: UML -> data-type with prio and LTP-ref.
 
 - FC:externalClockSourcePriorityList (ro) -> to be investigated: could be used as potential list of clock sources
-
-
-END OF THE MEETING  
-
-## Equipment
-
- * SDN vs tool vs legacy
- * info in key/value pairs
- * requires a separate document for explanation - no code automation
- * better way might equipment augmentation model
 
 ## Backup and restore
 
