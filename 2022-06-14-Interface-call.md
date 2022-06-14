@@ -31,7 +31,7 @@ Are there some new findings by mediator and mediator instance manager implementa
 
  * [Ethernet Container FD](https://github.com/openBackhaul/ethernetContainerFd/issues)
  * [VLAN Interface](https://github.com/openBackhaul/vlanInterface/issues)
- * [VLAN FD](https://github.com/openBackhaul/vlanFd/issues] (-> Prathiba?)
+ * [VLAN FD](https://github.com/openBackhaul/vlanFd/issues) (-> Prathiba?)
  * [VLAN FC](https://github.com/openBackhaul/vlanFc/issues)
  * [WireInterface](https://github.com/openBackhaul/wireInterface/issues)
  * [Synchronization](https://github.com/openBackhaul/synchronization/issues)
