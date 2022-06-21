@@ -8,11 +8,13 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 ## Info
 
+ * none
 
 ## Q/A
 
 Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
+ * none
 
 ## Issue tracking
 
@@ -41,16 +43,16 @@ Are there some new findings by mediator and mediator instance manager implementa
    * last issue remains open
  * [WireInterface](https://github.com/openBackhaul/wireInterface/issues) (-> issue can be closed -> closed)
 
+## Synchronization
+
+ * What is the transport used?
+    * According to [ITU G.8275.1 Telecom Profile](https://www.itu.int/rec/T-REC-G.8275.1-202003-I/en), ETH needs to be used as transport
+    * AlexW to check whether the profile is used in TEF network
+    * This would mean we don't need ptp/udp configuration in the model, probably we need to keep vlan (but not as string!), to be checked
+
 ## Mediator Instance Manager
 
-- shall 'error messages' be defined? 
-  - answer: yes would be a good of idea
-    - preferred to use the same/similar set of error message as in the ONF MW2.0 model(s)
-- error messages are listed and will be discussed with operations (https://github.com/openBackhaul/ApplicationPattern/issues/125)
-
 ## Alarms
-
- * https://github.com/openBackhaul/alarms/issues/9 - is proposal ok with Leo and team? 
 
 ## Profiles with capability
 
@@ -117,12 +119,12 @@ Current Assumption - not agreed - just for discussion purposes:
  * Discussion Eduardo/AlexW
    * Implementation support by looking into PTP vendor implementation
    * concept of a "group interface" (multi carrier links) assigned to a clock - not single LTP
-   * Is there a need for such "group interface" in modeling?
+   * Is there a need for such "group interface" in modelling?
      * Current Groups:
-       * MicroWave Section
-       * Ethernet Structure
+       * MicroWave Section (PureEthernet Structure)
+       * Ethernet Container
        * Co-Channel Group 
-       * 
+ 
 
 **2022-05-24**
 
