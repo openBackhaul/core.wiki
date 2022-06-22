@@ -25,6 +25,7 @@ Are there some new findings by mediator and mediator instance manager implementa
 ### Issues to be approved next week
 
  * [Equipment #13](https://github.com/openBackhaul/equipment/issues/13)
+ * [Equipment #14](https://github.com/openBackhaul/equipment/issues/14)
  * [AirInterface #55](https://github.com/openBackhaul/airInterface/issues/55) 
 
 ### Open issues:
