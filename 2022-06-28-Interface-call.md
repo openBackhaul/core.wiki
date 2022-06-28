@@ -28,7 +28,17 @@ Are there some new findings by mediator and mediator instance manager implementa
 
  * ??? to be updated
 
-### Open issues:
+## Synchronization
+
+ * What is the transport used?
+    * According to [ITU G.8275.1 Telecom Profile](https://www.itu.int/rec/T-REC-G.8275.1-202003-I/en), ETH needs to be used as transport
+    * AlexW to check whether the profile is used in TEF network
+    * This would mean we don't need ptp/udp configuration in the model, probably we need to keep vlan (but not as string!), to be checked
+
+
+END OF THE MEETING
+
+## Open issues:
 
  * [Ethernet Container FD](https://github.com/openBackhaul/ethernetContainerFd/issues)
  * [VLAN Interface](https://github.com/openBackhaul/vlanInterface/issues)
@@ -44,17 +54,6 @@ Are there some new findings by mediator and mediator instance manager implementa
    * last issue remains open
  * [WireInterface](https://github.com/openBackhaul/wireInterface/issues) (-> issue can be closed -> closed)
 
-## Synchronization
-
- * What is the transport used?
-    * According to [ITU G.8275.1 Telecom Profile](https://www.itu.int/rec/T-REC-G.8275.1-202003-I/en), ETH needs to be used as transport
-    * AlexW to check whether the profile is used in TEF network
-    * This would mean we don't need ptp/udp configuration in the model, probably we need to keep vlan (but not as string!), to be checked
-
-## Mediator Instance Manager
-
-## Alarms
-
 ## Profiles with capability
 
  * How indicate the profile capability if not profile instance exists?
@@ -65,10 +64,9 @@ Are there some new findings by mediator and mediator instance manager implementa
    * an RPC to create a default profile will solve the issue. 
    * profile parameters differ - issue per profile to be created for detailed discussion - Thanks Thorsten.
    
+## Mediator Instance Manager
 
-
-END OF THE MEETING
-
+## Alarms
 
 ## Synchronization
 
