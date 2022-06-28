@@ -6,10 +6,6 @@ Web Conference: [link](https://thorsten-heinze-telefonica-de.webex.com/thorsten-
 
 # Agenda
 
-## Info
-
- * none
-
 ## Q/A
 
 Are there some new findings by mediator and mediator instance manager implementations to be discussed?
