@@ -22,7 +22,7 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ### Issues to be approved next week
 
- * ??? to be updated
+ * none
 
 ## Synchronization
 
@@ -31,6 +31,14 @@ Are there some new findings by mediator and mediator instance manager implementa
     * AlexW to check whether the profile is used in TEF network
     * This would mean we don't need ptp/udp configuration in the model, probably we need to keep vlan (but not as string!), to be checked
 
+ * Default values
+   * based on gendoc file
+   * clarification needed
+   * Discussion based gendoc
+     * page#3: parameter 'ptpAsymmetryCorrection' and 'ptpAnnounceInterval' - default value should be out of 'senseful' range; 
+     * Q: what is a nice default value for a range "-200000 to 200000"
+     * A: min of int32: -2.147.483.648 should be used
+   * ptpLocalPriority: ieee range 1-255 -> onf 0 is default indicating (not supported)
 
 END OF THE MEETING
 
