@@ -5,7 +5,7 @@ List of "open" issues across openBackhaul.
 * [AirInterface](https://github.com/openBackhaul/airInterface/issues)
 * [AirLink](https://github.com/openBackhaul/airLink/issues) 
 * [AirFc](https://github.com/openBackhaul/airFc/issues)
-* [ApplicationPattern](https://github.com/openBackhaul/ApplicationPattern)
+* [ApplicationPattern](https://github.com/openBackhaul/ApplicationPattern/issues)
 * [EthernetContainer](https://github.com/openBackhaul/ethernetContainer/issues)
 * [EthernetContainer FD](https://github.com/openBackhaul/ethernetContainerFd/issues)
 * [EthernetContainer Link](https://github.com/openBackhaul/ethernetContainerLink/issues)
