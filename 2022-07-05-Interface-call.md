@@ -16,11 +16,11 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ### Issue to be approved tomorrow 
 
- * none
+ * [Equipment #13](https://github.com/openBackhaul/equipment/issues/13)
 
 ### Issues to be approved next week
 
- * none
+ * [Alarms #9](https://github.com/openBackhaul/alarms/issues/9)
 
 ## Synchronization
 
