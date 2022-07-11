@@ -24,7 +24,9 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ## Synchronization
 
- * ???
+ * continue working on Gendoc
+ * Telecom profile (see eMail of Danilo)
+ * OpenIssues: https://github.com/openBackhaul/synchronization/issues
 
 ## Equipment (sequence-id)
 
