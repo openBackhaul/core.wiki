@@ -36,22 +36,6 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 END OF THE MEETING
 
-## Open issues:
-
- * [Ethernet Container FD](https://github.com/openBackhaul/ethernetContainerFd/issues)
- * [VLAN Interface](https://github.com/openBackhaul/vlanInterface/issues)
- * [VLAN FC](https://github.com/openBackhaul/vlanFc/issues)
- * [Synchronization](https://github.com/openBackhaul/synchronization/issues)
- * [Policing Profile](https://github.com/openBackhaul/policingProfile/issues) (proposal made?)
- * [LTP Augment](https://github.com/openBackhaul/ltpAugment/issues)
- * [Equipment](https://github.com/openBackhaul/equipment/issues)
- * [ApplicationPattern](https://github.com/openBackhaul/ApplicationPattern/issues)
-
- * [VLAN FD](https://github.com/openBackhaul/vlanFd/issues) (-> Prathiba?)
-   * one issue is "yang-fixed" -closed - reopen -> new stereotype - open-interface model profile? in IISOMI? in ONF-5G-xHaul - a new profile.
-   * last issue remains open
- * [WireInterface](https://github.com/openBackhaul/wireInterface/issues) (-> issue can be closed -> closed)
-
 ## Profiles with capability
 
  * How indicate the profile capability if not profile instance exists?
