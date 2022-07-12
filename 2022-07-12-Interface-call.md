@@ -25,6 +25,10 @@ Are there some new findings by mediator and mediator instance manager implementa
 ## Synchronization
 
  * continue working on Gendoc
+   * 1588ProtocolVersion
+   * ptpMacEncapsulation
+     * destinationMacAddress (read-only)
+     * vlanConfiguration
  * Telecom profile (see eMail of Danilo)
  * OpenIssues: https://github.com/openBackhaul/synchronization/issues
 
