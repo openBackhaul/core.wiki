@@ -20,7 +20,8 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ### Issues to be approved next week
 
- * none
+ * [Equipment #25](https://github.com/openBackhaul/equipment/issues/25) 
+ * [Sync #27](https://github.com/openBackhaul/synchronization/issues/27)
 
 ## Synchronization
 
@@ -32,6 +33,29 @@ Are there some new findings by mediator and mediator instance manager implementa
  * Telecom profile (see eMail of Danilo)
  * OpenIssues: https://github.com/openBackhaul/synchronization/issues
 
+
+ * Info from Alex
+   * PACP file to check the detail
+   * ETHERNET/PTP
+   * DestinationAddress is in the ETHERNET as part of the MAC layer
+   * Please follow up: [Sync #27](https://github.com/openBackhaul/synchronization/issues/27)
+
+ * parameter 1588ProtocolVersion
+   * version 2
+   * rename to Ieee1588ProtocolVersion
+   * uint 8bit (Ieee1588-2019 states 4bit, but we dont have 4 bit as an option in UML)
+   * comment discussed and modified 
+   * readonly
+
+ * parameter currentAbsoluteTime
+   * to be checked by Eduardo 
+   * assumption - this is the sysTime
+
+ * parameter PTP_MAC_Encapsulation vlanConfiguration 
+   * rename VLAN Configuration to vlanId
+   * type int(16)
+   * default: -1
+   * Thorsten is going to create an issue
 
 END OF THE MEETING
 
