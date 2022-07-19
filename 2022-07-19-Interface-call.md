@@ -16,7 +16,7 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ### Issue to be approved tomorrow 
 
- * [Alarms #9](https://github.com/openBackhaul/alarms/issues/9)
+ * none
 
 ### Issues to be approved next week
 
@@ -31,11 +31,6 @@ Are there some new findings by mediator and mediator instance manager implementa
      * vlanConfiguration
  * Telecom profile (see eMail of Danilo)
  * OpenIssues: https://github.com/openBackhaul/synchronization/issues
-
-## Equipment (sequence-id)
-
- * Proposal Document: https://wiki.opennetworking.org/download/attachments/265093121/proposal-sequence-id.0.3.docx?api=v2
- * Issue: https://github.com/openBackhaul/equipment/issues/25
 
 
 END OF THE MEETING
