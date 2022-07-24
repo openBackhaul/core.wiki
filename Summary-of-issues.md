@@ -24,7 +24,7 @@ List of "open" issues across openBackhaul.
 * `[2022-07-12: __ ]` [Pure-Ethernet Structure](https://github.com/openBackhaul/pureEthernetStructure/issues)
 * `[2022-07-19: 02 ]` [QoS Profile](https://github.com/openBackhaul/qosProfile/issues)
 * `[2022-07-19: 01!]` [Scheduler Profile](https://github.com/openBackhaul/schedulerProfile/issues)
-* `[2022-07-19: 24!]` [Synchronization](https://github.com/openBackhaul/synchronization/issues)
+* `[2022-07-24: 31!]` [Synchronization](https://github.com/openBackhaul/synchronization/issues)
 * `[2022-07-19: 01 ]` [TDM Container](https://github.com/openBackhaul/tdmContainer/issues)
 * `[2022-07-19: __ ]` [TDM Container FD](https://github.com/openBackhaul/tdmContainerFd/issues)
 * `[2022-07-19: __ ]` [TDM Container FC](https://github.com/openBackhaul/tdmContainerFc/issues)
