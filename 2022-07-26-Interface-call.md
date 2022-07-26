@@ -10,7 +10,9 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * none
+ * Issue in Mediator instance manager 
+   [Clarification regarding the service /v1/dismantle-mediator-instance for a non-existing device-name · Issue #10](https://github.com/openBackhaul/MediatorInstanceManager/issues/10)
+    * remains as documented
 
 ## Issue tracking
 
@@ -29,6 +31,8 @@ Are there some new findings by mediator and mediator instance manager implementa
 ## Synchronization
 
  * PTP UDP Encapsulation
+
+ * Contribution by Eduardo
 
 END OF THE MEETING
 
