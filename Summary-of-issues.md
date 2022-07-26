@@ -10,7 +10,7 @@ List of "open" issues across openBackhaul.
 * `[2022-07-12: 01!]` [Backup-and-Restore](https://github.com/openBackhaul/backupAndRestore/issues) 
 * `[2022-07-12: 01!]` [Co-Channel Profile](https://github.com/openBackhaul/coChannelProfile/issues)  
 * `[2022-07-12: 23!]` [Equipment](https://github.com/openBackhaul/equipment/issues) 
-* `[2022-07-12: 05!]` [EthernetContainer](https://github.com/openBackhaul/ethernetContainer/issues)
+* `[2022-07-26: 05 ]` [EthernetContainer](https://github.com/openBackhaul/ethernetContainer/issues)
 * `[2022-07-12: 03!]` [EthernetContainer FD](https://github.com/openBackhaul/ethernetContainerFd/issues)
 * `[2022-07-12: __ ]` [EthernetContainer Link](https://github.com/openBackhaul/ethernetContainerLink/issues)
 * `[2022-07-12: __ ]` [EthernetContainer FC](https://github.com/openBackhaul/ethernetContainerFc/issues)
