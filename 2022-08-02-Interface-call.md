@@ -28,7 +28,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * Thorsten has send a new gendoc and UML view by email 2022-07-28 - thanks a lot!
  * Contribution by Eduardo
-   * https://github.com/openBackhaul/synchronization
+   * https://github.com/openBackhaul/synchronization #34 ... #42
 
 END OF THE MEETING
 
