@@ -16,14 +16,17 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * [Sync #32](https://github.com/openBackhaul/synchronization/issues/32)
  * [Sync #30](https://github.com/openBackhaul/synchronization/issues/30)
+   * INFO: [Sync #31](https://github.com/openBackhaul/synchronization/issues/31) - ??? we should not decided on #30 befor #31.
  * [Sync #29](https://github.com/openBackhaul/synchronization/issues/29)
  * [Sync #28](https://github.com/openBackhaul/synchronization/issues/28)
 
 ### Issues to be approved next week
 
+ * [WireInterface #45](https://github.com/openBackhaul/wireInterface/issues/45)
 
 ## Synchronization
 
+ * Thorsten has send a new gendoc and UML view by email 2022-07-28 - thanks a lot!
  * Contribution by Eduardo
    * https://github.com/openBackhaul/synchronization
 
