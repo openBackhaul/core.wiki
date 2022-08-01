@@ -16,7 +16,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * [Sync #32](https://github.com/openBackhaul/synchronization/issues/32)
  * [Sync #30](https://github.com/openBackhaul/synchronization/issues/30)
-   * INFO: [Sync #31](https://github.com/openBackhaul/synchronization/issues/31) - ??? we should not decided on #30 befor #31.
+   * INFO: [Sync #31](https://github.com/openBackhaul/synchronization/issues/31) - ??? we should not decided on #30 before #31 ???
  * [Sync #29](https://github.com/openBackhaul/synchronization/issues/29)
  * [Sync #28](https://github.com/openBackhaul/synchronization/issues/28)
 
