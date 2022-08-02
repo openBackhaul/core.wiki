@@ -23,12 +23,17 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ### Issues to be approved next week
 
  * [WireInterface #45](https://github.com/openBackhaul/wireInterface/issues/45)
+ * [Firmware #8]
 
 ## Synchronization
 
  * Thorsten has send a new gendoc and UML view by email 2022-07-28 - thanks a lot!
  * Contribution by Eduardo
-   * https://github.com/openBackhaul/synchronization #34 ... #42
+   * https://github.com/openBackhaul/synchronization #34 ... #35
+
+Proposal made for 
+  * https://github.com/openBackhaul/synchronization/issues/34
+  * https://github.com/openBackhaul/synchronization/issues/35
 
 END OF THE MEETING
 
