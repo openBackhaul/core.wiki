@@ -23,7 +23,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ### Issues to be approved next week
 
  * [WireInterface #45](https://github.com/openBackhaul/wireInterface/issues/45)
- * [Firmware #8]
+ * [Firmware #8](https://github.com/openBackhaul/firmware/issues/8)
 
 ## Synchronization
 
