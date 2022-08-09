@@ -29,7 +29,9 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ## Synchronization
 
-  * https://github.com/openBackhaul/synchronization/issues/42
+ * [Sync #37](https://github.com/openBackhaul/synchronization/issues/37)
+ * [Sync #39](https://github.com/openBackhaul/synchronization/issues/39)
+ * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42)
 
 END OF THE MEETING
 
