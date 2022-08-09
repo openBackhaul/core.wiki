@@ -24,14 +24,14 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * [Sync #36](https://github.com/openBackhaul/synchronization/issues/36)
  * [Sync #38](https://github.com/openBackhaul/synchronization/issues/38)
  * [Sync #40](https://github.com/openBackhaul/synchronization/issues/40)
- * [Sync #41](https://github.com/openBackhaul/synchronization/issues/41) - check!
+ * [Sync #41](https://github.com/openBackhaul/synchronization/issues/41)
  * [Sync #43](https://github.com/openBackhaul/synchronization/issues/43)
 
 ## Synchronization
 
- * [Sync #37](https://github.com/openBackhaul/synchronization/issues/37)
- * [Sync #39](https://github.com/openBackhaul/synchronization/issues/39)
- * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42)
+ * [Sync #37](https://github.com/openBackhaul/synchronization/issues/37) -> proposal made
+ * [Sync #39](https://github.com/openBackhaul/synchronization/issues/39) -> proposal made
+ * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) -> needs further investigation
 
 END OF THE MEETING
 
