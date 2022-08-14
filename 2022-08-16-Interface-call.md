@@ -14,28 +14,34 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved tomorrow 
 
- * [WireInterface #45](https://github.com/openBackhaul/wireInterface/issues/45)
- * [Firmware #8](https://github.com/openBackhaul/firmware/issues/8)
+ * none
 
 ### Issues to be approved next time: **2022-09-07**
 
  * [Sync #34](https://github.com/openBackhaul/synchronization/issues/34)
  * [Sync #35](https://github.com/openBackhaul/synchronization/issues/35)
  * [Sync #36](https://github.com/openBackhaul/synchronization/issues/36)
+ * [Sync #37](https://github.com/openBackhaul/synchronization/issues/37)
  * [Sync #38](https://github.com/openBackhaul/synchronization/issues/38)
+ * [Sync #39](https://github.com/openBackhaul/synchronization/issues/39)
  * [Sync #40](https://github.com/openBackhaul/synchronization/issues/40)
  * [Sync #41](https://github.com/openBackhaul/synchronization/issues/41)
  * [Sync #43](https://github.com/openBackhaul/synchronization/issues/43)
 
 ## Synchronization
 
- * [Sync #37](https://github.com/openBackhaul/synchronization/issues/37) -> proposal made
- * [Sync #39](https://github.com/openBackhaul/synchronization/issues/39) -> proposal made
+ * [Sync #24](https://github.com/openBackhaul/synchronization/issues/24)
+   Shall we go with the draft proposal?
+ * [Sync #25](https://github.com/openBackhaul/synchronization/issues/25)
+   Shall 'wtr' be removed from sync-protection-spec as duplicate? [sko] yes :)
+ * [Sync #26](https://github.com/openBackhaul/synchronization/issues/26)
+   How to continue? Creating a proposal from the last comment?
+
  * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) -> needs further investigation
 
 END OF THE MEETING
 
-## Profiles with capability
+## Profiles with capability * [Sync #42](
 
  * How indicate the profile capability if not profile instance exists?
  * Profiles are created by server/device or client/operator?
