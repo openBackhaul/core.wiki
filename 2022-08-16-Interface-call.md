@@ -31,11 +31,11 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## Synchronization
 
  * [Sync #24](https://github.com/openBackhaul/synchronization/issues/24)
-   Shall we go with the draft proposal?
+   Shall we go with the draft proposal? -> proposal made
  * [Sync #25](https://github.com/openBackhaul/synchronization/issues/25)
-   Shall 'wtr' be removed from sync-protection-spec as duplicate? [sko] yes :)
+   Shall 'wtr' be removed from sync-protection-spec as duplicate? [sko] yes :) -> proposal made
  * [Sync #26](https://github.com/openBackhaul/synchronization/issues/26)
-   How to continue? Creating a proposal from the last comment?
+   How to continue? Creating a proposal from the last comment? -> proposal made (#44 on hold)
 
  * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) -> needs further investigation
 
