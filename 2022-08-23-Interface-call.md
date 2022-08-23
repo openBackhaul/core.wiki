@@ -40,7 +40,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 END OF THE MEETING
 
-## Profiles with capability * [Sync #42](
+## Profiles with capability 
 
  * How indicate the profile capability if not profile instance exists?
  * Profiles are created by server/device or client/operator?
