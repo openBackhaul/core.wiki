@@ -32,11 +32,10 @@ Are there some new findings by mediator and mediator instance manager implementa
  * [Sync #40](https://github.com/openBackhaul/synchronization/issues/40)
  * [Sync #41](https://github.com/openBackhaul/synchronization/issues/41)
  * [Sync #43](https://github.com/openBackhaul/synchronization/issues/43)
+ * [Core #28](https://github.com/openBackhaul/core/issues/28) selected-fc-port must be a reference
+ * [Sync #45](https://github.com/openBackhaul/synchronization/issues/45)
 
 ## Synchronization
-
-
- * [Core #28](https://github.com/openBackhaul/core/issues/28)
 
  * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) -> needs further investigation
 
