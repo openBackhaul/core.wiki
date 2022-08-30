@@ -36,8 +36,8 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ## Synchronization
 
- * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42)
- * [Sync #45](https://github.com/openBackhaul/synchronization/issues/45)
+ * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) -> AlexW, if draft proposal is ok
+ * [Sync #45](https://github.com/openBackhaul/synchronization/issues/45) -> proposal made
 
 END OF THE MEETING
 
