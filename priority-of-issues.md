@@ -22,4 +22,36 @@ FFU: for future study
 1. 2.0 | [Core #12](https://github.com/openBackhaul/core/issues/12) | manufacture-date is not date and time | to be checked if already solved
 1. 2.0 | [Core #10](https://github.com/openBackhaul/core/issues/10) | LogicalTerminationPoint::_(!)physicalPortReference String -> leafref | to be checked if already solved
 1. 2.0 | [Core #9](https://github.com/openBackhaul/core/issues/9) | Identityref pointing to base identity is not valid | SyncProtection - to be checked if already solved
+1. 2.0 | [ApplicationPattern #258](https://github.com/openBackhaul/ApplicationPattern/issues/258) | Processing personalized data according to official rules | ?
+1. 2.0 | [ApplicationPattern #246](https://github.com/openBackhaul/ApplicationPattern/issues/246) | List for translating fake IP addresses into the TCP/IP addresses of the live environment | ?
+1. 2.0 | [ApplicationPattern #245](https://github.com/openBackhaul/ApplicationPattern/issues/245) | List for translating fake IP addresses into the TCP/IP addresses of the SDN laboratory | ?
+1. 2.0 | [ApplicationPattern #241](https://github.com/openBackhaul/ApplicationPattern/issues/241) | /v1/register-yourself is not working for the first time | ?
+1. 2.0 | [ApplicationPattern #240](https://github.com/openBackhaul/ApplicationPattern/issues/240) | fc ServiceRequestCausesFcPortUpdateRequest (/v1/update-fc-port) needs update in load-file and forwarding definition | ?
+1. 2.0 | [ApplicationPattern #235](https://github.com/openBackhaul/ApplicationPattern/issues/235) | Client for addressing databases required | ?
+1. 2.0 | [ApplicationPattern #231](https://github.com/openBackhaul/ApplicationPattern/issues/231) | Testcases to be updated on new UUID format | ?
+1. 2.0 | [ApplicationPattern #159](https://github.com/openBackhaul/ApplicationPattern/issues/159) | required:false ignored in request body of /v1/register-yourself | ?
+1. 2.0 | [ApplicationPattern #144](https://github.com/openBackhaul/ApplicationPattern/issues/144) | Remove AuthorizationService, ExecutionAndTraceService, OamLogService services from basicServices | ?
+1. 2.0 | [ApplicationPattern #125](https://github.com/openBackhaul/ApplicationPattern/issues/125) | Error handling | ?
+1. 2.0 | [ApplicationPattern #97](https://github.com/openBackhaul/ApplicationPattern/issues/97) | Add : domain name in the TCP Server and client configuration | ?
+
+1. 2.0 | [Equipment #24](https://github.com/openBackhaul/equipment/issues/24) | Statement about Technology specific operationalState attributes to be double checked | Create a proposal and go for it.
+1. 2.0 | [Equipment #22](https://github.com/openBackhaul/equipment/issues/22) | Wrong class diagram in TransmitterEquipment specification | Create a proposal and go for it.
+1. 2.0 | [Equipment #18](https://github.com/openBackhaul/equipment/issues/18) | Sequence-id examples as annex to TransmitterEquipment document | | Create a proposal and go for it.
+1. 2.0 | [Equipment #12](https://github.com/openBackhaul/equipment/issues/12) | Name of the Vendor | | Create a proposal and go for it - see also comment
+1. 2.0 | [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG.
+1. 2.0 | [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Expansion towards a general Equipment specification | Create a proposal and go for it.
+1. 2.0 | [Equipment #10](https://github.com/openBackhaul/equipment/issues/10) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG.
+1. 2.0 | [Equipment #9](https://github.com/openBackhaul/equipment/issues/9) | UUID | see comments
+1. 2.0 | [Equipment #8](https://github.com/openBackhaul/equipment/issues/8) | Root instantiation | go with the proposal
+1. 2.0 | [Equipment #7](https://github.com/openBackhaul/equipment/issues/7) | VlanInterface and Profiles | go with the proposal
+1. 2.0 | [Equipment #6](https://github.com/openBackhaul/equipment/issues/6) | MacInterface and IpInterface Instantiation | go with the proposal
+1. 2.0 | [Equipment #5](https://github.com/openBackhaul/equipment/issues/5) | EthernetContainer | go with the proposal
+1. 2.0 | [Equipment #4](https://github.com/openBackhaul/equipment/issues/4) | PureEthernetStructure | go with the proposal
+1. 2.0 | [Equipment #3](https://github.com/openBackhaul/equipment/issues/3) | AirEquipment | ?
+1. 2.0 | [Equipment #2](https://github.com/openBackhaul/equipment/issues/2) | partTypeIdentifier of non-pluggable connectors needs a rule to be filled | Define binary representation as string.
+1. 2.0 | [Equipment #1](https://github.com/openBackhaul/equipment/issues/1) | OUI needs a rule to translate it from hex to string | Define hex representation as string.
+
+1. 2.0 | [Co-Channel-Profile #4](https://github.com/openBackhaul/coChannelProfile/issues/4) | Instantiation | ?
+
+1. 2.1 | [Backup and Restore](https://github.com/openBackhaul/backupAndRestore/issues) | Activating an old system version from a not backward compatible one | 
 1. FFS | [Core #8](https://github.com/openBackhaul/core/issues/8) | Link Class to be added to the Core IM YANG | NBI not SBI
