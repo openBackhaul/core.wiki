@@ -2,7 +2,8 @@ Welcome to the OpenBackhaul wiki!
 
 Table of Content
 
-* [Summary of issues](https://github.com/openBackhaul/core/wiki/summary-of-issues) 
+* [Summary of issues](https://github.com/openBackhaul/core/wiki/summary-of-issues)
+  * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
 * Meeting Minutes
   * [2022-08-30](https://github.com/openBackhaul/core/wiki/2022-08-30-Interface-call) 
   * [2022-08-23](https://github.com/openBackhaul/core/wiki/2022-08-23-Interface-call) 
