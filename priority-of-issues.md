@@ -11,6 +11,10 @@ FFU: for future study
 
 ## Open Issues
 
+1. 2.0 | [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) | ptpSourceDataset isSf parameter | ongoing
+1. 2.0 | [Sync #26](https://github.com/openBackhaul/synchronization/issues/26) | Inconsistent definition of "switch-type" LOCK_OUT | ongoing
+1. 2.0 | [Sync #16](https://github.com/openBackhaul/synchronization/issues/16) | Method for managing require-instance statements to found | ongoing
+1. 2.0 | [Sync #15](https://github.com/openBackhaul/synchronization/issues/15) | Method for managing mandatory statements to found | ongoing
 
 1. 2.0 | [Core #29](https://github.com/openBackhaul/core/issues/29) | Delete attributes related to configuration-and-switch-control | to be addressed
 1. 2.0 | [Core #25](https://github.com/openBackhaul/core/issues/25) | New core module name? | answer: no - to be closed.
@@ -22,6 +26,7 @@ FFU: for future study
 1. 2.0 | [Core #12](https://github.com/openBackhaul/core/issues/12) | manufacture-date is not date and time | to be checked if already solved
 1. 2.0 | [Core #10](https://github.com/openBackhaul/core/issues/10) | LogicalTerminationPoint::_(!)physicalPortReference String -> leafref | to be checked if already solved
 1. 2.0 | [Core #9](https://github.com/openBackhaul/core/issues/9) | Identityref pointing to base identity is not valid | SyncProtection - to be checked if already solved
+
 1. 2.0 | [ApplicationPattern #258](https://github.com/openBackhaul/ApplicationPattern/issues/258) | Processing personalized data according to official rules | ?
 1. 2.0 | [ApplicationPattern #246](https://github.com/openBackhaul/ApplicationPattern/issues/246) | List for translating fake IP addresses into the TCP/IP addresses of the live environment | ?
 1. 2.0 | [ApplicationPattern #245](https://github.com/openBackhaul/ApplicationPattern/issues/245) | List for translating fake IP addresses into the TCP/IP addresses of the SDN laboratory | ?
@@ -51,7 +56,22 @@ FFU: for future study
 1. 2.0 | [Equipment #2](https://github.com/openBackhaul/equipment/issues/2) | partTypeIdentifier of non-pluggable connectors needs a rule to be filled | Define binary representation as string.
 1. 2.0 | [Equipment #1](https://github.com/openBackhaul/equipment/issues/1) | OUI needs a rule to translate it from hex to string | Define hex representation as string.
 
+1. 2.0 | [VLAN IF #28](https://github.com/openBackhaul/vlanInterface/issues/28) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected | ?
+
+1. 2.0 | [VLAN Fc #6](https://github.com/openBackhaul/vlanFc/issues/6) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected | ?
+1. 2.0 | [VLAN Fc #5](https://github.com/openBackhaul/vlanFc/issues/5) | RPC operation parameters should be mandatory | ?
+
+1. 2.0 | [LTP Augment #6](https://github.com/openBackhaul/ltpAugment/issues/6) | label information at LTP to be harmonized with Holder | ?
+1. 2.0 | [LTP Augment #5](https://github.com/openBackhaul/ltpAugment/issues/5) | Original LTP name as a dedicated attribute | ?
+1. 2.0 | [LTP Augment #1](https://github.com/openBackhaul/ltpAugment/issues/1) | YANG model importing unused model | Prathiba?
+
+1. 2.0 | [EthernetContainerFD #2](https://github.com/openBackhaul/ethernetContainerFd/issues/2) | Supporting EthernetContainerFc Creation with proper UUID | create a proposal
+1. 2.0 | [EthernetContainerFD #1](https://github.com/openBackhaul/ethernetContainerFd/issues/1) | Switched based configuration of queue depth, dropping behavior, wred profile and scheduler kind | ?
+
 1. 2.0 | [Co-Channel-Profile #4](https://github.com/openBackhaul/coChannelProfile/issues/4) | Instantiation | ?
+1. 2.0 | [l3vpnProfile #4](https://github.com/openBackhaul/l3vpnProfile/issues/4) | Instantiation | go with existing proposal
+1. 2.0 | [Policing Profile #4](https://github.com/openBackhaul/policingProfile/issues/4) | Instantiation | go with existing proposal
+1. 2.0 | [Scheduler Profile #2](https://github.com/openBackhaul/schedulerProfile/issues/2) | Instantiation | go with existing proposal
 
 1. 2.1 | [Backup and Restore](https://github.com/openBackhaul/backupAndRestore/issues) | Activating an old system version from a not backward compatible one | 
 1. FFS | [Core #8](https://github.com/openBackhaul/core/issues/8) | Link Class to be added to the Core IM YANG | NBI not SBI
