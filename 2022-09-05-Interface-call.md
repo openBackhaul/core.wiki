@@ -16,10 +16,6 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ### Issue to be approved tomorrow 
 
- * none
-
-### Issues to be approved next time: **2022-09-07**
-
  * [Sync #24](https://github.com/openBackhaul/synchronization/issues/24)
  * [Sync #25](https://github.com/openBackhaul/synchronization/issues/25)
  * [Sync #26](https://github.com/openBackhaul/synchronization/issues/26)
@@ -34,10 +30,14 @@ Are there some new findings by mediator and mediator instance manager implementa
  * [Sync #43](https://github.com/openBackhaul/synchronization/issues/43)
  * [Core #28](https://github.com/openBackhaul/core/issues/28) selected-fc-port must be a reference
 
+### Issue to be approved next week 
+
+ * [Sync #45](https://github.com/openBackhaul/synchronization/issues/45)
+
 ## Synchronization
 
  * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) -> AlexW, if draft proposal is ok
- * [Sync #45](https://github.com/openBackhaul/synchronization/issues/45) -> proposal made
+
 
 END OF THE MEETING
 
