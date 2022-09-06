@@ -11,15 +11,15 @@ FFU: for future study
 
 ## Open Issues
 
-1. 2.0 | [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) | ptpSourceDataset isSf parameter | ongoing
-1. 2.0 | [Sync #26](https://github.com/openBackhaul/synchronization/issues/26) | Inconsistent definition of "switch-type" LOCK_OUT | ongoing
-1. 2.0 | [Sync #16](https://github.com/openBackhaul/synchronization/issues/16) | Method for managing require-instance statements to found | ongoing
-1. 2.0 | [Sync #15](https://github.com/openBackhaul/synchronization/issues/15) | Method for managing mandatory statements to found | ongoing
+1. 2.0 | [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) | ptpSourceDataset isSf parameter | ongoing | AT&T
+1. 2.0 | [Sync #26](https://github.com/openBackhaul/synchronization/issues/26) | Inconsistent definition of "switch-type" LOCK_OUT | ongoing | highstreet
+1. 2.0 | [Sync #16](https://github.com/openBackhaul/synchronization/issues/16) | Method for managing require-instance statements to found | ongoing | TechM
+1. 2.0 | [Sync #15](https://github.com/openBackhaul/synchronization/issues/15) | Method for managing mandatory statements to found | ongoing | Tef Gobal
 
-1. 2.0 | [Core #29](https://github.com/openBackhaul/core/issues/29) | Delete attributes related to configuration-and-switch-control | to be addressed
-1. 2.0 | [Core #25](https://github.com/openBackhaul/core/issues/25) | New core module name? | answer: no - to be closed.
-1. 2.0 | [Core #24](https://github.com/openBackhaul/core/issues/24) | Centralize storing of the timestamp of the latest attributeValueChangedNotification | to be discussed - moving to 2.1
-1. 2.0 | [Core #16](https://github.com/openBackhaul/core/issues/16) | performance-monitoring-is-on on device level required | to be discussed - moving to 2.1
+1. 2.0 | [Core #29](https://github.com/openBackhaul/core/issues/29) | Delete attributes related to configuration-and-switch-control | to be addressed | SIAE
+1. 2.0 | [Core #25](https://github.com/openBackhaul/core/issues/25) | New core module name? | answer: no - to be closed. | NEC
+1. 2.0 | [Core #24](https://github.com/openBackhaul/core/issues/24) | Centralize storing of the timestamp of the latest attributeValueChangedNotification | to be discussed - moving to 2.1 | Nokia
+1. 2.0 | [Core #16](https://github.com/openBackhaul/core/issues/16) | performance-monitoring-is-on on device level required | to be discussed - moving to 2.1 | ?? Ericsson
 1. 2.0 | [Core #15](https://github.com/openBackhaul/core/issues/15) | Firmware Release and Licenses might influence Interface Capabilities | to be discussed
 1. 2.0 | [Core #14](https://github.com/openBackhaul/core/issues/14) | Wrong ordering of "path" statement | to be checked if already solved
 1. 2.0 | [Core #13](https://github.com/openBackhaul/core/issues/13) | Missing "reference" substatement in "revision" statement | to be checked if already solved
