@@ -21,7 +21,7 @@ FFU: for future study
 1. 2.0 | [Core #16](https://github.com/openBackhaul/core/issues/16) | performance-monitoring-is-on on device level required | to be discussed - moving to 2.1 | ?? Ericsson
 1. 2.0 | [Core #15](https://github.com/openBackhaul/core/issues/15) | Firmware Release and Licenses might influence Interface Capabilities | to be discussed | Tef Global
 1. 2.0 | [Core #14](https://github.com/openBackhaul/core/issues/14) | Wrong ordering of "path" statement | to be checked if already solved | TechM
-1. 2.0 | [Core #13](https://github.com/openBackhaul/core/issues/13) | Missing "reference" substatement in "revision" statement | to be checked if already solved
+1. 2.0 | [Core #13](https://github.com/openBackhaul/core/issues/13) | Missing "reference" substatement in "revision" statement | to be checked if already solved | Huawei
 1. 2.0 | [Core #12](https://github.com/openBackhaul/core/issues/12) | manufacture-date is not date and time | to be checked if already solved | highstreet
 1. 2.0 | [Core #10](https://github.com/openBackhaul/core/issues/10) | LogicalTerminationPoint::_(!)physicalPortReference String -> leafref | to be checked if already solved | AT&T
 1. 2.0 | [Core #9](https://github.com/openBackhaul/core/issues/9) | Identityref pointing to base identity is not valid | SyncProtection - to be checked if already solved
