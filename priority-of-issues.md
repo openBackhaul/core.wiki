@@ -24,7 +24,7 @@ FFU: for future study
 1. 2.0 | [Core #13](https://github.com/openBackhaul/core/issues/13) | Missing "reference" substatement in "revision" statement | to be checked if already solved | Huawei
 1. 2.0 | [Core #12](https://github.com/openBackhaul/core/issues/12) | manufacture-date is not date and time | to be checked if already solved | highstreet
 1. 2.0 | [Core #10](https://github.com/openBackhaul/core/issues/10) | LogicalTerminationPoint::_(!)physicalPortReference String -> leafref | to be checked if already solved | AT&T
-1. 2.0 | [Core #9](https://github.com/openBackhaul/core/issues/9) | Identityref pointing to base identity is not valid | SyncProtection - to be checked if already solved
+1. 2.0 | [Core #9](https://github.com/openBackhaul/core/issues/9) | Identityref pointing to base identity is not valid | SyncProtection - to be checked if already solved -> check was successful - yang-to-be-provided -> thanks Prathiba
 
 1. 2.0 | [Equipment #24](https://github.com/openBackhaul/equipment/issues/24) | Statement about Technology specific operationalState attributes to be double checked | Create a proposal and go for it.
 1. 2.0 | [Equipment #22](https://github.com/openBackhaul/equipment/issues/22) | Wrong class diagram in TransmitterEquipment specification | Create a proposal and go for it.
