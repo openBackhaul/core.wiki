@@ -26,17 +26,18 @@ Are there some new findings by mediator and mediator instance manager implementa
 ## Synchronization
 
  * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) -> AlexW, if draft proposal is ok
+ * Email discussion: diff between implementation and model -> to be check by AlexW 
 
 ## CoreModel
 
- * 2.0 | [Core #9](https://github.com/openBackhaul/core/issues/9) | Identityref pointing to base identity is not valid | SyncProtection - to be checked if already solved -> check was successful - yang-to-be-provided -> thanks Prathiba
- * 2.0 | [Core #10](https://github.com/openBackhaul/core/issues/10) | LogicalTerminationPoint::_(!)physicalPortReference String -> leafref | to be checked if already solved | AT&T
- * 2.0 | [Core #12](https://github.com/openBackhaul/core/issues/12) | manufacture-date is not date and time | to be checked if already solved | highstreet
- * 2.0 | [Core #13](https://github.com/openBackhaul/core/issues/13) | Missing "reference" substatement in "revision" statement | to be checked if already solved | Huawei
- * 2.0 | [Core #14](https://github.com/openBackhaul/core/issues/14) | Wrong ordering of "path" statement | to be checked if already solved | TechM
- * 2.0 | [Core #15](https://github.com/openBackhaul/core/issues/15) | Firmware Release and Licenses might influence Interface Capabilities | to be discussed | Tef Global
- * 2.0 | [Core #16](https://github.com/openBackhaul/core/issues/16) | performance-monitoring-is-on on device level required | to be discussed - moving to 2.1  
- * 2.0 | [Core #24](https://github.com/openBackhaul/core/issues/24) | Centralize storing of the timestamp of the latest attributeValueChangedNotification | to be discussed - moving to 2.1 | Nokia
+ * 2.0 | [Core #9](https://github.com/openBackhaul/core/issues/9) | Identityref pointing to base identity is not valid | SyncProtection - to be checked if already solved -> check was successful - yang-to-be-provided -> thanks Prathiba -> addressed see commnents
+ * 2.0 | [Core #10](https://github.com/openBackhaul/core/issues/10) | LogicalTerminationPoint::_(!)physicalPortReference String -> leafref | to be checked if already solved | AT&T  -> addressed see commnents
+ * 2.0 | [Core #12](https://github.com/openBackhaul/core/issues/12) | manufacture-date is not date and time | to be checked if already solved | highstreet -> addressed see commnents
+ * 2.0 | [Core #13](https://github.com/openBackhaul/core/issues/13) | Missing "reference" substatement in "revision" statement | to be checked if already solved | Huawei   -> addressed see commnents
+ * 2.0 | [Core #14](https://github.com/openBackhaul/core/issues/14) | Wrong ordering of "path" statement | to be checked if already solved | TechM -> addressed see commnents
+ * 2.0 | [Core #15](https://github.com/openBackhaul/core/issues/15) | Firmware Release and Licenses might influence Interface Capabilities | to be discussed | Tef Global -> addressed see commnents
+ * 2.0 | [Core #16](https://github.com/openBackhaul/core/issues/16) | performance-monitoring-is-on on device level required | to be discussed - moving to 2.1  -> addressed see commnents
+ * 2.0 | [Core #24](https://github.com/openBackhaul/core/issues/24) | Centralize storing of the timestamp of the latest attributeValueChangedNotification | to be discussed - moving to 2.1 | Nokia - to be continued tomorrow..
  * 2.0 | [Core #25](https://github.com/openBackhaul/core/issues/25) | New core module name? | answer: no - to be closed. | NEC
  * 2.0 | [Core #29](https://github.com/openBackhaul/core/issues/29) | Delete attributes related to configuration-and-switch-control | to be addressed | SIAE
 
