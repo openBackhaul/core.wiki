@@ -11,30 +11,19 @@ FFU: for future study
 
 ## Open Issues
 
-1. 2.0 | [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) | ptpSourceDataset isSf parameter | ongoing | 
-1. 2.0 | [Sync #26](https://github.com/openBackhaul/synchronization/issues/26) | Inconsistent definition of "switch-type" LOCK_OUT | ongoing | 
-
-
 1. 2.0 | [Core #29](https://github.com/openBackhaul/core/issues/29) | Delete attributes related to configuration-and-switch-control | to be addressed | SIAE
 1. 2.0 | [Core #25](https://github.com/openBackhaul/core/issues/25) | New core module name? | answer: no - to be closed. | NEC
 1. 2.0 | [Core #24](https://github.com/openBackhaul/core/issues/24) | Centralize storing of the timestamp of the latest attributeValueChangedNotification | to be discussed - moving to 2.1 | Nokia
-1. 2.0 | [Core #16](https://github.com/openBackhaul/core/issues/16) | performance-monitoring-is-on on device level required | to be discussed - moving to 2.1 | ?? Ericsson
-1. 2.0 | [Core #15](https://github.com/openBackhaul/core/issues/15) | Firmware Release and Licenses might influence Interface Capabilities | to be discussed | Tef Global
-1. 2.0 | [Core #14](https://github.com/openBackhaul/core/issues/14) | Wrong ordering of "path" statement | to be checked if already solved | TechM
-1. 2.0 | [Core #13](https://github.com/openBackhaul/core/issues/13) | Missing "reference" substatement in "revision" statement | to be checked if already solved | Huawei
-1. 2.0 | [Core #12](https://github.com/openBackhaul/core/issues/12) | manufacture-date is not date and time | to be checked if already solved | highstreet
-1. 2.0 | [Core #10](https://github.com/openBackhaul/core/issues/10) | LogicalTerminationPoint::_(!)physicalPortReference String -> leafref | to be checked if already solved | AT&T
-1. 2.0 | [Core #9](https://github.com/openBackhaul/core/issues/9) | Identityref pointing to base identity is not valid | SyncProtection - to be checked if already solved -> check was successful - yang-to-be-provided -> thanks Prathiba
 
-1. 2.0 | [Equipment #24](https://github.com/openBackhaul/equipment/issues/24) | Statement about Technology specific operationalState attributes to be double checked | Create a proposal and go for it.
-1. 2.0 | [Equipment #22](https://github.com/openBackhaul/equipment/issues/22) | Wrong class diagram in TransmitterEquipment specification | Create a proposal and go for it.
-1. 2.0 | [Equipment #18](https://github.com/openBackhaul/equipment/issues/18) | Sequence-id examples as annex to TransmitterEquipment document | | Create a proposal and go for it.
-1. 2.0 | [Equipment #12](https://github.com/openBackhaul/equipment/issues/12) | Name of the Vendor | | Create a proposal and go for it - see also comment
-1. 2.0 | [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG.
-1. 2.0 | [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Expansion towards a general Equipment specification | Create a proposal and go for it.
-1. 2.0 | [Equipment #10](https://github.com/openBackhaul/equipment/issues/10) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG.
-1. 2.0 | [Equipment #9](https://github.com/openBackhaul/equipment/issues/9) | UUID | see comments
-1. 2.0 | [Equipment #8](https://github.com/openBackhaul/equipment/issues/8) | Root instantiation | go with the proposal
+1. 2.0 | [Equipment #24](https://github.com/openBackhaul/equipment/issues/24) | Statement about Technology specific operationalState attributes to be double checked | Create a proposal and go for it. | highstreet
+1. 2.0 | [Equipment #22](https://github.com/openBackhaul/equipment/issues/22) | Wrong class diagram in TransmitterEquipment specification | Create a proposal and go for it. | AT&T 
+1. 2.0 | [Equipment #18](https://github.com/openBackhaul/equipment/issues/18) | Sequence-id examples as annex to TransmitterEquipment document | Create a proposal and go for it. | TechM
+1. 2.0 | [Equipment #12](https://github.com/openBackhaul/equipment/issues/12) | Name of the Vendor | | Create a proposal and go for it - see also comment | TEF Global
+1. 2.0 | [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. | SIAE
+1. 2.0 | [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Expansion towards a general Equipment specification | Create a proposal and go for it. | NEC
+1. 2.0 | [Equipment #10](https://github.com/openBackhaul/equipment/issues/10) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. | Nokia
+1. 2.0 | [Equipment #9](https://github.com/openBackhaul/equipment/issues/9) | UUID | see comments | Huawei
+1. 2.0 | [Equipment #8](https://github.com/openBackhaul/equipment/issues/8) | Root instantiation | go with the proposal | ???
 1. 2.0 | [Equipment #7](https://github.com/openBackhaul/equipment/issues/7) | VlanInterface and Profiles | go with the proposal
 1. 2.0 | [Equipment #6](https://github.com/openBackhaul/equipment/issues/6) | MacInterface and IpInterface Instantiation | go with the proposal
 1. 2.0 | [Equipment #5](https://github.com/openBackhaul/equipment/issues/5) | EthernetContainer | go with the proposal
@@ -60,8 +49,19 @@ FFU: for future study
 1. 2.0 | [Policing Profile #4](https://github.com/openBackhaul/policingProfile/issues/4) | Instantiation | go with existing proposal
 1. 2.0 | [Scheduler Profile #2](https://github.com/openBackhaul/schedulerProfile/issues/2) | Instantiation | go with existing proposal
 
-1. 2.0 | [Sync #16](https://github.com/openBackhaul/synchronization/issues/16) | Method for managing require-instance statements to found | ongoing | 
-1. 2.0 | [Sync #15](https://github.com/openBackhaul/synchronization/issues/15) | Method for managing mandatory statements to found | ongoing | 
+
+1. 2.0 | [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) | ptpSourceDataset isSf parameter | addressed | 
+1. 2.0 | [Sync #26](https://github.com/openBackhaul/synchronization/issues/26) | Inconsistent definition of "switch-type" LOCK_OUT | addressed | 
+1. 2.0 | [Sync #16](https://github.com/openBackhaul/synchronization/issues/16) | Method for managing require-instance statements to found | addressed | 
+1. 2.0 | [Sync #15](https://github.com/openBackhaul/synchronization/issues/15) | Method for managing mandatory statements to found | addressed | 
+1. 2.0 | [Core #16](https://github.com/openBackhaul/core/issues/16) | performance-monitoring-is-on on device level required | addressed | 
+1. 2.0 | [Core #15](https://github.com/openBackhaul/core/issues/15) | Firmware Release and Licenses might influence Interface Capabilities | addressed |
+1. 2.0 | [Core #14](https://github.com/openBackhaul/core/issues/14) | Wrong ordering of "path" statement | addressed |
+1. 2.0 | [Core #13](https://github.com/openBackhaul/core/issues/13) | Missing "reference" substatement in "revision" statement | addressed |
+1. 2.0 | [Core #12](https://github.com/openBackhaul/core/issues/12) | manufacture-date is not date and time | addressed | highstreet |
+1. 2.0 | [Core #10](https://github.com/openBackhaul/core/issues/10) | LogicalTerminationPoint::_(!)physicalPortReference String -> leafref | addressed |
+1. 2.0 | [Core #9](https://github.com/openBackhaul/core/issues/9) | Identityref pointing to base identity is not valid | addressed |
+
 
 1. 2.0 | [ApplicationPattern #258](https://github.com/openBackhaul/ApplicationPattern/issues/258) | Processing personalized data according to official rules | ?
 1. 2.0 | [ApplicationPattern #246](https://github.com/openBackhaul/ApplicationPattern/issues/246) | List for translating fake IP addresses into the TCP/IP addresses of the live environment | ?
