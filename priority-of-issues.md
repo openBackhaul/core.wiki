@@ -11,10 +11,6 @@ FFU: for future study
 
 ## Open Issues
 
-1. 2.0 | [Core #29](https://github.com/openBackhaul/core/issues/29) | Delete attributes related to configuration-and-switch-control | to be addressed | SIAE
-1. 2.0 | [Core #25](https://github.com/openBackhaul/core/issues/25) | New core module name? | answer: no - to be closed. | NEC
-1. 2.0 | [Core #24](https://github.com/openBackhaul/core/issues/24) | Centralize storing of the timestamp of the latest attributeValueChangedNotification | to be discussed - moving to 2.1 | Nokia
-
 1. 2.0 | [Equipment #24](https://github.com/openBackhaul/equipment/issues/24) | Statement about Technology specific operationalState attributes to be double checked | Create a proposal and go for it. | highstreet
 1. 2.0 | [Equipment #22](https://github.com/openBackhaul/equipment/issues/22) | Wrong class diagram in TransmitterEquipment specification | Create a proposal and go for it. | AT&T 
 1. 2.0 | [Equipment #18](https://github.com/openBackhaul/equipment/issues/18) | Sequence-id examples as annex to TransmitterEquipment document | Create a proposal and go for it. | TechM
@@ -50,6 +46,9 @@ FFU: for future study
 1. 2.0 | [Scheduler Profile #2](https://github.com/openBackhaul/schedulerProfile/issues/2) | Instantiation | go with existing proposal
 
 
+1. 2.0 | [Core #29](https://github.com/openBackhaul/core/issues/29) | Delete attributes related to configuration-and-switch-control | addressed | 
+1. 2.0 | [Core #25](https://github.com/openBackhaul/core/issues/25) | New core module name? | addressed| 
+1. 2.0 | [Core #24](https://github.com/openBackhaul/core/issues/24) | Centralize storing of the timestamp of the latest attributeValueChangedNotification | addressed | 
 1. 2.0 | [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) | ptpSourceDataset isSf parameter | addressed | 
 1. 2.0 | [Sync #26](https://github.com/openBackhaul/synchronization/issues/26) | Inconsistent definition of "switch-type" LOCK_OUT | addressed | 
 1. 2.0 | [Sync #16](https://github.com/openBackhaul/synchronization/issues/16) | Method for managing require-instance statements to found | addressed | 
