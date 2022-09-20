@@ -27,10 +27,10 @@ Are there some new findings by mediator and mediator instance manager implementa
 
  * [Core #10](https://github.com/openBackhaul/core/issues/10)
  * [Core #12](https://github.com/openBackhaul/core/issues/12)
- * [Core #21](https://github.com/openBackhaul/core/issues/21)
  * [Core #24](https://github.com/openBackhaul/core/issues/24)
  * [Core #25](https://github.com/openBackhaul/core/issues/25)
  * [Core #29](https://github.com/openBackhaul/core/issues/29)
+ * [Core #21](https://github.com/openBackhaul/core/issues/21)
 
 ## Synchronization
 
@@ -42,6 +42,8 @@ Are there some new findings by mediator and mediator instance manager implementa
    
   * [Core #21](https://github.com/openBackhaul/core/issues/21)
   * [Core #20](https://github.com/openBackhaul/core/issues/20)
+
+END OF THE MEETING
 
 ## Equipment
 
@@ -55,7 +57,6 @@ Are there some new findings by mediator and mediator instance manager implementa
  * Equipment #9 | UUID | see comments 
  * Equipment #8 | Root instantiation | go with the proposal 
 
-END OF THE MEETING
 
 ## Profiles with capability 
 
