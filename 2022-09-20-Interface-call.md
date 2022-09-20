@@ -17,7 +17,9 @@ Are there some new findings by mediator and mediator instance manager implementa
 ### Issue to be approved tomorrow 
 
  * [Sync #26](https://github.com/openBackhaul/synchronization/issues/26)
+ * [Sync #27](https://github.com/openBackhaul/synchronization/issues/27)
  * [Sync #33](https://github.com/openBackhaul/synchronization/issues/33)
+ * [Core #20](https://github.com/openBackhaul/core/issues/20)
 
 ### Issue to be approved next week 
 
@@ -25,6 +27,7 @@ Are there some new findings by mediator and mediator instance manager implementa
 
  * [Core #10](https://github.com/openBackhaul/core/issues/10)
  * [Core #12](https://github.com/openBackhaul/core/issues/12)
+ * [Core #21](https://github.com/openBackhaul/core/issues/21)
  * [Core #24](https://github.com/openBackhaul/core/issues/24)
  * [Core #25](https://github.com/openBackhaul/core/issues/25)
  * [Core #29](https://github.com/openBackhaul/core/issues/29)
@@ -33,11 +36,10 @@ Are there some new findings by mediator and mediator instance manager implementa
 
  * Email discussion: diff between implementation and model -> to be check by AlexW 
 
- * [Sync #27](https://github.com/openBackhaul/synchronization/issues/27) destinationMacAddress to be detailed 
-
 ## Core-Model
 
-  * [Core #24](https://github.com/openBackhaul/core/issues/24)
+   The following issues are related to CoreModel #28 and need to be reverted.
+   
   * [Core #21](https://github.com/openBackhaul/core/issues/21)
   * [Core #20](https://github.com/openBackhaul/core/issues/20)
 
