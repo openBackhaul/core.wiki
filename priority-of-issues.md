@@ -13,13 +13,12 @@ FFU: for future study
 
 1. 2.0 | [Equipment #12](https://github.com/openBackhaul/equipment/issues/12) | Name of the Vendor | | Create a proposal and go for it - see also comment | TEF Global
 1. 2.0 | [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. | SIAE
-1. 2.0 | [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Expansion towards a general Equipment specification | Create a proposal and go for it. | NEC
 1. 2.0 | [Equipment #10](https://github.com/openBackhaul/equipment/issues/10) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. | Nokia
 1. 2.0 | [Equipment #9](https://github.com/openBackhaul/equipment/issues/9) | UUID | see comments | Huawei
 1. 2.0 | [Equipment #8](https://github.com/openBackhaul/equipment/issues/8) | Root instantiation | go with the proposal | highstreet
 1. 2.0 | [Equipment #7](https://github.com/openBackhaul/equipment/issues/7) | VlanInterface and Profiles | go with the proposal | AT&T
 1. 2.0 | [Equipment #6](https://github.com/openBackhaul/equipment/issues/6) | MacInterface and IpInterface Instantiation | go with the proposal | TechM
-1. 2.0 | [Equipment #5](https://github.com/openBackhaul/equipment/issues/5) | EthernetContainer | go with the proposal
+1. 2.0 | [Equipment #5](https://github.com/openBackhaul/equipment/issues/5) | EthernetContainer | go with the proposal | NEC
 1. 2.0 | [Equipment #4](https://github.com/openBackhaul/equipment/issues/4) | PureEthernetStructure | go with the proposal
 1. 2.0 | [Equipment #3](https://github.com/openBackhaul/equipment/issues/3) | AirEquipment | ?
 1. 2.0 | [Equipment #2](https://github.com/openBackhaul/equipment/issues/2) | partTypeIdentifier of non-pluggable connectors needs a rule to be filled | Define binary representation as string.
