@@ -12,7 +12,7 @@ FFU: for future study
 ## Open Issues
 
 1. 2.0 | [Equipment #12](https://github.com/openBackhaul/equipment/issues/12) | Name of the Vendor | | Create a proposal and go for it - see also comment | TEF Global
-1. 2.0 | [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. | SIAE
+1. 2.0 | [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Expansion towards a general Equipment specification | SIAE
 1. 2.0 | [Equipment #10](https://github.com/openBackhaul/equipment/issues/10) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. | Nokia
 1. 2.0 | [Equipment #9](https://github.com/openBackhaul/equipment/issues/9) | UUID | see comments | Huawei
 1. 2.0 | [Equipment #8](https://github.com/openBackhaul/equipment/issues/8) | Root instantiation | go with the proposal | highstreet
