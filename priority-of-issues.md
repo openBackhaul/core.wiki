@@ -41,6 +41,7 @@ FFU: for future study
 1. 2.0 | [Policing Profile #4](https://github.com/openBackhaul/policingProfile/issues/4) | Instantiation | go with existing proposal
 1. 2.0 | [Scheduler Profile #2](https://github.com/openBackhaul/schedulerProfile/issues/2) | Instantiation | go with existing proposal
 
+# discussed
 
 1. 2.0 | [Core #29](https://github.com/openBackhaul/core/issues/29) | Delete attributes related to configuration-and-switch-control | addressed | 
 1. 2.0 | [Core #25](https://github.com/openBackhaul/core/issues/25) | New core module name? | addressed| 
