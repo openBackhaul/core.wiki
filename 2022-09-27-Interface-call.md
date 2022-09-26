@@ -17,7 +17,6 @@ Are there some new findings by mediator and mediator instance manager implementa
 ### Issue to be approved tomorrow 
 
  * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42)
-
  * [Core #10](https://github.com/openBackhaul/core/issues/10)
  * [Core #12](https://github.com/openBackhaul/core/issues/12)
  * [Core #24](https://github.com/openBackhaul/core/issues/24)
