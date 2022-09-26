@@ -16,13 +16,6 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ### Issue to be approved tomorrow 
 
- * [Sync #26](https://github.com/openBackhaul/synchronization/issues/26)
- * [Sync #27](https://github.com/openBackhaul/synchronization/issues/27)
- * [Sync #33](https://github.com/openBackhaul/synchronization/issues/33)
- * [Core #20](https://github.com/openBackhaul/core/issues/20)
-
-### Issue to be approved next week 
-
  * [Sync #42](https://github.com/openBackhaul/synchronization/issues/42)
 
  * [Core #10](https://github.com/openBackhaul/core/issues/10)
@@ -32,30 +25,28 @@ Are there some new findings by mediator and mediator instance manager implementa
  * [Core #29](https://github.com/openBackhaul/core/issues/29)
  * [Core #21](https://github.com/openBackhaul/core/issues/21)
 
-## Synchronization
+### Issue to be approved next week 
 
- * Email discussion: diff between implementation and model -> to be check by AlexW 
+ * [Equipment #24](https://github.com/openBackhaul/core/issues/24)
+ * [Equipment #22](https://github.com/openBackhaul/core/issues/22)
+ * [Equipment #18](https://github.com/openBackhaul/core/issues/18)
 
-## Core-Model
+## Equipment Discussion
 
-   The following issues are related to CoreModel #28 and need to be reverted.
-   
-  * [Core #21](https://github.com/openBackhaul/core/issues/21)
-  * [Core #20](https://github.com/openBackhaul/core/issues/20)
+ * [Equipment #12](https://github.com/openBackhaul/equipment/issues/12) | Name of the Vendor | | Create a proposal and go for it - see also comment 
+ * [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Expansion towards a general Equipment specification | Create a proposal and go for it. 
+ * [Equipment #10](https://github.com/openBackhaul/equipment/issues/10) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. 
+ * [Equipment #9](https://github.com/openBackhaul/equipment/issues/9] | UUID | see comments 
+ * [Equipment #8](https://github.com/openBackhaul/equipment/issues/8) | Root instantiation | go with the proposal 
+ * [Equipment #7](https://github.com/openBackhaul/equipment/issues/7) | VlanInterface and Profiles | go with the proposal
+ * [Equipment #6](https://github.com/openBackhaul/equipment/issues/6) | MacInterface and IpInterface Instantiation
+ * [Equipment #5](https://github.com/openBackhaul/equipment/issues/5) | EthernetContainer
+ * [Equipment #4](https://github.com/openBackhaul/equipment/issues/4) | PureEthernetStructure
+ * [Equipment #3](https://github.com/openBackhaul/equipment/issues/3) | AirEquipment
+ * [Equipment #2](https://github.com/openBackhaul/equipment/issues/2) | partTypeIdentifier of non-pluggable connectors needs a rule to be filled
+ * [Equipment #1](https://github.com/openBackhaul/equipment/issues/1) | OUI needs a rule to translate it from hex to string
 
 END OF THE MEETING
-
-## Equipment
-
- * Equipment #24 | Statement about Technology specific operationalState attributes to be double checked | Create a proposal and go for it.
- * Equipment #22 | Wrong class diagram in TransmitterEquipment specification | Create a proposal and go for it.
- * Equipment #18 | Sequence-id examples as annex to TransmitterEquipment document | Create a proposal and go for it.
- * Equipment #12 | Name of the Vendor | | Create a proposal and go for it - see also comment 
- * Equipment #11 | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. 
- * Equipment #11 | Expansion towards a general Equipment specification | Create a proposal and go for it. 
- * Equipment #10 | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. 
- * Equipment #9 | UUID | see comments 
- * Equipment #8 | Root instantiation | go with the proposal 
 
 
 ## Profiles with capability 
