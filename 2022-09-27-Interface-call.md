@@ -10,7 +10,15 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * none
+ * Andreas: regarding RPC learned MAC address - includes management ports for OAM/DCN - different between OAM traffic and Data traffic
+
+   - Which is the requirement LTP for OAM port (ETY, ETC, ..., MAC, VLAN-IF?) vs MAC Address in Table MAC Address in Table?
+   - buffer size for MAC Address Tables in the device (MAC bridging table)
+   - as a consequence not each MAC Address has an LTP associated
+
+  - different parameters for OAM port -> OAM port conditional package???? 
+
+  - create issue for later (2.1) to find a concept as consequence app at this moment must accept that fact not all MAC addresses point to an LTP
 
 ## Issue tracking
 
