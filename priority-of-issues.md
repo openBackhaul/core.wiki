@@ -76,6 +76,6 @@ FFU: for future study
 1. 2.0 | [ApplicationPattern #144](https://github.com/openBackhaul/ApplicationPattern/issues/144) | Remove AuthorizationService, ExecutionAndTraceService, OamLogService services from basicServices | ?
 1. 2.0 | [ApplicationPattern #125](https://github.com/openBackhaul/ApplicationPattern/issues/125) | Error handling | ?
 1. 2.0 | [ApplicationPattern #97](https://github.com/openBackhaul/ApplicationPattern/issues/97) | Add : domain name in the TCP Server and client configuration | ?
-
+1. 2.1 | [Mac If #41](https://github.com/openBackhaul/macInterface/issues/41) | The Device OAM Ports not supporting MAC, VLAN, ETH-Phy today |
 1. 2.1 | [Backup and Restore](https://github.com/openBackhaul/backupAndRestore/issues) | Activating an old system version from a not backward compatible one | 
 1. FFS | [Core #8](https://github.com/openBackhaul/core/issues/8) | Link Class to be added to the Core IM YANG | NBI not SBI
