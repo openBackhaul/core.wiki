@@ -18,7 +18,7 @@ List of "open" issues across openBackhaul.
 * `[2022-09-01: __ ]` [IP Interface](https://github.com/openBackhaul/ipInterface/issues) - deferred for future use
 * `[2022-09-01: 01!]` [Layer3 VPN Profile](https://github.com/openBackhaul/l3vpnProfile/issues)
 * `[2022-09-01: 06!]` [LTP Augment](https://github.com/openBackhaul/ltpAugment/issues)
-* `[2022-09-01: 01 ]` [MAC Interface](https://github.com/openBackhaul/macInterface/issues)
+* `[2022-10-04: 02!]` [MAC Interface](https://github.com/openBackhaul/macInterface/issues)
 * `[2022-09-01: __ ]` [MAC FD](https://github.com/openBackhaul/macFd/issues)
 * `[2022-09-01: 02!]` [Policing Profile](https://github.com/openBackhaul/policingProfile/issues)
 * `[2022-09-01: __ ]` [Pure-Ethernet Structure](https://github.com/openBackhaul/pureEthernetStructure/issues)
