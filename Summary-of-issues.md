@@ -1,7 +1,7 @@
 List of "open" issues across openBackhaul.
 
 
-* `[2022-09-01: 22!]` [Core](https://github.com/openBackhaul/core/issues) 
+* `[2022-10-04: 02!]` [Core](https://github.com/openBackhaul/core/issues) 
 * `[2022-09-01: 01 ]` [Alarms](https://github.com/openBackhaul/alarms/issues) 
 * `[2022-09-01: 01 ]` [AirInterface](https://github.com/openBackhaul/airInterface/issues)  
 * `[2022-09-01: __ ]` [AirLink](https://github.com/openBackhaul/airLink/issues)  
