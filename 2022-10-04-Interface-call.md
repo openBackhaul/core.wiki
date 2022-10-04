@@ -34,9 +34,11 @@ Mapping of T-REC-G.8264 Figure A.1 to FC and LTPs?
 
 ## Equipment Discussion
 
- * [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Expansion towards a general Equipment specification | Create a proposal and go for it. 
- * [Equipment #10](https://github.com/openBackhaul/equipment/issues/10) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. 
- * [Equipment #9](https://github.com/openBackhaul/equipment/issues/9) | UUID | see comments 
+ * [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Expansion towards a general Equipment specification | Create a proposal and go for it. -> proposal made
+ * [Equipment #10](https://github.com/openBackhaul/equipment/issues/10) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. -> proposal made
+ * [Equipment #9](https://github.com/openBackhaul/equipment/issues/9) | UUID | see comments -> proposal made
+
+
  * [Equipment #8](https://github.com/openBackhaul/equipment/issues/8) | Root instantiation | go with the proposal 
  * [Equipment #7](https://github.com/openBackhaul/equipment/issues/7) | VlanInterface and Profiles | go with the proposal
  * [Equipment #6](https://github.com/openBackhaul/equipment/issues/6) | MacInterface and IpInterface Instantiation
