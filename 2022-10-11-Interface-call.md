@@ -25,22 +25,9 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * [Equipment #09](https://github.com/openBackhaul/core/issues/9)
  * [Equipment #08](https://github.com/openBackhaul/core/issues/8)
 
-## Frequency Synchronization Modelling (postponed) 
-
-Mapping of T-REC-G.8264 Figure A.1 to FC and LTPs?
-
-- https://www.itu.int/rec/T-REC-G.8264-201708-I (Figure A.2)
-- https://www.etsi.org/deliver/etsi_i_ets/300400_300499/3004170601/01_60/ets_3004170601e01p.pdf (Figure 6) - same as G.781 
-
 ## Equipment Discussion
 
- * [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Expansion towards a general Equipment specification | Create a proposal and go for it. -> proposal made
- * [Equipment #10](https://github.com/openBackhaul/equipment/issues/10) | Empty occupying-fru - WireEquipment | bug -> Prathiba should have a look, if the situation can be solved by UML2YANG. -> proposal made
- * [Equipment #9](https://github.com/openBackhaul/equipment/issues/9) | UUID | see comments -> proposal made
-
-
- * [Equipment #8](https://github.com/openBackhaul/equipment/issues/8) | Root instantiation | go with the proposal 
- * [Equipment #7](https://github.com/openBackhaul/equipment/issues/7) | VlanInterface and Profiles | go with the proposal
+ * [Equipment #7](https://github.com/openBackhaul/equipment/issues/7) | VlanInterface and Profiles 
  * [Equipment #6](https://github.com/openBackhaul/equipment/issues/6) | MacInterface and IpInterface Instantiation
  * [Equipment #5](https://github.com/openBackhaul/equipment/issues/5) | EthernetContainer
  * [Equipment #4](https://github.com/openBackhaul/equipment/issues/4) | PureEthernetStructure
@@ -50,6 +37,12 @@ Mapping of T-REC-G.8264 Figure A.1 to FC and LTPs?
 
 END OF THE MEETING
 
+## Frequency Synchronization Modelling (postponed) 
+
+Mapping of T-REC-G.8264 Figure A.1 to FC and LTPs?
+
+- https://www.itu.int/rec/T-REC-G.8264-201708-I (Figure A.2)
+- https://www.etsi.org/deliver/etsi_i_ets/300400_300499/3004170601/01_60/ets_3004170601e01p.pdf (Figure 6) - same as G.781 
 
 ## Profiles with capability 
 
