@@ -14,7 +14,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved tomorrow 
 
- * [Core #12](https://github.com/openBackhaul/core/issues/12) |manufacture-date is not date and time
+ * [Core #12](https://github.com/openBackhaul/core/issues/12) | manufacture-date is not date and time
  * [Equipment #12](https://github.com/openBackhaul/equipment/issues/12) | Name of the Vendor 
 
 ### Issue to be approved next week 
