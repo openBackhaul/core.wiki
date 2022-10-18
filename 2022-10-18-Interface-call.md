@@ -8,7 +8,11 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ## Q/A
 
- * none
+ Are there some new findings by mediator and mediator instance manager implementations to be discussed?
+
+ * by SIAE - Policy profiles - type issue int64 - int32
+   [Policing Profile #5](https://github.com/openBackhaul/policingProfile/issues/5)
+   -> proposal made for Nov2
 
 ## Issue tracking
 
@@ -24,9 +28,25 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none
 
+## Frequency Synchronization Modelling (postponed) 
+
+Mapping of T-REC-G.8264 Figure A.1 to FC and LTPs?
+
+- https://www.itu.int/rec/T-REC-G.8264-201708-I (Figure A.2)
+- https://www.etsi.org/deliver/etsi_i_ets/300400_300499/3004170601/01_60/ets_3004170601e01p.pdf (Figure 6) - same as G.781 
+
+How this kind of schema can be implemented based on CoreModel and Sync_Pac?
+
 ## Equipment Discussion
 
  * [Equipment #7](https://github.com/openBackhaul/equipment/issues/7) | VlanInterface and Profiles 
+
+   * Common sense reached for "Consumer Bridge" and "Provider Bridge". 
+
+
+
+
+
  * [Equipment #6](https://github.com/openBackhaul/equipment/issues/6) | MacInterface and IpInterface Instantiation
  * [Equipment #5](https://github.com/openBackhaul/equipment/issues/5) | EthernetContainer
  * [Equipment #4](https://github.com/openBackhaul/equipment/issues/4) | PureEthernetStructure
@@ -35,13 +55,6 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * [Equipment #1](https://github.com/openBackhaul/equipment/issues/1) | OUI needs a rule to translate it from hex to string
 
 END OF THE MEETING
-
-## Frequency Synchronization Modelling (postponed) 
-
-Mapping of T-REC-G.8264 Figure A.1 to FC and LTPs?
-
-- https://www.itu.int/rec/T-REC-G.8264-201708-I (Figure A.2)
-- https://www.etsi.org/deliver/etsi_i_ets/300400_300499/3004170601/01_60/ets_3004170601e01p.pdf (Figure 6) - same as G.781 
 
 ## Profiles with capability 
 
