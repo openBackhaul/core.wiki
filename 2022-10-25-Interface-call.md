@@ -31,11 +31,14 @@ Mapping of T-REC-G.8264 Figure A.1 to FC and LTPs?
 
 How this kind of schema can be implemented based on CoreModel and Sync_Pac?
 
+- https://wiki.opennetworking.org/download/attachments/265093121/itut-goes-onf.pptx?api=v2
+
 ## Equipment Discussion
 
  * [Equipment #7](https://github.com/openBackhaul/equipment/issues/7) | VlanInterface and Profiles 
 
    * Common sense reached for "Consumer Bridge" and "Provider Bridge". 
+   * https://wiki.opennetworking.org/download/attachments/265093121/ProviderEdgeBridge%20Discussion.pptx?api=v2
 
  * [Equipment #6](https://github.com/openBackhaul/equipment/issues/6) | MacInterface and IpInterface Instantiation
  * [Equipment #5](https://github.com/openBackhaul/equipment/issues/5) | EthernetContainer
