@@ -14,13 +14,23 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ## Issue tracking
 
+* [vlanFd #21](https://github.com/openBackhaul/vlanFd/issues/21) | Probably the pair of attributes is redundant and should be deleted from the vlanFd layer. Proposal to be made.
+
 ### Issue to be approved tomorrow 
 
- * none
+ * [PolicingProfile #5](https://github.com/openBackhaul/policingProfile/issues/5)
 
 ### Issue to be approved next week 
 
  * none
+
+## VLAN discussion
+
+Discussion with TEF experts Dirk and Rainer. Probably Provider Edge Bridge not to be used in TEF network too soon. Maybe it will be relevant in Open RAN context, slicing, etc., but there is no plan yet.
+
+Conclusion: assuring Customer Bridge and extended coverage of Provider Edge Bridge with reasonable effort.
+
+END OF THE MEETING
 
 ## Frequency Synchronization Modelling
 
@@ -46,8 +56,6 @@ How this kind of schema can be implemented based on CoreModel and Sync_Pac?
  * [Equipment #3](https://github.com/openBackhaul/equipment/issues/3) | AirEquipment
  * [Equipment #2](https://github.com/openBackhaul/equipment/issues/2) | partTypeIdentifier of non-pluggable connectors needs a rule to be filled
  * [Equipment #1](https://github.com/openBackhaul/equipment/issues/1) | OUI needs a rule to translate it from hex to string
-
-END OF THE MEETING
 
 ## Profiles with capability 
 
