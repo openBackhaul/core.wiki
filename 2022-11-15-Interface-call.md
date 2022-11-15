@@ -22,13 +22,14 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved next week 
 
- * none
+ * [VlanFd 21](https://github.com/openBackhaul/vlanFd/issues/21)
 
-## VLAN discussion
+ * [VlanFd 22](https://github.com/openBackhaul/vlanFd/issues/22)
 
-Discussion with TEF experts Dirk and Rainer. Probably Provider Edge Bridge not to be used in TEF network too soon. Maybe it will be relevant in Open RAN context, slicing, etc., but there is no plan yet.
+## Equipment Discussion
 
-Conclusion: assuring Customer Bridge and extended coverage of Provider Edge Bridge with reasonable effort.
+ * [Equipment #7](https://github.com/openBackhaul/equipment/issues/7) | VlanInterface and Profiles
+   * Formulations made inside Chapter 6 of the Transmitter Equipment document
 
 END OF THE MEETING
 
