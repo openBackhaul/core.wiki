@@ -24,7 +24,28 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * [Equipment #7](https://github.com/openBackhaul/equipment/issues/7)
 
-## Equipment Discussion
+## VLAN Discussion
+
+ * VLAN #30: https://github.com/openBackhaul/vlanInterface/issues/30
+ * Priority should be added to the list. See also email to the group (TEF interface call) by Roberto forwarded by Thorsten.
+ * description 'none': S-Vlan-Priority is set by the device (-> auto?) 
+ * description of other values - please see updates in UML
+ * additional attributes by Roberto's slide according to 80?.? ad
+   * Boolean 'untaggedCep'
+   * Boolean 'untaggedPep' - not really needed as such function is provided on the other side (untaggedCep) but defined in standard - and implemented in several devices
+
+  * open questions
+    * Handling of untagged frames on ingress?
+    * How to describe the behaviour to VLAN headers on the egress?
+
+
+
+END OF THE MEETING
+
+
+
+
+
 
 ## Equipment Discussion
 
