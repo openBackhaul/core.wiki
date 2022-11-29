@@ -22,6 +22,20 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none ?
 
+## Frequency Synchronization Modelling
+
+Mapping of T-REC-G.8264 Figure A.1 to FC and LTPs?
+
+- https://www.itu.int/rec/T-REC-G.8264-201708-I (Figure A.2)
+- https://www.etsi.org/deliver/etsi_i_ets/300400_300499/3004170601/01_60/ets_3004170601e01p.pdf (Figure 6) - same as G.781 
+
+How this kind of schema can be implemented based on CoreModel and Sync_Pac?
+
+- https://wiki.opennetworking.org/download/attachments/265093121/itut-goes-onf.pptx?api=v2
+
+
+
+
 ## VLAN Discussion
 
  * VLAN #30: https://github.com/openBackhaul/vlanInterface/issues/30
@@ -58,17 +72,6 @@ END OF THE MEETING
  * [Equipment #3](https://github.com/openBackhaul/equipment/issues/3) | AirEquipment
  * [Equipment #2](https://github.com/openBackhaul/equipment/issues/2) | partTypeIdentifier of non-pluggable connectors needs a rule to be filled
  * [Equipment #1](https://github.com/openBackhaul/equipment/issues/1) | OUI needs a rule to translate it from hex to string
-
-## Frequency Synchronization Modelling
-
-Mapping of T-REC-G.8264 Figure A.1 to FC and LTPs?
-
-- https://www.itu.int/rec/T-REC-G.8264-201708-I (Figure A.2)
-- https://www.etsi.org/deliver/etsi_i_ets/300400_300499/3004170601/01_60/ets_3004170601e01p.pdf (Figure 6) - same as G.781 
-
-How this kind of schema can be implemented based on CoreModel and Sync_Pac?
-
-- https://wiki.opennetworking.org/download/attachments/265093121/itut-goes-onf.pptx?api=v2
 
 END OF THE MEETING
 
