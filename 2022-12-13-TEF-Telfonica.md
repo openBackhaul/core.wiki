@@ -10,7 +10,16 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * none
+ * QoS Profile
+   * several lists
+   * ingress list - qname is key - order matters
+   * egress list has a different policy - here mapping number defines the order not the position in the list
+
+  * request of introduction of the p-bit or - alignment between ingress and egress
+  * AI: Roberto to create a new issue
+
+ * sync 
+   * clarification role for FD (FD-Port) and FC and FC-PORT
 
 ## Issue tracking
 
@@ -23,11 +32,37 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none
 
+## Sync 
+   * Clarification role for FD (FD-Port) and FC and FC-PORT
+   * FC is representing Selector A, B and/or C 
+   * FC as part of the FD
+   * FC-ports -> are associated
+   * selection process bases on limited LTPs - there are more LTP (sync)
+     example: FD has more LTPs(potential)=10 - FC has less LTPs =2
+   * FC-Switch references FC-port
+
+   > creation for FC with a given number of FC-Ports - by the operator
+   > sync source with parameters which are only available if selected 
+     * parameters in the core-model are find
+     * ssmConfigurationValue (ClockQualityLevel) parameter sync
+
+The following procedure is proposed
+
+- first create FC with FC-Port pointing to the LTPs as part of the selection process
+- second modify LTP parameters which are functional once the LTP is part of a selection process
+
+AI Martin: creation of an issue to agree about the process and to document the agreement
+
 ## VLAN Discussion
 
  *  Agreement on Description
    * Boolean 'untaggedCep'
-   * Boolean 'untaggedPep' - not really needed as such function is provided on the other side (untaggedCep) but defined in standard - and implemented in  
+   * Boolean 'untaggedPep' - not really needed as such function is provided on the other side (untaggedCep) but defined in standard - and implemented in several devices
+
+ * Comments are review in the call 
+ * terms untaggedCep and untaggedPep are defined by IEEE and should be kept.
+
+ * discussion closed -> discussion should be added VLAN #30
 
 ## [SchedulerProfile](https://github.com/openBackhaul/schedulerProfile)
 
@@ -35,6 +70,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
    * use device CLI
    * create specific proposal 
    * create generic proposal 
+
+  AI Martin: describe the generic way.
 
 END OF THE MEETING
 
