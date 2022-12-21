@@ -17,6 +17,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ### Issue to be approved tomorrow 
 
  * [VLAN #30](https://github.com/openBackhaul/vlanInterface/issues/30)
+ * [SchedulerProfile #2](https://github.com/openBackhaul/schedulerProfile/issues/2)
 
 ### Issue to be approved next week 
 
