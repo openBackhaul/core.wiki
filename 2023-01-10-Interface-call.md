@@ -25,26 +25,20 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ## Frequency Synchronization Modelling
 
- * [Sync #48](https://github.com/openBackhaul/synchronization/issues/48)
+ * [Sync #48](https://github.com/openBackhaul/synchronization/issues/48) -> proposal made for Jan25
  * working on the proposal
-
-END OF THE MEETING
-
-
-
-
-
 
 ## Equipment Discussion
 
- * [Equipment #6](https://github.com/openBackhaul/equipment/issues/6) | MacInterface and IpInterface Instantiation
- * [Equipment #5](https://github.com/openBackhaul/equipment/issues/5) | EthernetContainer
- * [Equipment #4](https://github.com/openBackhaul/equipment/issues/4) | PureEthernetStructure
- * [Equipment #3](https://github.com/openBackhaul/equipment/issues/3) | AirEquipment
+ * [Equipment #4](https://github.com/openBackhaul/equipment/issues/4) | PureEthernetStructure -> proposal made for Jan25
+ * [Equipment #3](https://github.com/openBackhaul/equipment/issues/3) | AirEquipment -> proposal made for Jan25
+
+
  * [Equipment #2](https://github.com/openBackhaul/equipment/issues/2) | partTypeIdentifier of non-pluggable connectors needs a rule to be filled
  * [Equipment #1](https://github.com/openBackhaul/equipment/issues/1) | OUI needs a rule to translate it from hex to string
 
 END OF THE MEETING
+
 
 ## Profiles with capability 
 
