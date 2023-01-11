@@ -23,6 +23,7 @@ List of "open" issues across openBackhaul.
 * `[2022-09-01: 02!]` [Policing Profile](https://github.com/openBackhaul/policingProfile/issues)
 * `[2022-09-01: __ ]` [Pure-Ethernet Structure](https://github.com/openBackhaul/pureEthernetStructure/issues)
 * `[2022-09-01: 02 ]` [QoS Profile](https://github.com/openBackhaul/qosProfile/issues)
+* `[2023-01-11: 01!]` [WRED Profile](https://github.com/openBackhaul/wredProfile)
 * `[2022-09-01: 01!]` [Scheduler Profile](https://github.com/openBackhaul/schedulerProfile/issues)
 * `[2022-09-01: 35!]` [Synchronization](https://github.com/openBackhaul/synchronization/issues)
 * `[2022-09-01: 01 ]` [TDM Container](https://github.com/openBackhaul/tdmContainer/issues)
