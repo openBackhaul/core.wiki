@@ -33,6 +33,10 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * [Equipment #2](https://github.com/openBackhaul/equipment/issues/2) | partTypeIdentifier of non-pluggable connectors needs a rule to be filled
  * [Equipment #1](https://github.com/openBackhaul/equipment/issues/1) | OUI needs a rule to translate it from hex to string
 
+## Open Issues
+
+ * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
+
 END OF THE MEETING
 
 
