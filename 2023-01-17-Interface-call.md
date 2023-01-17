@@ -10,7 +10,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * none
+ * Info by Thorsten
+   MediatorInstanceManager and Mounting rules for automation will defined and specified and implemented. 
 
 ## Issue tracking
 
