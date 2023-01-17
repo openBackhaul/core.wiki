@@ -11,9 +11,6 @@ FFU: for future study
 
 ## Open Issues
 
-1. 2.0 | [Equipment #2](https://github.com/openBackhaul/equipment/issues/2) | partTypeIdentifier of non-pluggable connectors needs a rule to be filled | Define binary representation as string.
-1. 2.0 | [Equipment #1](https://github.com/openBackhaul/equipment/issues/1) | OUI needs a rule to translate it from hex to string | Define hex representation as string.
-
 1. 2.0 | [Core #31](https://github.com/openBackhaul/core/issues/31) | Generic grouping of attributes, which can just be configured together
 
 1. 2.0 | [VLAN IF #28](https://github.com/openBackhaul/vlanInterface/issues/28) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected | ?
@@ -70,6 +67,9 @@ FFU: for future study
 1. 2.0 | [Equipment #5](https://github.com/openBackhaul/equipment/issues/5) | EthernetContainer | go with the proposal | NEC
 1. 2.0 | [Equipment #4](https://github.com/openBackhaul/equipment/issues/4) | PureEthernetStructure | go with the proposal | TEF Global
 1. 2.0 | [Equipment #3](https://github.com/openBackhaul/equipment/issues/3) | AirEquipment | ?
+1. 2.0 | [Equipment #2](https://github.com/openBackhaul/equipment/issues/2) | partTypeIdentifier of non-pluggable connectors needs a rule to be filled | Define binary representation as string.
+1. 2.0 | [Equipment #1](https://github.com/openBackhaul/equipment/issues/1) | OUI needs a rule to translate it from hex to string | Define hex representation as string.
+
 
 1. 2.0 | [Scheduler Profile #2](https://github.com/openBackhaul/schedulerProfile/issues/2) | Instantiation | go with existing proposal
 
