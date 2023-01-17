@@ -20,10 +20,6 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved next week 
 
- * none
-
-## Frequency Synchronization Modelling
-
  * [Sync #48](https://github.com/openBackhaul/synchronization/issues/48) -> proposal made for Jan25
  * [Equipment #4](https://github.com/openBackhaul/equipment/issues/4) | PureEthernetStructure -> proposal made for Jan25
  * [Equipment #3](https://github.com/openBackhaul/equipment/issues/3) | AirEquipment -> proposal made for Jan25
