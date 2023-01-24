@@ -11,17 +11,6 @@ FFU: for future study
 
 ## Open Issues
 
-1. 2.0 | [Core #31](https://github.com/openBackhaul/core/issues/31) | Generic grouping of attributes, which can just be configured together
-
-1. 2.0 | [VLAN IF #28](https://github.com/openBackhaul/vlanInterface/issues/28) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected | ?
-
-1. 2.0 | [VLAN Fc #6](https://github.com/openBackhaul/vlanFc/issues/6) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected | ?
-1. 2.0 | [VLAN Fc #5](https://github.com/openBackhaul/vlanFc/issues/5) | RPC operation parameters should be mandatory | ?
-
-1. 2.0 | [LTP Augment #6](https://github.com/openBackhaul/ltpAugment/issues/6) | label information at LTP to be harmonized with Holder | ?
-1. 2.0 | [LTP Augment #5](https://github.com/openBackhaul/ltpAugment/issues/5) | Original LTP name as a dedicated attribute | ?
-1. 2.0 | [LTP Augment #1](https://github.com/openBackhaul/ltpAugment/issues/1) | YANG model importing unused model | Prathiba?
-
 1. 2.0 | [EthernetContainerFD #2](https://github.com/openBackhaul/ethernetContainerFd/issues/2) | Supporting EthernetContainerFc Creation with proper UUID | create a proposal
 1. 2.0 | [EthernetContainerFD #1](https://github.com/openBackhaul/ethernetContainerFd/issues/1) | Switched based configuration of queue depth, dropping behavior, wred profile and scheduler kind | ?
 
@@ -36,8 +25,15 @@ FFU: for future study
 1. 2.0 | [WRED Profile #10](https://github.com/openBackhaul/qosProfile/issues/10) | Instantiation
 
 
+1. 2.0 | [Sync #15](https://github.com/openBackhaul/synchronization/issues/15) | Method for managing mandatory statements to found | addressed | check with P
+1. 2.0 | [VLAN Fc #5](https://github.com/openBackhaul/vlanFc/issues/5) | RPC operation parameters should be mandatory | check with P
+1. 2.0 | [VLAN FD #20](https://github.com/openBackhaul/vlanFd/issues/20)| mandatory==true at _objectIdRef attributes inside notifications manually corrected | check with P
 
 # discussed
+
+1. 2.0 | [Core #31](https://github.com/openBackhaul/core/issues/31) | Generic grouping of attributes, which can just be configured together
+1. 2.0 | [VLAN IF #28](https://github.com/openBackhaul/vlanInterface/issues/28) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected | ?
+1. 2.0 | [VLAN Fc #6](https://github.com/openBackhaul/vlanFc/issues/6) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected | ?
 
 1. 2.0 | [Core #29](https://github.com/openBackhaul/core/issues/29) | Delete attributes related to configuration-and-switch-control | addressed | 
 1. 2.0 | [Core #25](https://github.com/openBackhaul/core/issues/25) | New core module name? | addressed| 
@@ -45,7 +41,6 @@ FFU: for future study
 1. 2.0 | [Sync #42](https://github.com/openBackhaul/synchronization/issues/42) | ptpSourceDataset isSf parameter | addressed | 
 1. 2.0 | [Sync #26](https://github.com/openBackhaul/synchronization/issues/26) | Inconsistent definition of "switch-type" LOCK_OUT | addressed | 
 1. 2.0 | [Sync #16](https://github.com/openBackhaul/synchronization/issues/16) | Method for managing require-instance statements to found | addressed | 
-1. 2.0 | [Sync #15](https://github.com/openBackhaul/synchronization/issues/15) | Method for managing mandatory statements to found | addressed | 
 1. 2.0 | [Core #16](https://github.com/openBackhaul/core/issues/16) | performance-monitoring-is-on on device level required | addressed | 
 1. 2.0 | [Core #15](https://github.com/openBackhaul/core/issues/15) | Firmware Release and Licenses might influence Interface Capabilities | addressed |
 1. 2.0 | [Core #14](https://github.com/openBackhaul/core/issues/14) | Wrong ordering of "path" statement | addressed |
@@ -73,6 +68,9 @@ FFU: for future study
 
 1. 2.0 | [Scheduler Profile #2](https://github.com/openBackhaul/schedulerProfile/issues/2) | Instantiation | go with existing proposal
 
+1. 2.0 | [LTP Augment #6](https://github.com/openBackhaul/ltpAugment/issues/6) | label information at LTP to be harmonized with Holder | ?
+1. 2.0 | [LTP Augment #5](https://github.com/openBackhaul/ltpAugment/issues/5) | Original LTP name as a dedicated attribute | ?
+1. 2.0 | [LTP Augment #1](https://github.com/openBackhaul/ltpAugment/issues/1) | YANG model importing unused model | Prathiba?
 
 
 1. 2.0 | [ApplicationPattern #258](https://github.com/openBackhaul/ApplicationPattern/issues/258) | Processing personalized data according to official rules | ?
