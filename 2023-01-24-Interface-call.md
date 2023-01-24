@@ -28,7 +28,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ## LTP Augment
 
- * [LTP Augment #5](https://github.com/openBackhaul/ltpAugment/issues/5)
+ * [LTP Augment #5](https://github.com/openBackhaul/ltpAugment/issues/5) | Original LTP name as a dedicated attribute
+ * [LTP Augment #1](https://github.com/openBackhaul/ltpAugment/issues/1) | YANG model importing unused model
 
 ## Open Issues
 
