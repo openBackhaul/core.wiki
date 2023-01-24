@@ -22,20 +22,24 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved next week 
 
- * [Equipment #2](https://github.com/openBackhaul/equipment/issues/2) | partTypeIdentifier of non-pluggable connectors needs a rule to be filled
  * [Equipment #1](https://github.com/openBackhaul/equipment/issues/1) | OUI needs a rule to translate it from hex to string
  * [LTP Augment #6](https://github.com/openBackhaul/ltpAugment/issues/6) | label information at LTP to be harmonized with Holder
 
 ## LTP Augment
 
- * [LTP Augment #5](https://github.com/openBackhaul/ltpAugment/issues/5) | Original LTP name as a dedicated attribute
- * [LTP Augment #1](https://github.com/openBackhaul/ltpAugment/issues/1) | YANG model importing unused model
+ * [LTP Augment #5](https://github.com/openBackhaul/ltpAugment/issues/5) | Original LTP name as a dedicated attribute -> proposal for Feb8
+ * [LTP Augment #5](https://github.com/openBackhaul/ltpAugment/issues/4) -> closed
+ * [LTP Augment #5](https://github.com/openBackhaul/ltpAugment/issues/3) -> closed
+ * [LTP Augment #5](https://github.com/openBackhaul/ltpAugment/issues/2) -> closed
+ * [LTP Augment #1](https://github.com/openBackhaul/ltpAugment/issues/1) | YANG model importing unused model -> closed
 
 ## UML control of 'yang: mandatory = true' and 'yang: default-values'
 
- * [Sync #15](https://github.com/openBackhaul/synchronization/issues/15)
- * [VLAN FC #5](https://github.com/openBackhaul/vlanFc/issues/5)
- * [VlanFd #20](https://github.com/openBackhaul/vlanFd/issues/20)
+ * [Sync #15](https://github.com/openBackhaul/synchronization/issues/15) -> on hold for 2.0
+ * [VLAN FC #5](https://github.com/openBackhaul/vlanFc/issues/5) -> on hold for 2.0
+ * [VlanFd #20](https://github.com/openBackhaul/vlanFd/issues/20) -> on hold for 2.0
+
+Issues should discussed once UML2YANG can be chanced
 
 ## Open Issues
 
