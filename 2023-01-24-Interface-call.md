@@ -31,6 +31,12 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * [LTP Augment #5](https://github.com/openBackhaul/ltpAugment/issues/5) | Original LTP name as a dedicated attribute
  * [LTP Augment #1](https://github.com/openBackhaul/ltpAugment/issues/1) | YANG model importing unused model
 
+## UML control of 'yang: mandatory = true' and 'yang: default-values'
+
+ * [Sync #15](https://github.com/openBackhaul/synchronization/issues/15)
+ * [VLAN FC #5](https://github.com/openBackhaul/vlanFc/issues/5)
+ * [VlanFd #20](https://github.com/openBackhaul/vlanFd/issues/20)
+
 ## Open Issues
 
  * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
