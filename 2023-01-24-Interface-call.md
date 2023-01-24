@@ -41,6 +41,10 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 Issues should discussed once UML2YANG can be chanced
 
+## EthernetContainerFD
+
+ * [EthernetContainerFD #2](https://github.com/openBackhaul/ethernetContainerFd/issues/2) | Supporting EthernetContainerFc Creation with proper UUID | create a proposal
+
 ## Open Issues
 
  * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
