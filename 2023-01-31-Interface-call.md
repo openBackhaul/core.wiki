@@ -26,6 +26,39 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## EthernetContainerFD
 
  * How to show the ETH potential of a topology?
+   * ETH forwarding is a valid concept within TEF. -> need to model an EthernetContainerFD
+   * modelling for ETH frame transport independent form VLANs - e.g. for switches and routers
+   * representing a transport topology based on ETH
+
+ * EthernetContainerFD
+   * core-model:FD with LTP(LP=EthernetContainer)
+   * augmentation for EthernetContainerFD should contain
+     * capability -> L1-transport support
+       * L1-transport-support = true allows remote operation for ETH-FC (create, delete, modify)
+       * frame-forwarding-without-vlan
+     * configuration
+       * RPCs for operations of ETH-FC
+         * create-l1-connection
+           * input
+             * references to 2 LTP(EthernetContainer)
+           * output
+             * success
+               * FC:uuid
+             * error
+               * error-message
+         * modify-l1-connection - not needed -> not modelled 
+         * delete-l1-connection 
+           * input
+             * FC:uuid
+
+ * EthernetContainerFC
+   * core-model:FC -> with number of FC-Ports equals to 2.
+   * Is there a need for augmentation? no!
+
+ * Check also existing models for L1/L2
+   * OpenConfig
+   * MEF?
+   * IETF?
 
 ## Open Issues
 
