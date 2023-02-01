@@ -17,6 +17,7 @@ FFU: for future study
 1. 2.0 | [Co-Channel-Profile #4](https://github.com/openBackhaul/coChannelProfile/issues/4) | Instantiation | ?
 1. 2.0 | [l3vpnProfile #4](https://github.com/openBackhaul/l3vpnProfile/issues/4) | Instantiation | go with existing proposal
 1. 2.0 | [Policing Profile #4](https://github.com/openBackhaul/policingProfile/issues/4) | Instantiation | go with existing proposal
+1. 2.0 | [QoS Profile #14](https://github.com/openBackhaul/qosProfile/issues/14) | Instantiation 
 1. 2.0 | [WRED Profile #10](https://github.com/openBackhaul/qosProfile/issues/10) | Instantiation
 
 1. 2.0 | [Policing Profile #5](https://github.com/openBackhaul/policingProfile/issues/5) | Request update from int16 to int32 for committed/excess/peak burst size | go with existing proposal
