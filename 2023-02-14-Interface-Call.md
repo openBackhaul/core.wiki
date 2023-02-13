@@ -29,6 +29,12 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * Do we need "modify" and "delete"?
 
+AI Martin: creation of draft proposals offline
+
+ * [l3vpnProfile #4](https://github.com/openBackhaul/l3vpnProfile/issues/4) | Instantiation
+ * [Policing Profile #4](https://github.com/openBackhaul/policingProfile/issues/4) | Instantiation
+ * [QoS Profile #14](https://github.com/openBackhaul/qosProfile/issues/14) | Instantiation
+ * [WRED Profile #10](https://github.com/openBackhaul/wredProfile/issues/10) | Instantiation
 
 ## Open Issues
 
