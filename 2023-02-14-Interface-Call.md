@@ -20,7 +20,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved next week 
 
- * none
+ * [Co-Channel-Profile #4](https://github.com/openBackhaul/coChannelProfile/issues/4) | Instantiation
 
 ## Profile Instantiation
 
@@ -39,6 +39,14 @@ AI Martin: creation of draft proposals offline
 ## Open Issues
 
  * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
+
+## EthernetContainerFC
+
+ * Existence of EthernetContainerFC means
+   * active forwarding OR
+   * potential forwarding with potential filtering on top
+
+ * topology view - see ONF and TAPI
 
 END OF THE MEETING
 
