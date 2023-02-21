@@ -32,6 +32,16 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * [QoS Profile #14](https://github.com/openBackhaul/qosProfile/issues/14) | Instantiation
  * [WRED Profile #10](https://github.com/openBackhaul/wredProfile/issues/10) | Instantiation
 
+ * as reference:
+   [Scheduler Profile #2](https://github.com/openBackhaul/schedulerProfile/issues/2) | Instantiation
+
+## Open Issues
+
+ * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
+
+END OF THE MEETING
+
+
 ## EthernetContainerFC
 
  * There is a need for modelling EthernetContainerFC and EthernetContainerFD - at least for the use case "ETH pass-through".
@@ -69,12 +79,6 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
    * core-model:FC -> with number of FC-Ports equals to 2.
    * Is there a need for augmentation? no!
 
-
-## Open Issues
-
- * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
-
-END OF THE MEETING
 
 
 
