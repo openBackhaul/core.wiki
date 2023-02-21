@@ -40,14 +40,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * There is a need for modelling EthernetContainerFC and EthernetContainerFD - at least for the use case "ETH pass-through".
  * With such statement - can we work on the open issues?
 
-
-## Open Issues
-
- * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
-
-END OF THE MEETING
-
-## EthernetContainerFD
+### EthernetContainerFD
 
  * How to show the ETH potential of a topology?
    * ETH forwarding is a valid concept within TEF. -> need to model an EthernetContainerFD
@@ -79,10 +72,12 @@ END OF THE MEETING
    * core-model:FC -> with number of FC-Ports equals to 2.
    * Is there a need for augmentation? no!
 
- * Check also existing models for L1/L2
-   * OpenConfig
-   * MEF?
-   * IETF?
+
+## Open Issues
+
+ * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
+
+END OF THE MEETING
 
 
 
