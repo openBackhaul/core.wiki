@@ -16,8 +16,9 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved tomorrow 
 
- * [L3 VPN Profile #4](https://github.com/openBackhaul/l3vpnProfile/issues/4)
  * [CO Channel Profile #4](https://github.com/openBackhaul/coChannelProfile/issues/4)
+ * [L3 VPN Profile #4](https://github.com/openBackhaul/l3vpnProfile/issues/4)
+ * [Policing Profile #4](https://github.com/openBackhaul/policingProfile/issues/4) | Instantiation
 
 ### Issue to be approved next week 
 
@@ -25,12 +26,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ## Profile Instantiation
 
- * [Co-Channel-Profile #4](https://github.com/openBackhaul/coChannelProfile/issues/4) | Instantiation
-   * proposal made for Feb22
- * [l3vpnProfile #4](https://github.com/openBackhaul/l3vpnProfile/issues/4) | Instantiation
- * [Policing Profile #4](https://github.com/openBackhaul/policingProfile/issues/4) | Instantiation
- * [QoS Profile #14](https://github.com/openBackhaul/qosProfile/issues/14) | Instantiation
- * [WRED Profile #10](https://github.com/openBackhaul/wredProfile/issues/10) | Instantiation
+ * [QoS Profile #14](https://github.com/openBackhaul/qosProfile/issues/14) | Instantiation -> proposal will be completed offline
+ * [WRED Profile #10](https://github.com/openBackhaul/wredProfile/issues/10) | Instantiation  -> proposal will be completed offline
 
  * as reference:
    [Scheduler Profile #2](https://github.com/openBackhaul/schedulerProfile/issues/2) | Instantiation
