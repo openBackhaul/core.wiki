@@ -29,6 +29,16 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * Improve comment/description of the attribute "defaultVlanId".
    [VLAN-IF #31](https://github.com/openBackhaul/vlanInterface/issues/31)
 
+## LLDP Function in 2.0?
+
+ * focus of a subset LLDP for topo discovery
+ * base is IEEE 802.1
+   * in control-construct as lldp-container? (vs. function split across several objects
+   * pointers to LTP (EthernetContainer) or (physical) port
+ * impact on timelines
+ * pre-work already done (openConfig vs ieee - proposal: go with ieee)
+ * presentation for base line by Eduardo - App focus Senthilvel
+ * Thorsten will create a repo.
 
 ## Open Issues
 
