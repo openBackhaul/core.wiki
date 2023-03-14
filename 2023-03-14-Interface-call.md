@@ -31,7 +31,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 * MDOI on top (MultiDomain Orchestration and Inventory)
 * Too many translations needed in this normal layering
 * A new approach is proposed: aligning SDN domains in parallel with the OSI network layers 
-** Interfaces between the domains do not transfer technology specific attributes
+  * Interfaces between the domains do not transfer technology specific attributes
 
 ## VLAN
 
