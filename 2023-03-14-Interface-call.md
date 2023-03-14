@@ -33,6 +33,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 * A new approach is proposed: aligning SDN domains in parallel with the OSI network layers 
   * Interfaces between the domains do not transfer technology specific attributes
 
+END OF THE MEETING
+
 ## VLAN
 
  * Improve comment/description of the attribute "defaultVlanId".
@@ -52,8 +54,6 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## Open Issues
 
  * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
-
-END OF THE MEETING
 
 
 ## EthernetContainerFC
