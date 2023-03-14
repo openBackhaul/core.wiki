@@ -1,4 +1,4 @@
-2023-03-07 | 03:00 EST | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
+2023-03-14 | 03:00 EST | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
 
 Duration: 1h
 
@@ -16,13 +16,22 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved tomorrow 
 
- * none
-
-### Issue to be approved next week 
-
  * [QoS Profile #14](https://github.com/openBackhaul/qosProfile/issues/14) | Instantiation -> proposal will be completed offline
  * [WRED Profile #10](https://github.com/openBackhaul/wredProfile/issues/10) | Instantiation  -> proposal will be completed offline
  * [VLAN-IF #31](https://github.com/openBackhaul/vlanInterface/issues/31) | Handling the VLAN header on the egress
+ 
+### Issue to be approved next week 
+
+ * none
+
+## Pilot details
+
+* Controller per type of domain (MW, Optical, Router)
+* SDTN on top (Transport Network controller)
+* MDOI on top (MultiDomain Orchestration and Inventory)
+* Too many translations needed in this normal layering
+* A new approach is proposed: aligning SDN domains in parallel with the OSI network layers 
+** Interfaces between the domains do not transfer technology specific attributes
 
 ## VLAN
 
