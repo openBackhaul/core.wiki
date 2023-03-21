@@ -22,25 +22,6 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none
 
-## Pilot details
-
-* Controller per type of domain (MW, Optical, Router)
-* SDTN on top (Transport Network controller)
-* MDOI on top (MultiDomain Orchestration and Inventory)
-* Too many translations needed in this normal layering
-* A new approach is proposed: aligning SDN domains in parallel with the OSI network layers 
-  * Interfaces between the domains do not transfer technology specific attributes
-
-## Open Issues
-
- * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
-
- * Improve comment/description of the attribute "defaultVlanId".
-   [VLAN-IF #31](https://github.com/openBackhaul/vlanInterface/issues/31)
- * [Ethernet Container FD](https://github.com/openBackhaul/ethernetContainerFd/issues/4)
-
-END OF THE MEETING
-
 ## LLDP Function in 2.0?
 
  * focus of a subset LLDP for topo discovery
@@ -51,7 +32,31 @@ END OF THE MEETING
  * pre-work already done (openConfig vs ieee - proposal: go with ieee)
  * presentation for base line by Eduardo - App focus Senthilvel
  * Thorsten will create a repo.
+ * Intro by Eduardo
 
+## Pilot details (Ethernet Container FD)
+
+* Controller per type of domain (MW, Optical, Router)
+* SDTN on top (Transport Network controller)
+* MDOI on top (MultiDomain Orchestration and Inventory)
+* Too many translations needed in this normal layering
+* A new approach is proposed: aligning SDN domains in parallel with the OSI network layers 
+  * Interfaces between the domains do not transfer technology specific attributes
+* need for EthernetContainerFD
+  * any feedback so far?
+  * 8 transport service offered (RPCs)
+  * How to distinguish forwarding? 
+    * Creating VLAN-FC if no ETH forwarding is available.
+
+## Open Issues
+
+ * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
+
+ * Improve comment/description of the attribute "defaultVlanId".
+   [VLAN-IF #31](https://github.com/openBackhaul/vlanInterface/issues/31)
+ * [Ethernet Container FD](https://github.com/openBackhaul/ethernetContainerFd/issues/4)
+
+END OF THE MEETING
 
 
 ## EthernetContainerFC
