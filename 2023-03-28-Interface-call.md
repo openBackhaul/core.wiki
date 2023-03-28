@@ -22,6 +22,25 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none
 
+## LLDP Function in 2.0!
+
+ * focus of a subset LLDP for topo discovery
+ * base is IEEE 802.1
+   * in control-construct as lldp-container? (vs. function split across several objects
+   * pointers to LTP (EthernetContainer) or (physical) port
+ * impact on timelines
+ * pre-work already done (openConfig vs ieee - proposal: go with ieee)
+ * presentation for base line by Eduardo - App focus Senthilvel
+ * Thorsten will create a repo.
+ * Intro by Eduardo
+
+ * Reference to latest yang by IEEE (802.1ABcu Dec 2021)
+   * There are just minor changes which do not have a significant impact.
+  
+ * key discussion
+   * one container for the entire function vs. port details in LTPs
+   * min implementation vs complete function
+
 ## Pilot details (Ethernet Container FD)
 
 * Controller per type of domain (MW, Optical, Router)
@@ -39,22 +58,9 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * [EthernetContainerFD #2](https://github.com/openBackhaul/ethernetContainerFd/issues/2) | Supporting EthernetContainerFc Creation with proper UUID 
  * [EthernetContainerFD #4](https://github.com/openBackhaul/ethernetContainerFd/issues/4) | Adding references to Policing and QoS Profile? 
 
-
 ## Open Issues
 
  * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
-
-## LLDP Function in 2.0?
-
- * focus of a subset LLDP for topo discovery
- * base is IEEE 802.1
-   * in control-construct as lldp-container? (vs. function split across several objects
-   * pointers to LTP (EthernetContainer) or (physical) port
- * impact on timelines
- * pre-work already done (openConfig vs ieee - proposal: go with ieee)
- * presentation for base line by Eduardo - App focus Senthilvel
- * Thorsten will create a repo.
- * Intro by Eduardo
 
 END OF THE MEETING
 
