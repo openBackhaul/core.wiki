@@ -1,4 +1,4 @@
-2023-03-21 | 03:00 EST | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
+2023-03-28 | 03:00 EDT | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
 
 Duration: 1h
 
@@ -16,23 +16,11 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved tomorrow 
 
- * [WRED Profile #10](https://github.com/openBackhaul/wredProfile/issues/10) | Instantiation  -> proposal will be completed offline
+ * none
  
 ### Issue to be approved next week 
 
  * none
-
-## LLDP Function in 2.0?
-
- * focus of a subset LLDP for topo discovery
- * base is IEEE 802.1
-   * in control-construct as lldp-container? (vs. function split across several objects
-   * pointers to LTP (EthernetContainer) or (physical) port
- * impact on timelines
- * pre-work already done (openConfig vs ieee - proposal: go with ieee)
- * presentation for base line by Eduardo - App focus Senthilvel
- * Thorsten will create a repo.
- * Intro by Eduardo
 
 ## Pilot details (Ethernet Container FD)
 
@@ -52,12 +40,19 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
 
- * Improve comment/description of the attribute "defaultVlanId".
-   [VLAN-IF #31](https://github.com/openBackhaul/vlanInterface/issues/31)
- * [Ethernet Container FD](https://github.com/openBackhaul/ethernetContainerFd/issues/4)
+## LLDP Function in 2.0?
+
+ * focus of a subset LLDP for topo discovery
+ * base is IEEE 802.1
+   * in control-construct as lldp-container? (vs. function split across several objects
+   * pointers to LTP (EthernetContainer) or (physical) port
+ * impact on timelines
+ * pre-work already done (openConfig vs ieee - proposal: go with ieee)
+ * presentation for base line by Eduardo - App focus Senthilvel
+ * Thorsten will create a repo.
+ * Intro by Eduardo
 
 END OF THE MEETING
-
 
 ## EthernetContainerFC
 
@@ -95,9 +90,6 @@ END OF THE MEETING
  * EthernetContainerFC
    * core-model:FC -> with number of FC-Ports equals to 2.
    * Is there a need for augmentation? no!
-
-
-
 
 ## Profiles with capability 
 
