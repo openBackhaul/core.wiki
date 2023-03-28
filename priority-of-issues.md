@@ -11,10 +11,6 @@ FFU: for future study
 
 ## Open Issues
 
-1. 2.0 | [EthernetContainerFD #2](https://github.com/openBackhaul/ethernetContainerFd/issues/2) | Supporting EthernetContainerFc Creation with proper UUID | create a proposal
-1. 2.0 | [EthernetContainerFD #1](https://github.com/openBackhaul/ethernetContainerFd/issues/1) | Switched based configuration of queue depth, dropping behavior, wred profile and scheduler kind | ?
-
-
 1. 2.0 | [QoS Profile #10](https://github.com/openBackhaul/qosProfile/issues/10) | Wrong index in ingress-ip-dscp-to-per-hop-behavior-mapping-list 
 1. 2.0 | [QoS Profile #13](https://github.com/openBackhaul/qosProfile/issues/13) | QOS profile configuration: ingress list key parameter
 
