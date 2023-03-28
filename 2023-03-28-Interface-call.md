@@ -36,6 +36,10 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
   * How to distinguish forwarding? 
     * Creating VLAN-FC if no ETH forwarding is available.
 
+ * [EthernetContainerFD #2](https://github.com/openBackhaul/ethernetContainerFd/issues/2) | Supporting EthernetContainerFc Creation with proper UUID 
+ * [EthernetContainerFD #4](https://github.com/openBackhaul/ethernetContainerFd/issues/4) | Adding references to Policing and QoS Profile? 
+
+
 ## Open Issues
 
  * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
