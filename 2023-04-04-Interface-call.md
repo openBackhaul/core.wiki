@@ -10,7 +10,13 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * none
+ * Info by Thorsten: 
+   * TEF Germany: Strategy meeting - Microwave Strategy presentation 
+   * 'Microwave SDN' was part of the presentation 
+     * API
+     * App layer
+     * CI
+   * > Support by upper level 
 
 ## Issue tracking
 
@@ -22,21 +28,14 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none
 
-## Pilot details (Ethernet Container FD)
-
-* Controller per type of domain (MW, Optical, Router)
-* SDTN on top (Transport Network controller)
-* MDOI on top (MultiDomain Orchestration and Inventory)
-* Too many translations needed in this normal layering
-* A new approach is proposed: aligning SDN domains in parallel with the OSI network layers 
-  * Interfaces between the domains do not transfer technology specific attributes
-* need for EthernetContainerFD
-  * any feedback so far?
-  * 8 transport service offered (RPCs)
-  * How to distinguish forwarding? 
-    * Creating VLAN-FC if no ETH forwarding is available.
+## Ethernet Container FD
 
  * [EthernetContainerFD #2](https://github.com/openBackhaul/ethernetContainerFd/issues/2) | Supporting EthernetContainerFc Creation with proper UUID 
+   * Working on the proposal prepared by Thorsten
+   * package dropping/discarding before and ForwardingDomain is reached
+   * several devices require port configuration for switch between part Eht-FD and VLAN-FD
+
+
  * [EthernetContainerFD #4](https://github.com/openBackhaul/ethernetContainerFd/issues/4) | Adding references to Policing and QoS Profile? 
 
 ## Open Issues
