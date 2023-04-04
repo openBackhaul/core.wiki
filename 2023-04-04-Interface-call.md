@@ -81,13 +81,3 @@ END OF THE MEETING
  * EthernetContainerFC
    * core-model:FC -> with number of FC-Ports equals to 2.
    * Is there a need for augmentation? no!
-
-## Profiles with capability 
-
- * How indicate the profile capability if not profile instance exists?
- * Profiles are created by server/device or client/operator?
-   * Instantiation of profiles - from transmitter equipment (please see document chapter 6 profile)
-   => at least one default profile
- * Issue: there is the exceptional case that existing devices can follow this requirement.
-   * an RPC to create a default profile will solve the issue. 
-   * profile parameters differ - issue per profile to be created for detailed discussion - Thanks Thorsten.
