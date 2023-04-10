@@ -1,4 +1,4 @@
-2023-04-04 | 03:00 EDT | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
+2023-04-11 | 03:00 EDT | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
 
 Duration: 1h
 
@@ -10,13 +10,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * Info by Thorsten: 
-   * TEF Germany: Strategy meeting - Microwave Strategy presentation 
-   * 'Microwave SDN' was part of the presentation 
-     * API
-     * App layer
-     * CI
-   * > Support by upper level 
+ * none
 
 ## Issue tracking
 
