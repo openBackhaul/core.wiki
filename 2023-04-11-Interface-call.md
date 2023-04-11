@@ -25,11 +25,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## Ethernet Container FD
 
  * [EthernetContainerFD #2](https://github.com/openBackhaul/ethernetContainerFd/issues/2) | Supporting EthernetContainerFc Creation with proper UUID 
-   * Working on the proposal prepared by Thorsten
-   * package dropping/discarding before and ForwardingDomain is reached
-   * several devices require port configuration for switch between part Eht-FD and VLAN-FD
-   * conclusion after discussion: exclusive Eht-FC or VLAN-FC
-
+   * proposal made for 26th April
 
  * [EthernetContainerFD #4](https://github.com/openBackhaul/ethernetContainerFd/issues/4) | Adding references to Policing and QoS Profile? 
 
