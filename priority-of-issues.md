@@ -14,9 +14,9 @@ FFU: for future study
 1. 2.0 | [EthernetContainerFD #2](https://github.com/openBackhaul/ethernetContainerFd/issues/2) | Supporting EthernetContainerFc Creation with proper UUID
 1. 2.0 | [EthernetContainerFD #4](https://github.com/openBackhaul/ethernetContainerFd/issues/4) | Adding references to Policing and QoS Profile?
 
-1. 2.0 | [Core #8](https://github.com/openBackhaul/core/issues/8) | Link Class to be added to the Core IM YANG
+1. 2.0 | [Core #8](https://github.com/openBackhaul/core/issues/8) | Link Class to be added to the Core IM YANG -> closed
 
-1. 2.0 | [MAC Interface #41](https://github.com/openBackhaul/macInterface/issues/41) | The Device OAM Ports not supporting MAC, VLAN, ETH-Phy today
+1. 2.1 | [MAC Interface #41](https://github.com/openBackhaul/macInterface/issues/41) | The Device OAM Ports not supporting MAC, VLAN, ETH-Phy today -> on hold
 
 1. 2.0 | [QoS Profile #10](https://github.com/openBackhaul/qosProfile/issues/10) | Wrong index in ingress-ip-dscp-to-per-hop-behavior-mapping-list 
 1. 2.0 | [QoS Profile #13](https://github.com/openBackhaul/qosProfile/issues/13) | QOS profile configuration: ingress list key parameter
