@@ -10,7 +10,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * none
+ * 3rd party SFP
+   * manufacture name should be possible to be provided by the SFP vendor - read by the device software 
 
 ## Issue tracking
 
@@ -28,6 +29,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
    * proposal made for 26th April
 
  * [EthernetContainerFD #4](https://github.com/openBackhaul/ethernetContainerFd/issues/4) | Adding references to Policing and QoS Profile? 
+   * on the agenda for tomorrow 
 
 ## Open Issues
 
