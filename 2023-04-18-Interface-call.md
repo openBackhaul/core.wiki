@@ -10,7 +10,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * 2 issues mentioned by Andreas for Equipment
+ * 2 issues mentioned by Andreas for Equipment 
 
 ## Issue tracking
 
@@ -28,6 +28,11 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * [EthernetContainerFD #4](https://github.com/openBackhaul/ethernetContainerFd/issues/4) | Adding references to Policing and QoS Profile? 
    * individual parameters for FD - related to QoS and Policing 
+
+## Equipment
+
+ * [Equipment #11](https://github.com/openBackhaul/equipment/issues/11) | Expansion towards a general Equipment specification (proposal to be created)
+ * [Equipment #27](https://github.com/openBackhaul/equipment/issues/27) | IpInterface Instantiation (on hold?)
 
 ## Open Issues
 
