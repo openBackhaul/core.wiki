@@ -10,7 +10,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * 2 issues mentioned by Andreas for Equipment 
+ * 2 issues mentioned by Andreas for Equipment (see below)
 
 ## Issue tracking
 
