@@ -11,6 +11,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
  * 2 issues mentioned by Andreas for Equipment (see below)
+ * ITU-T G.7711
 
 ## Issue tracking
 
@@ -24,10 +25,27 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * [QoS Profile #10](https://github.com/openBackhaul/qosProfile/issues/10) | Wrong index in ingress-ip-dscp-to-per-hop-behavior-mapping-list
  * [QoS Profile #13](https://github.com/openBackhaul/qosProfile/issues/13) | QOS profile configuration: ingress list key parameter
 
+## ITU-T G.7711
+
+ * https://www.itu.int/rec/T-REC-G.7711-202202-I/en
+ * ONF Core Information Model 1.5
+ * UML Modelling Guidelines
+
+ * ONF Core Information Model 1.6 will be also published in parallel in ITU-T and ONF
+ * 1.7 ITU-T only
+
+ * IISOMI, T-TAPI and other are continuing in ONF
+
 ## Ethernet Container FD
 
  * [EthernetContainerFD #4](https://github.com/openBackhaul/ethernetContainerFd/issues/4) | Adding references to Policing and QoS Profile? 
    * individual parameters for FD - related to QoS and Policing 
+
+   * 2023-04-18
+     * Do we need config for Policing and QoS on switch level.
+       * yes at least for one vendor.
+       * open: individual attributes on switch level or references to profile?
+     * adding a reference is sufficient. 
 
 ## Equipment
 
