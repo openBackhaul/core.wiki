@@ -1,6 +1,6 @@
 List of "open" issues across openBackhaul.
 
-* `[2023-04-03: 10! U?Y?T?]` [Core](https://github.com/openBackhaul/core/issues) 
+* `[2023-04-03: 19  U?Y?T?]` [Core](https://github.com/openBackhaul/core/issues) 
 * `[2023-04-03: 01  U?Y?T?]` [Alarms](https://github.com/openBackhaul/alarms/issues) 
 * `[2023-04-03: 01  U?Y?T?]` [AirInterface](https://github.com/openBackhaul/airInterface/issues)  
 * `[2023-04-03: __        ]` [AirLink](https://github.com/openBackhaul/airLink/issues)  
