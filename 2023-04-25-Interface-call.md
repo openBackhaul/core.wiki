@@ -45,6 +45,15 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
 
+2.0 | [Sync #15](https://github.com/openBackhaul/synchronization/issues/15) | Method for managing mandatory statements to found | addressed | check with P
+2.0 | [VLAN Fc #5](https://github.com/openBackhaul/vlanFc/issues/5) | RPC operation parameters should be mandatory | check with P
+2.0 | [VLAN FD #20](https://github.com/openBackhaul/vlanFd/issues/20)| mandatory==true at _objectIdRef attributes inside notifications manually corrected | check with P
+
+Possible solution for UML2Yang tool
+- if multiplicity=1 AND no default value in UML -> yang mandatory statement should be added. 
+- Prathiba is checking the code and provide feedback 
+
+
 ## Next Steps towards 2.0
 
  * UML (almost done)
