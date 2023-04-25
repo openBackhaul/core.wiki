@@ -29,6 +29,18 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * [Equipment #27](https://github.com/openBackhaul/equipment/issues/27) | IpInterface Instantiation (on hold?)
 
+ * Brainstorming:
+   * IP Interface is part of 2.0 and implemented (at least be one vendor)
+   * Is it possible having several IP-Interfaces per physical connector.
+     * maybe, but we start with 1:1 - for MW - Routers might be different.
+     * focus on DCN termination point - "OAM port", "management port"
+
+  * IP address is currently configured onsite when bringing the node is added to the network.
+  * Topic was part of PoC#5
+  * Guidance: auto creation based on expected equipment
+  * Adding an additional example in TransmitterEquipment for OAM port and its IP-Interface creation.
+  * working on a proposal for May10th
+
 ## Open Issues
 
  * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
