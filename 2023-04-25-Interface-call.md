@@ -33,6 +33,14 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
 
+## Next Steps towards 2.0
+
+ * UML (almost done)
+ * YANG (to be updated and generated: revision 2023-05-??)
+ * YANG Tests 
+ * init implementation
+ * Creation of TR-532 v2.0
+
 END OF THE MEETING
 
 
