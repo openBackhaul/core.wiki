@@ -16,7 +16,7 @@ List of "open" issues across openBackhaul.
 * `[2023-04-03: 01  U?Y?T?]` [Hybrid MW Structure](https://github.com/openBackhaul/hybridMwStructure/issues)
 * `[2023-04-03: __        ]` [IP Interface](https://github.com/openBackhaul/ipInterface/issues)
 * `[2023-04-03: 01  U?Y?T?]` [Layer3 VPN Profile](https://github.com/openBackhaul/l3vpnProfile/issues)
-* `[2023-04-03: __        ]` [LLDP](https://github.com/openBackhaul/lldp/issues)
+* `[2023-04-03: __  U?Y?T?]` [LLDP](https://github.com/openBackhaul/lldp/issues)
 * `[2023-04-03: 02  U?Y?T?]` [LTP Augment](https://github.com/openBackhaul/ltpAugment/issues)
 * `[2023-04-24: 02  U?Y?T?]` [MAC Interface](https://github.com/openBackhaul/macInterface/issues)
 * `[2023-04-03: __        ]` [MAC FD](https://github.com/openBackhaul/macFd/issues)
