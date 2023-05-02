@@ -21,7 +21,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  
 ### Issue to be approved next week 
 
- * [Equipment #27](https://github.com/openBackhaul/equipment/issues/27) | IpInterface Instantiation (on hold?)
+ * [Equipment #27](https://github.com/openBackhaul/equipment/issues/27) | IpInterface Instantiation
 
 ## LLDP 
  * CIM input (https://wiki.opennetworking.org/download/attachments/265093121/Attaching%20to%20CIM.pptx?api=v2)
