@@ -55,14 +55,12 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 2.0 | [VLAN FD #20](https://github.com/openBackhaul/vlanFd/issues/20)| mandatory==true at _objectIdRef attributes inside notifications manually corrected | Proposal made for 17th May 2023
 
-
-
 ## Next Steps towards 2.0
 
  * UML (almost done)
  * YANG (to be updated and generated: revision 2023-05-??)
  * YANG Tests 
- * init implementation
+ * init implementation and test with the current test functions
  * Creation of TR-532 v2.0
 
 END OF THE MEETING
