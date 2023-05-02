@@ -26,9 +26,24 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## LLDP 
  * CIM input (https://wiki.opennetworking.org/download/attachments/265093121/Attaching%20to%20CIM.pptx?api=v2)
  * ControlConstruct vs ForwardingDomain
-   * Advantages for ControlConstruct
+   * Advantages for ControlConstruct/Protocols
+     * where Protocols is just a grouping functionality which contains LLDP functions and later
+       maybe OSPF and others 
 
-   * Advantages for ForwardingDomain
+   * Disantages for ForwardingDomain
+    * could be confusion as the configuration for different ForwardingDomains can be different
+    * several Identifiers for the node/device because there are several FD
+    * does not consider the requirement for similar modelling like IEEE 802.1 ABcu
+    * each LLDP port works by its own - there is no forwarding -> so the FD as root should not give the 
+      impression the forwarding will happen
+
+  * Conclusion: 
+    * a new ObjectClass 'Protocols' should be attached to the ControlContruct ObjectClass
+    * the LLDP ObjectClass will be attached to 'Protocols'
+       |- ControlConstuct
+          |- Protocols
+             |- LLDP
+             |- <more in future e.g. OSPF>
 
 ## Open Issues
 
