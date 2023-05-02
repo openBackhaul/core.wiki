@@ -61,6 +61,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * YANG (to be updated and generated: revision 2023-05-?? including the core-model)
  * YANG Tests 
  * init implementation and test with the current test functions
+ * feedback from Implementation to UML/YANG and iterate
  * Creation of TR-532 v2.0
 
 END OF THE MEETING
