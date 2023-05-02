@@ -11,4 +11,7 @@ FFU: for future study
 
 ## Open Issues
 
-https://github.com/openBackhaul/synchronization/issues/16
+* https://github.com/openBackhaul/synchronization/issues/16
+* https://github.com/openBackhaul/vlanInterface/issues/28
+* https://github.com/openBackhaul/vlanFd/issues/19
+* https://github.com/openBackhaul/vlanFc/issues/6
