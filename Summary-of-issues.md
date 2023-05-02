@@ -1,5 +1,12 @@
 List of "open" issues across openBackhaul.
 
+`U?Y?T?`
+* U: UML
+* Y: YANG model creations with new revision
+* T: YANG test and test of the first implementation
+
+List of Repos
+
 * `[2023-04-03: 19  U?Y?T?]` [Core](https://github.com/openBackhaul/core/issues) 
 * `[2023-04-03: 01  U?Y?T?]` [Alarms](https://github.com/openBackhaul/alarms/issues) 
 * `[2023-04-03: 01  U?Y?T?]` [AirInterface](https://github.com/openBackhaul/airInterface/issues)  
