@@ -58,7 +58,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## Next Steps towards 2.0
 
  * UML (almost done)
- * YANG (to be updated and generated: revision 2023-05-??)
+ * YANG (to be updated and generated: revision 2023-05-?? including the core-model)
  * YANG Tests 
  * init implementation and test with the current test functions
  * Creation of TR-532 v2.0
