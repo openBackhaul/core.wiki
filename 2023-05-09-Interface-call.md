@@ -21,15 +21,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ### Issue to be approved next week 
 
  * [Sync #15](https://github.com/openBackhaul/synchronization/issues/15) | Method for managing mandatory statements to found | addressed
- * [VLAN Fc #5](https://github.com/openBackhaul/vlanFc/issues/5) | RPC operation parameters should be mandatory 
+ * [VLAN FC #5](https://github.com/openBackhaul/vlanFc/issues/5) | RPC operation parameters should be mandatory 
  * [VLAN FD #20](https://github.com/openBackhaul/vlanFd/issues/20)| mandatory==true at _objectIdRef attributes inside notifications manually corrected 
-
-## require-instance
-
-  * [Sync #16](https://github.com/openBackhaul/synchronization/issues/16)  | Method for managing require-instance statements to found
-  * [VLAN-IF #28](https://github.com/openBackhaul/vlanInterface/issues/28) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
-  * [VLAN-FD #19](https://github.com/openBackhaul/vlanFd/issues/19) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
-  * [VLAN-FC #6](https://github.com/openBackhaul/vlanFc/issues/6) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
 
 ## LLDP 
  * CIM input (https://wiki.opennetworking.org/download/attachments/265093121/Attaching%20to%20CIM.pptx?api=v2)
@@ -57,6 +50,16 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
              |- LLDP
 
              |- <more in future e.g. OSPF>
+
+
+
+
+## require-instance
+
+  * [Sync #16](https://github.com/openBackhaul/synchronization/issues/16)  | Method for managing require-instance statements to found
+  * [VLAN-IF #28](https://github.com/openBackhaul/vlanInterface/issues/28) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
+  * [VLAN-FD #19](https://github.com/openBackhaul/vlanFd/issues/19) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
+  * [VLAN-FC #6](https://github.com/openBackhaul/vlanFc/issues/6) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
 
 ## Next Steps towards 2.0
 
