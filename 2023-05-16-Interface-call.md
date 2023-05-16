@@ -24,14 +24,23 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none
 
-## Mediator Instance Manager
+## UML and YANG
 
- * next to existing operation status and/or notification might be useful
+ * Email by Prathiba
+ * no UML updates needed
+ * LLDP shared association (remote statistics)
 
 ## LLDP 
 
  * further discussion - (e.g. protocol-collection)
- * input from Nader about "units" if already available
+ * input from Nader about 
+   * copyright
+   * "units" if already available
+
+
+## Mediator Instance Manager
+
+ * next to existing operation status and/or notification might be useful
 
 ## require-instance
 
