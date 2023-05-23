@@ -22,6 +22,15 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none
 
+## LTP Augment
+
+ * new UML published 
+ * YANG available too
+ * https://github.com/openBackhaul/ltpAugment/tree/tsp
+ * discussion about multi
+ * https://git.opendaylight.org/gerrit/c/yangtools/+/47531
+   * mandatory for augment
+
 ## UML and YANG
 
  * Email by Prathiba
@@ -35,6 +44,19 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
    * copyright
    * "units" if already available
 
+[2023-05-23]
+ * missing when-statement for the augment for LLDP
+   * should be similar to the LayerProtocolName
+ * "ProtocolCollection" class to core-model-1-4
+   * UML vs. PostProcessing
+   /control-contruct/protocol-collection/protocol/lldp
+
+   * protocol-collection and protocol are defined in EquipmentAugment
+   * status: bug-free according to pyang
+ * An LldpSpec class needs to be added
+ * YANG defined a protocol-name-type-def better to use identify
+   * Prathiba to check the process
+   * first analysis: post-processing needs to be enhanced 
 
 ## require-instance
 
