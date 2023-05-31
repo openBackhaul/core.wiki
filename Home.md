@@ -5,6 +5,7 @@ Table of Content
 * [Summary of issues](https://github.com/openBackhaul/core/wiki/summary-of-issues)
   * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
 * Meeting Minutes
+  * [2023-05-30](https://github.com/openBackhaul/core/wiki/2023-05-30-Interface-call)
   * [2023-05-23](https://github.com/openBackhaul/core/wiki/2023-05-23-Interface-call)
   * [2023-05-16](https://github.com/openBackhaul/core/wiki/2023-05-16-Interface-call)
   * [2023-05-09](https://github.com/openBackhaul/core/wiki/2023-05-09-Interface-call)
