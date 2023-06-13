@@ -15,3 +15,5 @@ FFU: for future study
 * https://github.com/openBackhaul/vlanInterface/issues/28
 * https://github.com/openBackhaul/vlanFd/issues/19
 * https://github.com/openBackhaul/vlanFc/issues/6
+
+* https://github.com/openBackhaul/macInterface/issues/42
