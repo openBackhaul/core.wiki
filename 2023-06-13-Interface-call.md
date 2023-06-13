@@ -56,6 +56,9 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * new requirement for operationalStatus and reset operation for a single mediator-instance by the mediator-instance-manager
  * changes on OpenAPI expected to cover the functionality
+ * Mediator Instance Manager is not part of TR532 2.0
+ * next step: architecting the issues and solution -> next Friday
+   * further discussions with vendors
 
 END OF THE MEETING
 
