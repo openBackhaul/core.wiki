@@ -35,23 +35,13 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * feedback from Implementation to UML/YANG and iterate
  * Creation of TR-532 v2.0
 
+ * Tracking
+   * https://github.com/openBackhaul/core/wiki/summary-of-issues
+ 
+## Mediator Instance Manager 
+
+ * new requirement for operationalStatus and reset operation for a single mediator-instance by the mediator-instance-manager
+ * changes on OpenAPI expected to cover the functionality
+
 END OF THE MEETING
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-00:08	[hybridMwStructure #29](https://github.com/openBackhaul/hybridMwStructure/issues/29)	[Roberto Servadio](https://wiki.opennetworking.org/display/~roberto.servadio) 	
-https://github.com/openBackhaul/hybridMwStructure/issues/29 → proposal made
-
-INFO: to be approved next week
