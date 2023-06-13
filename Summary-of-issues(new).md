@@ -1,5 +1,7 @@
 List of "open" issues across openBackhaul.
 
+The value "0" means that the UML and/or YANG was delivered. 
+
 | **Date** | **Repository**                                                                      | **Total** | **on_hold** | **YANG_to_be_provided** | **UML_to_be_changed** | **documentation** | **Comment** |
 |--------------|-----------------------------------------------------------------------------------------|---------------|-----------------|-----------------------------|---------------------------|-----------------------|---------------|
 | 2023-06-07   | [Core](https://github.com/openBackhaul/core/issues)                                 | 19            | 3               | 15                          | 1                         |                       | YANG to be provided due to required-instance and mandatory statements. |
