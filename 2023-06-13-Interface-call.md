@@ -16,7 +16,11 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved tomorrow 
 
- * none
+ * [Sync #16](https://github.com/openBackhaul/synchronization/issues/16)  | Method for managing require-instance statements to found
+ * [VLAN-IF #28](https://github.com/openBackhaul/vlanInterface/issues/28) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
+ * [VLAN-FD #19](https://github.com/openBackhaul/vlanFd/issues/19) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
+ * [VLAN-FC #6](https://github.com/openBackhaul/vlanFc/issues/6) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
+ * [hybridMwStructure #29](https://github.com/openBackhaul/hybridMwStructure/issues/29) | clearingThresholdCrossAlarmsIsOn to be replaced by RPC 
  
 ### Issue to be approved next week 
 
@@ -93,3 +97,7 @@ END OF THE MEETING
 
 
 
+00:08	[hybridMwStructure #29](https://github.com/openBackhaul/hybridMwStructure/issues/29)	[Roberto Servadio](https://wiki.opennetworking.org/display/~roberto.servadio) 	
+https://github.com/openBackhaul/hybridMwStructure/issues/29 → proposal made
+
+INFO: to be approved next week
