@@ -37,7 +37,21 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * Tracking
    * https://github.com/openBackhaul/core/wiki/summary-of-issues
- 
+   * https://github.com/openBackhaul/core/wiki/Summary-of-issues(new)
+
+## UML and YANG updates
+
+ * [ltpAugment](https://github.com/openBackhaul/ltpAugment/tree/tsp)
+ * [equipment](https://github.com/openBackhaul/equipment/tree/tsp)
+ * [lldp](https://github.com/openBackhaul/lldp/tree/tsi)
+
+ * first feedback: looks ok
+ * any new finding should be followed by issues and its normal tracking
+
+## CoreModel/SyncModel updates:
+
+ * Clarification of current implementation required, please see comments of issue https://github.com/openBackhaul/synchronization/issues/7
+
 ## Mediator Instance Manager 
 
  * new requirement for operationalStatus and reset operation for a single mediator-instance by the mediator-instance-manager
