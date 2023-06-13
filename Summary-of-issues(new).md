@@ -1,8 +1,8 @@
 List of "open" issues across openBackhaul.
 
-| **Date** | **Repository**                                                                      | **Total** | **on_hold** | **YANG_to_be_provided** | **UML_to_be_changed** | **documentation** | **To_do** |
+| **Date** | **Repository**                                                                      | **Total** | **on_hold** | **YANG_to_be_provided** | **UML_to_be_changed** | **documentation** | **Comment** |
 |--------------|-----------------------------------------------------------------------------------------|---------------|-----------------|-----------------------------|---------------------------|-----------------------|---------------|
-| 2023-06-07   | [Core](https://github.com/openBackhaul/core/issues)                                 | 19            | 3               | 15                          | 1                         |                       |               |
+| 2023-06-07   | [Core](https://github.com/openBackhaul/core/issues)                                 | 19            | 3               | 15                          | 1                         |                       | YANG to be provided |
 | 2023-06-07   | [Alarms](https://github.com/openBackhaul/Alarms/issues)                                 | 1             |                 |                             | 1                         |                       |               |
 | 2023-06-07   | [AirInterface](https://github.com/openBackhaul/AirInterface/issues)                     | 1             |                 | 1                           |                           |                       |               |
 | 2023-06-07   | [AirLink](https://github.com/openBackhaul/AirLink/issues)                               |               |                 |                             |                           |                       |               |
