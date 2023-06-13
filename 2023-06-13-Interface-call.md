@@ -26,52 +26,6 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none
 
-## LTP Augment
-
- * new UML published 
- * YANG available too
- * https://github.com/openBackhaul/ltpAugment/tree/tsp
- * discussion about multi
- * https://git.opendaylight.org/gerrit/c/yangtools/+/47531
-   * mandatory for augment
-
-## UML and YANG
-
- * Email by Prathiba
- * no UML updates needed
- * LLDP shared association (remote statistics)
-
-## LLDP 
-
- * further discussion - (e.g. protocol-collection)
- * input from Nader about 
-   * copyright
-   * "units" if already available
-
-[2023-05-23]
- * missing when-statement for the augment for LLDP
-   * should be similar to the LayerProtocolName
- * "ProtocolCollection" class to core-model-1-4
-   * UML vs. PostProcessing
-   /control-contruct/protocol-collection/protocol/lldp
-
-   * protocol-collection and protocol are defined in EquipmentAugment
-   * status: bug-free according to pyang
- * An LldpSpec class needs to be added
- * YANG defined a protocol-name-type-def better to use identify
-   * Prathiba to check the process
-   * first analysis: post-processing needs to be enhanced 
-
-## require-instance
-
-  * https://github.com/OpenNetworkingFoundation/5G-xHaul/pull/49
-
-
-  * [Sync #16](https://github.com/openBackhaul/synchronization/issues/16)  | Method for managing require-instance statements to found
-  * [VLAN-IF #28](https://github.com/openBackhaul/vlanInterface/issues/28) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
-  * [VLAN-FD #19](https://github.com/openBackhaul/vlanFd/issues/19) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
-  * [VLAN-FC #6](https://github.com/openBackhaul/vlanFc/issues/6) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
-
 ## Next Steps towards 2.0
 
  * UML (almost done)
