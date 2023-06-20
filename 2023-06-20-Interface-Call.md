@@ -16,7 +16,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved tomorrow 
 
- * none
+ * [Alarms #10](https://github.com/openBackhaul/alarms/issues/10)
  
 ### Issue to be approved next week 
 
