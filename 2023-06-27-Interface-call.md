@@ -24,7 +24,12 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ## CoreModel/SyncModel updates:
 
+ * [Core #32](https://github.com/openBackhaul/core/issues/32)
  * Clarification of current implementation required, please see comments of issue https://github.com/openBackhaul/synchronization/issues/7
+
+## Notification
+
+ * ?
 
 ## UML and YANG updates
 
