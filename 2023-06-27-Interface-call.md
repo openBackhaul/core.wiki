@@ -20,18 +20,19 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  
 ### Issue to be approved next week 
 
- * none (?)
+ * https://github.com/openBackhaul/vlanInterface/issues/28
+ * https://github.com/openBackhaul/vlanFd/issues/19
+ * https://github.com/openBackhaul/vlanFc/issues/6
 
 ## CoreModel/SyncModel updates:
 
  * [Core #32](https://github.com/openBackhaul/core/issues/32)
- * Clarification of current implementation required, please see comments of issue https://github.com/openBackhaul/synchronization/issues/7
+
+## Open Issues
+
+ * atleast 5 new (4x sync, 1x vlan)
 
 ## Notification
-
- * ?
-
-## UML and YANG updates
 
  * ?
 
