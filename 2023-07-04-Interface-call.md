@@ -22,11 +22,11 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  
 ### Issue to be approved next week 
 
- * [Sync #50](https://github.com/openBackhaul/synchronization/issues/50)
+ * [Sync #50](https://github.com/openBackhaul/synchronization/issues/50) | ptp-transparent-clock-default-dataset: Wrong data type
 
 ## VLAN-IF #32 updates:
 
- * [VLAN-IF #32](https://github.com/openBackhaul/vlanInterface/issues/32)
+ * [VLAN-IF #32](https://github.com/openBackhaul/vlanInterface/issues/32) | Contradictory type and description for vlan-interface-configuration/sub-layer-protocol-name
 
 ## Open Issues
 
