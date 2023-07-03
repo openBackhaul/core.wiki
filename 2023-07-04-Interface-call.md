@@ -16,9 +16,9 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved tomorrow 
 
- * [VLAN IF #28](https://github.com/openBackhaul/vlanInterface/issues/28)
- * [VLAN FD #19]https://github.com/openBackhaul/vlanFd/issues/19)
- * [VLAN FC #06https://github.com/openBackhaul/vlanFc/issues/6)
+ * [VLAN IF #28](https://github.com/openBackhaul/vlanInterface/issues/28) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
+ * [VLAN FD #19](https://github.com/openBackhaul/vlanFd/issues/19) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
+ * [VLAN FC #06](https://github.com/openBackhaul/vlanFc/issues/6) | require-instance==false at object-creation- and attribute-value-changed-notification manually corrected
  
 ### Issue to be approved next week 
 
