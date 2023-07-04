@@ -23,17 +23,23 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ### Issue to be approved next week 
 
  * [Sync #50](https://github.com/openBackhaul/synchronization/issues/50) | ptp-transparent-clock-default-dataset: Wrong data type
-
+ * core #32
+ 
 ## VLAN-IF #32 updates:
 
- * [VLAN-IF #32](https://github.com/openBackhaul/vlanInterface/issues/32) | Contradictory type and description for vlan-interface-configuration/sub-layer-protocol-name
+ * [VLAN-IF #32](https://github.com/openBackhaul/vlanInterface/issues/32) | Contradictory type and description for vlan-interface-configuration/sub-layer-protocol-name -> proposal made
 
 ## Open Issues
 
- * [Sync #51](https://github.com/openBackhaul/synchronization/issues/51) | run-mode duplicates?
+ * [Sync #51](https://github.com/openBackhaul/synchronization/issues/51) | run-mode duplicates? -> proposal made
+    * later yang generation to be check for intern-clock-ssm
+    * the run-mode should stay "optional" in core-model.
  * [Sync #52](https://github.com/openBackhaul/synchronization/issues/52) | local-clock-identity duplicates?
+   * to be checked - propose to discuss tomorrow.
  * [Sync #53](https://github.com/openBackhaul/synchronization/issues/53) | time-source duplicates?
+   * to be checked - propose to discuss tomorrow.
  * [Sync #54](https://github.com/openBackhaul/synchronization/issues/54) | Mutually exclusive containers in sync-lp-spec
+   * proposal made for July19th
 
 END OF THE MEETING
 
