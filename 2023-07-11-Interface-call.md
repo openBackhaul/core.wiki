@@ -29,6 +29,10 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ## Open issues
 
+ * [Sync #49](https://github.com/openBackhaul/synchronization/issues/49) | Mandatory Attributes -> proposal made for July26
+    * clock-spec layer-protocol-name - mandatory?
+ * [Alarm #10](https://github.com/openBackhaul/alarms/issues/10) | Mandatory Attributes -> proposal under discussion for July26
+
 
 END OF THE MEETING
 
