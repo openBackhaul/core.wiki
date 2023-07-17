@@ -16,23 +16,20 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved tomorrow 
 
- * [Sync #50](https://github.com/openBackhaul/synchronization/issues/50) | ptp-transparent-clock-default-dataset: Wrong data type
- * [Core #32](https://github.com/openBackhaul/core/issues/32) | Mandatory Attributes
- 
-### Issue to be approved next week 
-
  * [VLAN-IF #32](https://github.com/openBackhaul/vlanInterface/issues/32) | Contradictory type and description for vlan-interface-configuration/sub-layer-protocol-name
  * [Sync #51](https://github.com/openBackhaul/synchronization/issues/51) | run-mode duplicates?
  * [Sync #52](https://github.com/openBackhaul/synchronization/issues/52) | local-clock-identity duplicates?
  * [Sync #53](https://github.com/openBackhaul/synchronization/issues/53) | time-source duplicates?
  * [Sync #54](https://github.com/openBackhaul/synchronization/issues/54) | Mutually exclusive containers in sync-lp-spec
+ 
+### Issue to be approved next week 
+
+ * [Sync #49](https://github.com/openBackhaul/synchronization/issues/49) | Mandatory Attributes -> proposal made for July26
+ * [Alarm #10](https://github.com/openBackhaul/alarms/issues/10) | Mandatory Attributes -> proposal under discussion for July26
 
 ## Open issues
 
- * [Sync #49](https://github.com/openBackhaul/synchronization/issues/49) | Mandatory Attributes -> proposal made for July26
-    * clock-spec layer-protocol-name - mandatory?
- * [Alarm #10](https://github.com/openBackhaul/alarms/issues/10) | Mandatory Attributes -> proposal under discussion for July26
-
+ 
 
 END OF THE MEETING
 
