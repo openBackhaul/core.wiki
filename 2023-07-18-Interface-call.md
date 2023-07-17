@@ -24,12 +24,14 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  
 ### Issue to be approved next week 
 
- * [Sync #49](https://github.com/openBackhaul/synchronization/issues/49) | Mandatory Attributes -> proposal made for July26
- * [Alarm #10](https://github.com/openBackhaul/alarms/issues/10) | Mandatory Attributes -> proposal under discussion for July26
+ * [Sync #49](https://github.com/openBackhaul/synchronization/issues/49) | Mandatory Attributes 
+ * [Sync #5](https://github.com/openBackhaul/synchronization/issues/55) | local-clock-identity duplicates again
+ * [Alarm #10](https://github.com/openBackhaul/alarms/issues/10) | Mandatory Attributes 
 
 ## Open issues
 
- 
+ * https://github.com/openBackhaul/core/wiki/summary-of-issues
+ * [EthernetContainer #54](https://github.com/openBackhaul/ethernetContainer/issues/54) | Choosing kind of forwarding
 
 END OF THE MEETING
 
