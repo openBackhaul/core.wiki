@@ -11,6 +11,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
  * Info by SIAE: implementation of the current version CoreModel.yang shows no issues. 
+ * Some parameters in the actual equipment are mandatory -> which leads to the fact that the container 'actual-equipment' becomes mandatory. 
+   see [Core #33](https://github.com/openBackhaul/core/issues/33)
 
 ## Issue tracking
 
@@ -24,6 +26,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  
 ### Issue to be approved next week 
 
+ * [Core #33](https://github.com/openBackhaul/core/issues/33)
  * [Sync #49](https://github.com/openBackhaul/synchronization/issues/49) | Mandatory Attributes 
  * [Sync #55](https://github.com/openBackhaul/synchronization/issues/55) | local-clock-identity duplicates again
  * [Alarm #10](https://github.com/openBackhaul/alarms/issues/10) | Mandatory Attributes 
