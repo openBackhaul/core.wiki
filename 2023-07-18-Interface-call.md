@@ -25,7 +25,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ### Issue to be approved next week 
 
  * [Sync #49](https://github.com/openBackhaul/synchronization/issues/49) | Mandatory Attributes 
- * [Sync #5](https://github.com/openBackhaul/synchronization/issues/55) | local-clock-identity duplicates again
+ * [Sync #55](https://github.com/openBackhaul/synchronization/issues/55) | local-clock-identity duplicates again
  * [Alarm #10](https://github.com/openBackhaul/alarms/issues/10) | Mandatory Attributes 
 
 ## Open issues
