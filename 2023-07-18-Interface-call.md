@@ -26,7 +26,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  
 ### Issue to be approved next week 
 
- * [Core #33](https://github.com/openBackhaul/core/issues/33)
+ * [Core #33](https://github.com/openBackhaul/core/issues/33) | ActualEquipment does not longer depend on hardware plugged
  * [Sync #49](https://github.com/openBackhaul/synchronization/issues/49) | Mandatory Attributes 
  * [Sync #55](https://github.com/openBackhaul/synchronization/issues/55) | local-clock-identity duplicates again
  * [Alarm #10](https://github.com/openBackhaul/alarms/issues/10) | Mandatory Attributes 
