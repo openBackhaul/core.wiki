@@ -20,17 +20,25 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * [Sync #49](https://github.com/openBackhaul/synchronization/issues/49) | Mandatory Attributes 
  * [Sync #55](https://github.com/openBackhaul/synchronization/issues/55) | local-clock-identity duplicates again
  * [Alarm #10](https://github.com/openBackhaul/alarms/issues/10) | Mandatory Attributes 
+ * [AirInterface #56](https://github.com/openBackhaul/airInterface/issues/56) | Mandatory Attributes
  
 ### Issue to be approved next week 
 
- * [Sync #55](https://github.com/openBackhaul/synchronization/issues/55) | local-clock-identity duplicates again
- * [AirInterface #56](https://github.com/openBackhaul/airInterface/issues/56) | Mandatory Attributes
-
+ * none 
 
 ## Open issues
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
- * [AirInterface #11](https://github.com/openBackhaul/alarms/issues/11) | Cached CurrentAlarms list cannot be updated based on AlarmEventNotifications
+
+ * [PureEthernetStructure #23](https://github.com/openBackhaul/pureEthernetStructure/issues/23) | clearingThresholdCrossAlarmsIsOn to be replaced by RPC
+   * same solution as for 
+     * https://github.com/openBackhaul/hybridMwStructure/issues/29 
+     * https://github.com/openBackhaul/airInterface/issues/50
+       
+       preferred
+   Proposal made for Aug9
+
+ * [Alarms #11](https://github.com/openBackhaul/alarms/issues/11) | Cached CurrentAlarms list cannot be updated based on AlarmEventNotifications
  * [EthernetContainer #54](https://github.com/openBackhaul/ethernetContainer/issues/54) | Choosing kind of forwarding
 
 END OF THE MEETING
