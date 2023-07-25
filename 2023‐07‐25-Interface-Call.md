@@ -38,10 +38,14 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
        preferred
    Proposal made for Aug9
 
- * [Alarms #11](https://github.com/openBackhaul/alarms/issues/11) | Cached CurrentAlarms list cannot be updated based on AlarmEventNotifications
- * [EthernetContainer #54](https://github.com/openBackhaul/ethernetContainer/issues/54) | Choosing kind of forwarding
+ * [PureEthernetStructure #24](https://github.com/openBackhaul/pureEthernetStructure/issues/24) | Mandatory Attributes -> Proposal made for Sep6
+
+ * [Alarms #11](https://github.com/openBackhaul/alarms/issues/11) | Cached CurrentAlarms list cannot be updated based on AlarmEventNotifications -> Proposal made for Sep6
+
 
 END OF THE MEETING
+
+ * [EthernetContainer #54](https://github.com/openBackhaul/ethernetContainer/issues/54) | Choosing kind of forwarding
 
 --
 Backlog 
