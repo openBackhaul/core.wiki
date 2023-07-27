@@ -4,7 +4,7 @@ The value "0" means that the UML and/or YANG was delivered.
 
 | **Date** | **Repository**                                                                              | **Total** | **not 2.0** | **YANG to be validated** | **YANG to be provided** | **UML to be changed** | **documentation** | **TODO** |
 |--------------|-----------------------------------------------------------------------------------------|-----------|-------------|--------------------------|-------------------------|-----------------------|-------------------|----------|
-| 2023-06-15   | [Core](https://github.com/openBackhaul/core/issues)                                     |  5        | 4           |                          | 1                       | 0                     | 0                 | 0        |
+| 2023-06-15   | [Core](https://github.com/openBackhaul/core/issues)                                     |  5        | 4           | 1                        | 0                       | 0                     | 0                 | 0        |
 | 2023-07-19   | [Synchronization](https://github.com/openBackhaul/Synchronization/issues)               | 44        | 2           |                          | 36                      | 6                     | 0                 | 0        |
 | 2023-06-13   | [Alarms](https://github.com/openBackhaul/Alarms/issues)                                 | 5         |             |                          | 1                       | 1                     |                   | 3        |
 | 2023-06-13   | [AirInterface](https://github.com/openBackhaul/AirInterface/issues)                     | 2         |             |                          | 2                       | 0                     | 0                 | 0        |
