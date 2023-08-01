@@ -26,8 +26,11 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
 
- * [Alarms #12](https://github.com/openBackhaul/alarms/issues/12) | on/off sending notifications for a specific alarm type
+ * [Alarms #12](https://github.com/openBackhaul/alarms/issues/12) | on/off sending notifications for a specific alarm type | proposal made for Sep6
+
  * [Alarms #13](https://github.com/openBackhaul/alarms/issues/13) | Disabling a kind of alarm
+   * function may not be mixed with severity?!
+
 
 END OF THE MEETING
 
