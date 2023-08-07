@@ -29,8 +29,6 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 END OF THE MEETING
 
 --
-Backlog 
-
 ## Next Steps towards 2.0
 
  * UML (almost done)
@@ -41,21 +39,4 @@ Backlog
  * Creation of TR-532 v2.0
 
  * Tracking
-   * https://github.com/openBackhaul/core/wiki/summary-of-issues
-   * https://github.com/openBackhaul/core/wiki/Summary-of-issues(new)
-00:40	[Sync #51](https://github.com/openBackhaul/synchronization/issues/51)	
-[Michael Binder](https://wiki.opennetworking.org/display/~michael.binder) 
-
-run-mode duplicates?
-00:45	[Sync #52](https://github.com/openBackhaul/synchronization/issues/52)	
-[Michael Binder](https://wiki.opennetworking.org/display/~michael.binder) 
-
-local-clock-identity duplicates?
-00:50	[Sync #53](https://github.com/openBackhaul/synchronization/issues/53)	
-[Michael Binder](https://wiki.opennetworking.org/display/~michael.binder) 
-
-time-source duplicates?
-00:55	[Sync #54](https://github.com/openBackhaul/synchronization/issues/54)	
-[Michael Binder](https://wiki.opennetworking.org/display/~michael.binder) 
-
-Mutually exclusive containers in sync-lp-spec
+   * https://github.com/openBackhaul/core/wiki/Summary-of-issues
