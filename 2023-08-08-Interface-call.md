@@ -25,6 +25,12 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## Open issues
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
+   * [AirInterface #57](https://github.com/openBackhaul/airInterface/issues/57) | Question to Config.powerIsOn 
+     * further input is required 
+   * [Backup and Restore #1](https://github.com/openBackhaul/backupAndRestore/issues/1) | Activating an old system version from a not backward compatible one
+     * should be discussed one Danilo is back
+  * [Equipment #30](https://github.com/openBackhaul/equipment/issues/30) | ObjectCreationNotification for Classes of CorePhysicalModel
+     * to be continued
 
 END OF THE MEETING
 
