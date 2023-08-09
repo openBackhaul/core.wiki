@@ -31,6 +31,12 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
      * should be discussed one Danilo is back
   * [Equipment #30](https://github.com/openBackhaul/equipment/issues/30) | ObjectCreationNotification for Classes of CorePhysicalModel
      * proposal will be made for Sep6
+  * [EthernetContainer #54](https://github.com/openBackhaul/ethernetContainer/issues/54) | Choosing kind of forwarding
+    * UML proposal expected for next Wednesday - to create a proposal for Sep6
+    * How to add "Layer1 Forwarding only"?
+  * [EthernetContainer #55](https://github.com/openBackhaul/ethernetContainer/issues/55) | Mandatory Attributes
+    * Proposal made for Sep6
+
 
 END OF THE MEETING
 
