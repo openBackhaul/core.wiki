@@ -21,8 +21,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ### Issue to be approved next week 
 
  * // [sko] update with Sep6 proposals
+ * EthernetContainer #55 | @all | Mandatory Attributes
  * [Equipment #30](https://github.com/openBackhaul/equipment/issues/30) | ObjectCreationNotification for Classes of CorePhysicalModel
-proposal made for Sep6
 
 ## Open issues
 
