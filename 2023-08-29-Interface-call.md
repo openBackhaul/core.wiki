@@ -20,24 +20,26 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved next week 
 
- * // [sko] update with Sep6 proposals
- * EthernetContainer #55 | @all | Mandatory Attributes
- * [Equipment #30](https://github.com/openBackhaul/equipment/issues/30) | ObjectCreationNotification for Classes of CorePhysicalModel
+ * [PureEthernetStructure #24](https://github.com/openBackhaul/pureEthernetStructure/issues/24)
+ * [Alarms #11](https://github.com/openBackhaul/alarms/issues/11) 
+ * [Alarms #12](https://github.com/openBackhaul/alarms/issues/12) 
+ * [Alarms #13](https://github.com/openBackhaul/alarms/issues/13) 
+ * [Equipment #29](https://github.com/openBackhaul/equipment/issues/29)
+ * [EthernetContainer #55](https://github.com/openBackhaul/ethernetContainer/issues/55)
+
 
 ## Open issues
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
+   * [Equipment #30](https://github.com/openBackhaul/equipment/issues/30) | ObjectCreationNotification for Classes of CorePhysicalModel
+      * proposal will be made for Sep6
+   * [EthernetContainer #54](https://github.com/openBackhaul/ethernetContainer/issues/54) | Choosing kind of forwarding
+     * UML proposal expected for next Wednesday - to create a proposal for Sep6
+     * How to add "Layer1 Forwarding only"?
    * [AirInterface #57](https://github.com/openBackhaul/airInterface/issues/57) | Question to Config.powerIsOn 
      * further input is required 
    * [Backup and Restore #1](https://github.com/openBackhaul/backupAndRestore/issues/1) | Activating an old system version from a not backward compatible one
      * should be discussed one Danilo is back
-  * [Equipment #30](https://github.com/openBackhaul/equipment/issues/30) | ObjectCreationNotification for Classes of CorePhysicalModel
-     * proposal will be made for Sep6
-  * [EthernetContainer #54](https://github.com/openBackhaul/ethernetContainer/issues/54) | Choosing kind of forwarding
-    * UML proposal expected for next Wednesday - to create a proposal for Sep6
-    * How to add "Layer1 Forwarding only"?
-  * [EthernetContainer #55](https://github.com/openBackhaul/ethernetContainer/issues/55) | Mandatory Attributes
-    * Proposal made for Sep6
 
 
 END OF THE MEETING
