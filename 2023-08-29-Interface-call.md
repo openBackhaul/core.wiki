@@ -1,4 +1,4 @@
-2023-08- | 03:00 EDT | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
+2023-08-29 | 03:00 EDT | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
 
 Duration: 1h
 
@@ -10,8 +10,16 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * @Andreas: Config.powerIsOn=true/false
- * @Nader: In relation to wireInterface issue#45 [Default value for pmd-kind-cur · WireInterface  #45](https://github.com/openBackhaul/wireInterface/issues/45)(https://github.com/openBackhaul/wireInterface/issues/45)
+ * @Andreas: #airInterface-configuration.powerIsOn=true/false
+   * for on polarization
+   * different behaviour in the implementations
+   * Split mount
+   * idea is to enhance the description
+   * issue: [AirInterface #57](https://github.com/openBackhaul/airInterface/issues/57)
+     * Proposal made: for Sep13.
+
+
+ * @Nader: In relation to wireInterface issue#45 [Default value for pmd-kind-cur · WireInterface  #45](https://github.com/openBackhaul/wireInterface/issues/45)
 
 Description of supported-pmd-kind-list/pmd-name define as following.
 "To be chosen from the following list of PMD names according to IEEE 802.3….
@@ -35,7 +43,6 @@ As such, we suggest to change description of pmd-name as “PMD names according 
  * [Alarms #13](https://github.com/openBackhaul/alarms/issues/13) 
  * [Equipment #29](https://github.com/openBackhaul/equipment/issues/29)
  * [EthernetContainer #55](https://github.com/openBackhaul/ethernetContainer/issues/55)
-
 
 ## Open issues
 
