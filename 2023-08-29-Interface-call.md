@@ -10,7 +10,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * none
+ * @Andreas: Config.powerIsOn=true/false
 
 ## Issue tracking
 
