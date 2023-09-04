@@ -10,24 +10,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * @Andreas: #airInterface-configuration.powerIsOn=true/false
-   * for on polarization
-   * different behaviour in the implementations
-   * Split mount
-   * idea is to enhance the description
-   * issue: [AirInterface #57](https://github.com/openBackhaul/airInterface/issues/57)
-     * Proposal made: for Sep13.
-
-
- * @Nader: In relation to wireInterface issue#45 [Default value for pmd-kind-cur · WireInterface  #45](https://github.com/openBackhaul/wireInterface/issues/45)
-
-Description of supported-pmd-kind-list/pmd-name define as following.
-"To be chosen from the following list of PMD names according to IEEE 802.3….
-So if 10GBASE-SR is supported by the equipment, pmd-name is “10GBASE-SR”.
-
-And value of “fixed-pmd-kind” also chosen from the pmd-name.
-But if we want to fix the speed at 1Gbps actual mounted SFP is “10GBASE-SR”,  there is no suitable pmd-name.
-As such, we suggest to change description of pmd-name as “PMD names according to IEEE 802.3 or speed for the port”.
+ * none
 
 ## Issue tracking
 
