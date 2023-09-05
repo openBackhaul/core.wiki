@@ -25,18 +25,16 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved next week 
 
- *  [AirInterface #57](https://github.com/openBackhaul/airInterface/issues/57)
+ * [AirInterface #57](https://github.com/openBackhaul/airInterface/issues/57)
+ * [Equipment #30](https://github.com/openBackhaul/equipment/issues/30) | ObjectCreationNotification for Classes of CorePhysicalModel
+
 
 ## Open issues
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
-   * [Equipment #30](https://github.com/openBackhaul/equipment/issues/30) | ObjectCreationNotification for Classes of CorePhysicalModel
-      * proposal will be made for Sep6
    * [EthernetContainer #54](https://github.com/openBackhaul/ethernetContainer/issues/54) | Choosing kind of forwarding
      * UML proposal expected for next Wednesday - to create a proposal for Sep6
      * How to add "Layer1 Forwarding only"?
-   * [AirInterface #57](https://github.com/openBackhaul/airInterface/issues/57) | Question to Config.powerIsOn 
-     * further input is required 
    * [Backup and Restore #1](https://github.com/openBackhaul/backupAndRestore/issues/1) | Activating an old system version from a not backward compatible one
      * should be discussed one Danilo is back
    * [WireInterface #46](https://github.com/openBackhaul/wireInterface/issues/46) | Clarification about the scope of the WireInterface
