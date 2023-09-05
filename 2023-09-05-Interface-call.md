@@ -32,7 +32,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * is part of 2.0
  * [Backup and Restore #1](https://github.com/openBackhaul/backupAndRestore/issues/1) | Activating an old system version from a not backward compatible one
-     * should be discussed one Danilo is back
+   * should be discussed one Danilo is back
+   * proposal made for Sep20 to "reject" it
 
 
 ## Open issues
