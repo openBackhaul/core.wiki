@@ -11,8 +11,7 @@ FFU: for future study
 
 ## Open Issues for 2.0
 
+ * [BackupAndRestore #1](https://github.com/openBackhaul/BackupAndRestore/issues/1) | Activating an old system version from a not backward compatible one
  * [MAC Interface #42](https://github.com/openBackhaul/macInterface/issues/42)
  * [Eth Container #54](https://github.com/openBackhaul/ethernetContainer/issues/54) | Choosing kind of forwarding
- * [LLDP #3](https://github.com/openBackhaul/lldp/issues/3) | PROTOCOL_NAME_TYPE identity should inherit from EquipmentAugment
  * [VLAN FD #22](https://github.com/openBackhaul/vlanFd/issues/22) | Aspired coverage of the modelling
- * [BackupAndRestore #1](https://github.com/openBackhaul/BackupAndRestore/issues/1) | Activating an old system version from a not bacward compatible one
