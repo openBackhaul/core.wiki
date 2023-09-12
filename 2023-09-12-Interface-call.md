@@ -36,13 +36,33 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
        * Capabilities to be checked for completeness
        * Status to be checked for completeness
        * Do we need a Configuration value for configuring the period for waiting for confirmation of the management connection?
+         * 2023-09-12 
+           * lengthOfConfirmationPeriod remains in Configuration and should be removed from RPC  restoreSystem
+           * Proposal for Sep27 - please see [BackupAndRestore #2]
+(https://github.com/openBackhaul/backupAndRestore/issues/2)
+           * validationPeriod should be moved from RPC to configuration
+             * validation may happen with the restore RPC
+             * there is no need to have a "validation-status" for each backup file in the system
+           * Proposal for Sep27 - please see [BackupAndRestore #3]
+(https://github.com/openBackhaul/backupAndRestore/issues/3)
+
        * Capabilities to be checked for completeness
+         * ok
+
        * Status to be checked for completeness
        * Could FirmwareComponent just be deleted, or is some similar element needed for BackUp&Restore?
        * Could FirmwareCollection just be deleted, or is some similar element needed for BackUp&Restore?
        * Do we need DownloadType and DownloadStatusType?
        * Where to attach the Backup and Restore model to the CoreIM?
        * Shall the validationPeriod attribute be moved into the Configuration class, or the lengthOfConfirmationPeriod attribute be deleted from there?
+
+ * all requirements are fulfilled just some question which should be addressed by issues (see above)
+ * Discussion about locking DB during Restoration/Validation period
+   * should be handled as implementation detail and must not be part of modelling
+
+ * Reset on device exists - preferred also on component level 
+
+
 
 ### EthernetContainer
 
