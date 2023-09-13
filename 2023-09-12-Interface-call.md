@@ -49,7 +49,6 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
        * Capabilities to be checked for completeness
          * ok
 
-       * Status to be checked for completeness
        * Could FirmwareComponent just be deleted, or is some similar element needed for BackUp&Restore?
        * Could FirmwareCollection just be deleted, or is some similar element needed for BackUp&Restore?
        * Do we need DownloadType and DownloadStatusType?
