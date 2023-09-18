@@ -32,6 +32,13 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
    * Reset on device exists - preferred also on component level 
 
+### Notifications
+
+  * Idea for a centralized Notification Model
+    * it would be independent from ONF object classes
+    * it would deprecated existing notificationsnew repo, uml, yang...
+  * Repo: https://github.com/openBackhaul/Notifications
+
 ### EthernetContainer
 
    * [EthernetContainer #54](https://github.com/openBackhaul/ethernetContainer/issues/54) | Choosing kind of forwarding
@@ -64,3 +71,4 @@ END OF THE MEETING
 
  * Tracking
    * https://github.com/openBackhaul/core/wiki/Summary-of-issues
+
