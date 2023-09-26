@@ -10,8 +10,13 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- *  * Reset on device exists - preferred also on component level 
-
+ * Reset on device exists - preferred also on component level 
+   * required for "normal operation"
+   * warm reset
+   * cold reset
+   * check firmware update
+   * Equipment RPC proposal after check AI Martin -> 
+     * Propose to do it for 2.1
 
 ## Issue tracking
 
@@ -30,6 +35,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
      * UML proposal expected 
      * How to add "Layer1 Forwarding only"?
      * Discussion should continue once the proposal is available. 
+   * A discussion let to the fact that first the EthernetContainerFD/FC must be modelled. 
+
 
 ### WireInterface
 
