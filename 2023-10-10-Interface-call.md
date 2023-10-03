@@ -1,4 +1,4 @@
-2023-09-26 | 03:00 EDT | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
+2023-10-10 | 03:00 EDT | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
 
 Duration: 1h
 
@@ -10,44 +10,22 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
- * Reset on device exists - preferred also on component level 
-   * required for "normal operation"
-   * warm reset
-   * cold reset
-   * check firmware update
-   * Equipment RPC proposal after check AI Martin -> 
-     * Propose to do it for 2.1
+ * none
 
 ## Issue tracking
 
 ### Issue to be approved tomorrow 
 
- * [BackupAndRestore #2](https://github.com/openBackhaul/BackupAndRestore/issues/2) | Redundant attributes for confirmationPeriod
- * [BackupAndRestore #3](https://github.com/openBackhaul/BackupAndRestore/issues/3) | validationPeriod to be configured in the Configuration class
-
+ * ??
 ### Issue to be approved next week 
 
- * [BackupAndRestore #4](https://github.com/openBackhaul/BackupAndRestore/issues/4) | Wrong type for object-id-ref
+ * ??
 
-### EthernetContainer
-
-   * [EthernetContainer #54](https://github.com/openBackhaul/ethernetContainer/issues/54) | Choosing kind of forwarding
-     * UML proposal expected 
-     * How to add "Layer1 Forwarding only"?
-     * Discussion should continue once the proposal is available. 
-   * A discussion let to the fact that first the EthernetContainerFD/FC must be modelled. 
-
-
-### WireInterface
-
-  * [WireInterface #46](https://github.com/openBackhaul/wireInterface/issues/46) | Clarification about the scope of the WireInterface
-    * Discussion should continue after feedback from NEC (or others)
 
 ## Open issues
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
   
-
 
 END OF THE MEETING
 
