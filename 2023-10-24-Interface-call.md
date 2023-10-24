@@ -33,6 +33,12 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none?
 
+### Synchronisation #54 
+
+ * Synchronisation #54 | Path discussion
+   We can "extract" the common attributes one level up (making them directly part of the layer-protocol).Proposal made. 
+   To be approved on 08 Nov 2023
+
 ## Open issues
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
@@ -53,4 +59,11 @@ END OF THE MEETING
 
  * Tracking
    * https://github.com/openBackhaul/core/wiki/Summary-of-issues
+
+
+
+
+
+
+
 
