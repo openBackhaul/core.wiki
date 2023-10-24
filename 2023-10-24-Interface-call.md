@@ -33,6 +33,16 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none?
 
+## Notifications
+
+ * Proposal to be decided Nov8
+ * Proposal to delete
+ * Proposal made for Nov8 [AirInterface #59]
+
+## New issues in alarms
+
+ * [Alarms #14](https://github.com/openBackhaul/alarms/issues/14) | "resource-group-description" erroneously mandatory?
+
 ### Synchronisation #54 
 
  * Synchronisation #54 | Path discussion
