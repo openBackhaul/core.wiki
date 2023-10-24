@@ -42,12 +42,15 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## New issues in alarms
 
  * [Alarms #14](https://github.com/openBackhaul/alarms/issues/14) | "resource-group-description" erroneously mandatory?
+ * resource-group-description: multiplicity shall remain [1] and the default value "NOT_YET_DEFINED" will make the attribute optional
+ * proposal made for Nov8  
 
-### Synchronisation #54 
+ * remark to "resourceList": it shall be kept as list of stings and not list of InstanceIdentifiers, because instanceIdentifies may be crated or removed. 
 
- * Synchronisation #54 | Path discussion
-   We can "extract" the common attributes one level up (making them directly part of the layer-protocol).Proposal made. 
-   To be approved on 08 Nov 2023
+
+### Synchronisation #56
+
+ * 
 
 ## Open issues
 
