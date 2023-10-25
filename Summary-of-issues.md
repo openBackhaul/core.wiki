@@ -2,6 +2,9 @@ List of "open" issues across openBackhaul.
 
 The value "0" means that the UML and/or YANG was delivered. 
 
+**Remark:** outdated -until "mandatory attributes" and "notifications" are solved.
+
+
 | **Date** | **Repository**                                                                              | **Total** | **not 2.0** | **YANG to be validated** | **YANG to be provided** | **UML to be changed** | **document** | **TODO** |
 |--------------|-----------------------------------------------------------------------------------------|-----------|-------------|--------------------------|-------------------------|-----------------------|--------------|----------|
 | 2023-10-07   | [Synchronization](https://github.com/openBackhaul/Synchronization/issues)               | 44        | 2           |                          | 42                      | 0                     | 0            | 0        |
