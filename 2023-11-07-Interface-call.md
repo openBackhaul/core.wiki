@@ -49,30 +49,10 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
  * none?
 
-## Notifications
-
- * Proposal to be decided Nov8
- * Proposal to delete
- * Proposal made for Nov8 [AirInterface #59]
-
-## New issues in alarms
-
- * [Alarms #14](https://github.com/openBackhaul/alarms/issues/14) | "resource-group-description" erroneously mandatory?
- * resource-group-description: multiplicity shall remain [1] and the default value "NOT_YET_DEFINED" will make the attribute optional
- * proposal made for Nov8  
-
- * remark to "resourceList": it shall be kept as list of stings and not list of InstanceIdentifiers, because instanceIdentifies may be crated or removed. 
-
-
-### Synchronisation #56
-
- * 
 
 ## Open issues
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
-  
-
 
 END OF THE MEETING
 
