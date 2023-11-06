@@ -8,6 +8,8 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ## Q/A
 
+ * Check if wiki.opennetworking.org is working again
+ 
  Are there some new findings by mediator and mediator instance manager implementations to be discussed?
 
  * none
@@ -15,6 +17,17 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## Issue tracking
 
 ### Issue to be approved tomorrow 
+
+ * [Sync #54](https://github.com/openBackhaul/synchronization/issues/54) | Mutually exclusive containers in sync-lp-spec
+ * [Sync #57](https://github.com/openBackhaul/synchronization/issues/57) Redundant definitions of notifications
+ * [HybridMWStructure #57](https://github.com/openBackhaul/HybridMWStructure/issues/32) Redundant definitions of notifications
+ * [LLDP #5](https://github.com/openBackhaul/lldp/issues/5) | Redundant definitions of notifications
+ * [MAC Interface #44](https://github.com/openBackhaul/macInterface/issues/44) | Redundant definitions of notifications
+ * [MAC FD #8](https://github.com/openBackhaul/macFd/issues/8) | Redundant definitions of notifications
+ * [TDM Container #23](https://github.com/openBackhaul/tdmContainer/issues/23) | Redundant definitions of notifications
+ * [VLAN Interface #33](https://github.com/openBackhaul/vlanInterface/issues/33) | Mandatory Attributes
+ * [VLAN Interface #34](https://github.com/openBackhaul/vlanInterface/issues/34) | Redundant definitions of notifications
+ * [VLAN FD #24](https://github.com/openBackhaul/vlanFd/issues/24) | Redundant definitions of notifications
 
  * [AirInterface #59](https://github.com/openBackhaul/airInterface/issues/59) | Redundant definitions of notifications
 
