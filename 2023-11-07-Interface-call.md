@@ -28,8 +28,22 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
  * [VLAN Interface #33](https://github.com/openBackhaul/vlanInterface/issues/33) | Mandatory Attributes
  * [VLAN Interface #34](https://github.com/openBackhaul/vlanInterface/issues/34) | Redundant definitions of notifications
  * [VLAN FD #24](https://github.com/openBackhaul/vlanFd/issues/24) | Redundant definitions of notifications
-
+ * [VLAN FC #8](https://github.com/openBackhaul/vlanFd/issues/8) | Redundant definitions of notifications
+ * [Wire Interface #47](https://github.com/openBackhaul/wireInterface/issues/47) | Mandatory Attributes
+ * [Wire Interface #48](https://github.com/openBackhaul/wireInterface/issues/48) | Redundant definitions 
+ * [IP Interface #8](https://github.com/openBackhaul/ipInterface/issues/8) | Redundant definitions 
+ * [Alarms #14](https://github.com/openBackhaul/alarms/issues/14) | "resource-group-description" erroneously mandatory?
+ * [Notifications #1](https://github.com/openBackhaul/Notifications/issues/1) | ??? Redundant definitions of notifications ???
  * [AirInterface #59](https://github.com/openBackhaul/airInterface/issues/59) | Redundant definitions of notifications
+ * [BackupAndRestore #5](https://github.com/openBackhaul/BackupAndRestore/issues/5) | Redundant definitions of notifications
+ * [Equipment #32](https://github.com/openBackhaul/equipment/issues/32) | Redundant definitions of notifications
+ * [Ethernet Container #56](https://github.com/openBackhaul/ethernetContainer/issues/56) | Redundant definitions of notifications
+ * [Ethernet Container FC #1](https://github.com/openBackhaul/ethernetContainerFC/issues/1) | Redundant definitions of notifications
+ * [Ethernet Container FD #5](https://github.com/openBackhaul/ethernetContainerFD/issues/5) | Redundant definitions of notifications
+ * [Firmware #9](https://github.com/openBackhaul/firmware/issues/9) | Redundant definitions of notifications
+ * [LTP Augment #8](https://github.com/openBackhaul/LTPAugment/issues/8) | Redundant definitions of notifications
+ * [Pure Ethernet Structure #25](https://github.com/openBackhaul/pureEthernetStructure/issues/25) | Redundant definitions of notifications
+
 
 ### Issue to be approved next week 
 
