@@ -47,7 +47,21 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ### Issue to be approved next week 
 
- * none?
+ * none
+
+## LLDP
+
+- identity after augment statement
+-- Martin to give pyang feature of sorting according to yang guidelines to Prathiba 
+-- `pyang -f yang --yang-canonical -o lldp-1-0.yang lldp-1-0.yang`
+
+
+## AirInterface FD
+
+- see email from 2023-10-28
+-- driven by app dev
+-- link ID for legacy OSS tool - connection between two air-interface
+-- action required for parallel air-interface-links
 
 
 ## Open issues
