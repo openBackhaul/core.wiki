@@ -9,6 +9,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## Admin
 
  * bad news: https://groups.google.com/a/opennetworking.org/g/opentransport/c/4pqD5rwE29E
+ * https://git-highstreet-technologies.com/att/o-ran-fh-mp-snmp-corning-das-plugin
 
 ## Q/A
 
@@ -27,6 +28,10 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ### Issue to be approved next week 
 
  * none
+
+## [MAC Interface #42](https://github.com/openBackhaul/macInterface/issues/42)
+
+* Discussion on the proposed solutions
 
 ## Open issues
 
