@@ -5,6 +5,7 @@ Table of Content
 * [Summary of issues](https://github.com/openBackhaul/core/wiki/summary-of-issues)
   * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
 * Meeting Minutes
+  * [2023-11-14 TEF Interface Call](https://github.com/openBackhaul/core/wiki/2023-11-07-Interface-call)
   * [2023-11-08 ONF 5G-xHaul](https://github.com/openBackhaul/core/wiki/2023-11-08-ONF-5G-xHaul)
   * [2023-11-07](https://github.com/openBackhaul/core/wiki/2023-11-07-Interface-call)
   * [2023-10-31] **cancelled**
