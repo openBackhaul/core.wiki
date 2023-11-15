@@ -1,4 +1,4 @@
-2023-11-14 | 04:00 EDT | **10:00 UTC** | 10:00 GMT | 09:00 CET | 10:00 EET | 14:30 IST | 17:00 CST |
+2023-11-14 | 03:00 EDT | **07:00 UTC** | 08:00 BSR | 09:00 CEST | 10:00 EEST | 13:30 IST | 16:00 CST |
 
 Duration: 1h
 
@@ -6,9 +6,15 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 # Agenda
 
-## Admin
+## Q/A
 
- * no progress on the chair
+ * none
+
+## Issue tracking
+
+### Issue to be approved tomorrow 
+
+* none
 
 ## [MAC Interface #42](https://github.com/openBackhaul/macInterface/issues/42)
 
