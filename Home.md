@@ -1,10 +1,11 @@
-Welcome to the OpenBackhaul wiki!
+# Welcome to the OpenBackhaul wiki!
 
-Table of Content
+## References
 
 * [Summary of issues](https://github.com/openBackhaul/core/wiki/summary-of-issues)
   * [Priority](https://github.com/openBackhaul/core/wiki/priority-of-issues) 
-* Meeting Minutes
+
+## Meeting Minutes
 
 | Week | TEF Interface Call | ONF OTCC 5G-xHaul |
 |--|--|--|
