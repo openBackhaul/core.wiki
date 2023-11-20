@@ -11,6 +11,7 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 ## Admin
 
  * no progress on the chair
+ * Martin in vacation from 2023-12-11 to 2024-01-12 (blush)
 
 ## Open issues
 
