@@ -17,7 +17,7 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 
  * feedback from NEC if the proposed solution(s) fit to implementation
  * feedback from TEF about the usage of link-loss-forwarding feature and its importance
- * feedback from E// about proposed soltusion(s)
+ * feedback from E// about proposed solution(s)
 
  * Modification and agreement on the proposal to be approved Dec6th
 
