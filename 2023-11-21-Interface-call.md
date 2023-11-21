@@ -8,7 +8,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ## Admin
 
- * Martin in vacation from 2023-12-11 to 2024-01-12 (blush)
+ * Martin ooo from 2023-12-11 
 
 ## Q/A
 
