@@ -9,9 +9,11 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## Admin
 
  * Martin ooo from 2023-12-11 
+ * Thorsten busy tomorrow
 
 ## Q/A
 
+ <add question >
  * none
 
 ## Issue tracking
@@ -37,7 +39,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
   * Another proposal should be created to discuss an FD/FC solution based on the "requirement" that upper-layer operational-states are derived from lower-layer operational states. (later comment by Martin after the meeting: Attention: notifications!)
 
- * closed????
+
 
 ## [WireInterface #46](https://github.com/openBackhaul/wireInterface/issues/46)
 
