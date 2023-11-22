@@ -13,20 +13,23 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
  * no progress on the chair
  * Martin in vacation from 2023-12-11 to 2024-01-12 (blush)
 
-## [MAC Interface #42](https://github.com/openBackhaul/macInterface/issues/42)
+## [MAC Interface #42](https://github.com/openBackhaul/macInterface/issues/42) - link loss forwarding
 
  * feedback from NEC if the proposed solution(s) fit to implementation
  * feedback from TEF about the usage of link-loss-forwarding feature and its importance
+   * first feedback - not a critical feature 
  * feedback from E// about proposed solution(s)
 
  * Modification and agreement on the proposal to be approved Dec6th
+
+ * postponed for Dec12 
 
 ## [WireInterface #46](https://github.com/openBackhaul/wireInterface/issues/46)
 
   * Acceptance by NEC that the model does not need to be changed
   * Proposal to change the "description"
   * Check by TEF for the relationship of pmd-names and speed and duplex - to see the expected behaviour. 
-
+  * proposal made. 
 
 ## Open issues
 
