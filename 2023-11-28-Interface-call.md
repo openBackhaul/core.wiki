@@ -23,9 +23,9 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ### Issue to be approved next week 
 
-* none
+* [WireInterface #46](https://github.com/openBackhaul/wireInterface/issues/46) | PMD Names
 
-## [MAC Interface #42](https://github.com/openBackhaul/macInterface/issues/42)
+## [MAC Interface #42](https://github.com/openBackhaul/macInterface/issues/42) 
 
 * Discussion on the proposed solutions
 
@@ -37,14 +37,6 @@ Are there some new findings by mediator and mediator instance manager implementa
     * Comment by Martin: yes, the objects are abstract enough, but of case an explicit layer-protocol-name is required (maybe more?) 
 
   * Another proposal should be created to discuss an FD/FC solution based on the "requirement" that upper-layer operational-states are derived from lower-layer operational states. (later comment by Martin after the meeting: Attention: notifications!)
-
-
-
-## [WireInterface #46](https://github.com/openBackhaul/wireInterface/issues/46)
-
-  * Acceptance by NEC that the model does not need to be changed
-  * Proposal to change the "description"
-  * Check by TEF for the relationship of pmd-names and speed and duplex - to see the expected behaviour. 
 
 ## Open issues
 
