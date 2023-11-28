@@ -7,6 +7,7 @@ The value "0" means that the UML and/or YANG was delivered.
 
 | **Date** | **Repository**                                                                              | **Total** | **not 2.0** | **YANG to be validated** | **YANG to be provided** | **UML to be changed** | **document** | **TODO** |
 |--------------|-----------------------------------------------------------------------------------------|-----------|-------------|--------------------------|-------------------------|-----------------------|--------------|----------|
+| 2023-10-06   | [EquipmentAugment](https://github.com/openBackhaul/Equipment/issues)                    | 21        | 1           | 10                       |                         |                       | (10)         | 1        |
 | 2023-11-08   | [Synchronization](https://github.com/openBackhaul/Synchronization/issues)               | 44        | 2           |                          | 42                      | 0                     | 0            | 0        |
 | 2023-11-08   | [CoChannelProfile](https://github.com/openBackhaul/CoChannelProfile/issues)             | 4         |             |                          | 1                       | 3                     | 0            | 0        |
 | 2023-11-08   | [HybridMWStructure](https://github.com/openBackhaul/HybridMWStructure/issues)           | 5         |             |                          | 2                       | 3                     | 0            | 0        |
@@ -30,7 +31,7 @@ The value "0" means that the UML and/or YANG was delivered.
 | 2023-09-20   | [Notifications](https://github.com/openBackhaul/Notifications/issues)                   | new       |             | new                      | 0                       | 0                     | 0            | 0        |
 | 2023-10-16   | [AirInterface](https://github.com/openBackhaul/AirInterface/issues)                     | 4         |             | 4                        | 0                       | 0                     | 0            | 0        |
 | 2023-10-05   | [BackupAndRestore](https://github.com/openBackhaul/BackupAndRestore/issues)             | 3         |             | 3                        | 0                       | 0                     | 0            | 0        |
-| 2023-10-06   | [EquipmentAugment](https://github.com/openBackhaul/Equipment/issues)                    | 21        | 1           | 10                       | 0                       | 0                     | (10)         | 0        |
+
 | 2023-10-17   | [EthernetContainer](https://github.com/openBackhaul/EthernetContainer/issues)           | 6         | 1           | 5                        | 0                       | 0                     | 0            | 0        |
 | 2023-10-05   | [EthernetContainer FC](https://github.com/openBackhaul/EthernetContainerFC/issues)      | new       |             | new                      | 0                       | 0                     | 0            | 0        |
 | 2023-10-05   | [EthernetContainer FD](https://github.com/openBackhaul/EthernetContainerFD/issues)      | 4         |             | 4                        | 0                       | 0                     | 0            | 0        |
