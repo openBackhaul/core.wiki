@@ -17,6 +17,11 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 
  * Proposal created for Dec13 - thanks Thorsten
 
+## [Flange to be added to the ConnectorKindType enumeration ](https://github.com/openBackhaul/equipment/issues/33)
+
+ * Intro to the problem
+ * working on a proposed solution
+
 ## Open issues
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
