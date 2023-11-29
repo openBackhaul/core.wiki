@@ -15,14 +15,7 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 
 ## [MAC Interface #42](https://github.com/openBackhaul/macInterface/issues/42) - link loss forwarding
 
- * feedback from NEC if the proposed solution(s) fit to implementation
- * feedback from TEF about the usage of link-loss-forwarding feature and its importance
-   * first feedback - not a critical feature 
- * feedback from E// about proposed solution(s)
-
- * Modification and agreement on the proposal to be approved Dec6th
-
- * postponed for Dec12 
+ * Proposal created for Dec13 - thanks Thorsten
 
 ## Open issues
 
