@@ -9,6 +9,10 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 ## Admin
 
  * Martin ooo from 2023-12-11 
+ * Meeting Dec26 cancelled
+ * Meeting Dec27 cancelled
+ * Meeting Jan2 cancelled
+ * Meeting Jan3 cancelled
 
 ## Q/A
 
