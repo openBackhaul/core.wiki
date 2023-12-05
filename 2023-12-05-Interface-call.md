@@ -24,7 +24,8 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ### Issue to be approved next week 
 
-* [MAC Interface #42](https://github.com/openBackhaul/macInterface/issues/42)
+ * [MAC Interface #42](https://github.com/openBackhaul/macInterface/issues/42)
+ * [Flange to be added to the ConnectorKindType enumeration ](https://github.com/openBackhaul/equipment/issues/33) | Equipment #33
 
 ## Open issues
 
