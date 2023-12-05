@@ -13,6 +13,11 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
  * no progress on the chair
  * Martin in vacation from 2023-12-11 to 2024-01-12 (blush)
 
+ * Meeting Dec26 cancelled
+ * Meeting Dec27 cancelled
+ * Meeting Jan2 cancelled
+ * Meeting Jan3 cancelled
+
 ## Approval session
 
  * [WireInterface #46](https://github.com/openBackhaul/wireInterface/issues/46) | PMD Names
