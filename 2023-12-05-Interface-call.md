@@ -35,21 +35,6 @@ Are there some new findings by mediator and mediator instance manager implementa
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
 
-END OF THE MEETING
-
---
-## Next Steps towards 2.0
-
- * UML (almost done)
- * YANG (to be updated and generated: revision 2023-05-?? including the core-model)
- * YANG Tests 
- * init implementation and test with the current test functions
- * feedback from Implementation to UML/YANG and iterate
- * Creation of TR-532 v2.0
-
- * Tracking
-   * https://github.com/openBackhaul/core/wiki/Summary-of-issues
-
 ## Next Steps towards 2.0
 
 ### TR-532 2.0 Package (under discussion)
@@ -75,6 +60,9 @@ END OF THE MEETING
 
  * Tracking
    * https://github.com/openBackhaul/core/wiki/Summary-of-issues
+
+END OF THE MEETING
+
 
 
 
