@@ -13,51 +13,16 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
  * no progress on the chair
  * Martin in vacation from 2023-12-11 to 2024-01-12 (blush)
 
-## [Flange to be added to the ConnectorKindType enumeration ](https://github.com/openBackhaul/equipment/issues/33) | Equipment #33
+## [Equipment Reset](https://github.com/openBackhaul/equipment/issues/31) | Equipment #31
 
- * Intro to the problem
- * working on a proposed solution
+ * Working on a proposal in UML
 
 ## Open issues
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
 
 --
-## Next Steps towards 2.0
-
- * UML (almost done)
- * YANG (to be updated and generated: revision 2023-05-?? including the core-model)
- * YANG Tests 
- * init implementation and test with the current test functions
- * feedback from Implementation to UML/YANG and iterate
- * Creation of TR-532 v2.0
-
 END OF THE MEETING
-
---
-## Next Steps towards 2.0
-
-### TR-532 2.0 Package (under discussion)
-
- * UML (almost done)
-   * Class Diagram (picture9
-   * GenDoc - from UML
- * TransmitterEquipment Specification
- * YANG 
-
- * Annex? / Development Kit??
-   * Reference to Interface Validation / Test Case Collection
-   * Reference with UML to Yang Tool ???
-   
-
-### Steps
- * UML (almost done)
- * YANG (to be updated and generated: revision 2023-05-?? including the core-model)
- * YANG Tests 
- * init implementation and test with the current test functions
- * feedback from Implementation to UML/YANG and iterate
- * Interface Validation
- * Creation of TR-532 v2.0
 
  * Tracking
    * https://github.com/openBackhaul/core/wiki/Summary-of-issues
