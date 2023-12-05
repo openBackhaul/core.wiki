@@ -11,4 +11,4 @@ FFU: for future study
 
 ## Open Issues for 2.0
 
- * [MAC Interface #42](https://github.com/openBackhaul/macInterface/issues/42)
+ * none
