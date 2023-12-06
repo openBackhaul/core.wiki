@@ -41,6 +41,9 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 
  * Working on a proposal in UML
    * no further comments so far
+   * working on the proposal
+   * open question to be discussed Dec12
+     * Do current devices support a "force" restart?
 
 ## Open issues
 
