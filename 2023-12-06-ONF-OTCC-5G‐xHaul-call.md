@@ -21,10 +21,26 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 ## Approval session
 
  * [WireInterface #46](https://github.com/openBackhaul/wireInterface/issues/46) | PMD Names
+   * approved as proposed
+
+## YANG generation
+
+  * order of YANG statements according to YANG Guidelines RFC 7950 Section 14
+```
+14.  YANG ABNF Grammar
+   In YANG, almost all statements are unordered.  The ABNF grammar
+   [RFC5234] [RFC7405] defines the canonical order.  To improve module
+   readability, it is RECOMMENDED that clauses be entered in this order.
+```
+  * related statement was in ONF wiki and is lost
+  * Example command : `pyang -f yang --yang-canonical -o lldp-1-0.yang lldp-1-0.yang`
+  * now a the lost information from the meeting minutes are stored here again
+  * By intention no issue is created, avoiding the overhead of issues tracking for all yang modules. 
 
 ## [Equipment Reset](https://github.com/openBackhaul/equipment/issues/31) | Equipment #31
 
  * Working on a proposal in UML
+   * no further comments so far
 
 ## Open issues
 
