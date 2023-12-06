@@ -33,10 +33,6 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 --
 END OF THE MEETING
 
- * Tracking
-   * https://github.com/openBackhaul/core/wiki/Summary-of-issues
-
-
 
 
 
