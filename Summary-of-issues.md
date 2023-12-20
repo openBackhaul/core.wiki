@@ -14,9 +14,6 @@ The value "0" means that the UML and/or YANG was delivered.
 | 2023-11-08   | [Synchronization](https://github.com/openBackhaul/Synchronization/issues)               | 44        | 2           |                          | 42                      | 0                     | 0            | 0        |
 | 2023-11-08   | [CoChannelProfile](https://github.com/openBackhaul/CoChannelProfile/issues)             | 4         |             |                          | 1                       | 3                     | 0            | 0        |
 | 2023-11-08   | [HybridMWStructure](https://github.com/openBackhaul/HybridMWStructure/issues)           | 5         |             |                          | 2                       | 3                     | 0            | 0        |
-| 2023-11-08   | [l3vpnProfile](https://github.com/openBackhaul/l3vpnProfile/issues)                     | 3         |             |                          | 1                       | 2                     | 0            | 0        |
-| 2023-11-08   | [LLDP](https://github.com/openBackhaul/LLDP/issues)                                     | 1         |             |                          |                         | 1                     | 0            | 0        |
-| 2023-11-08   | [MacFD](https://github.com/openBackhaul/MacFD/issues)                                   | 2         |             |                          |                         | 2                     | 0            | 0        |
 |    |                                    |          |             |                          |                         |                  |              |         |
 | 2023-11-08   | [PolicingProfile](https://github.com/openBackhaul/PolicingProfile/issues)               | 4         |             |                          | 1                       | 2                     | 1            | 0        |
 | 2023-11-08   | [QoSProfile](https://github.com/openBackhaul/QoSProfile/issues)                         | 6         | 1           |                          | 1                       | 4                     | 0            | 0        |
@@ -38,6 +35,9 @@ The value "0" means that the UML and/or YANG was delivered.
 | 2023-12-19   | [AirInterface](https://github.com/openBackhaul/AirInterface/issues)                     | 5         |             | 5                        | 0                       | 0                     | 0            | 0        |
 | 2023-10-05   | [BackupAndRestore](https://github.com/openBackhaul/BackupAndRestore/issues)             | 3         |             | 3                        | 0                       | 0                     | 0            | 0        |
 | 2023-10-05   | [EthernetContainer FC](https://github.com/openBackhaul/EthernetContainerFC/issues)      | new       |             | new                      | 0                       | 0                     | 0            | 0        |
+| 2023-11-08   | [l3vpnProfile](https://github.com/openBackhaul/l3vpnProfile/issues)                     | 3         |             | 3                        | 0                       | 0                     | 0            | 0        |
+| 2023-11-08   | [LLDP](https://github.com/openBackhaul/LLDP/issues)                                     | 1         |             | 1                        | 0                       | 0                     | 0            | 0        |
+| 2023-11-08   | [MacFD](https://github.com/openBackhaul/MacFD/issues)                                   | 2         |             | 2                        | 0                       | 0                     | 0            | 0        |
 | ========     | =not_2.0=                                                                               | =         | =           | =                        | =                       | =                     | =            | =        |
 | 2023-06-07   | [EthernetContainer Link](https://github.com/openBackhaul/EthernetContainerLink/issues)  |           |             |                          |                         |                       |              |          |
 | 2023-06-07   | [TDM Container FD](https://github.com/openBackhaul/TDMContainerFD/issues)               |           |             |                          |                         |                       |              |          |
@@ -45,5 +45,3 @@ The value "0" means that the UML and/or YANG was delivered.
 | 2023-06-07   | [VLAN Link](https://github.com/openBackhaul/VLANLink/issues)                            |           |             |                          |                         |                       |              |          |
 | 2023-06-07   | [Wire Link](https://github.com/openBackhaul/WireLink/issues)                            |           |             |                          |                         |                       |              |          |
 | 2023-06-07   | [Wire FC](https://github.com/openBackhaul/WireFC/issues)                                |           |             |                          |                         |                       |              |          |
-
-
