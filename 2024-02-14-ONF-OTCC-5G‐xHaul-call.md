@@ -10,7 +10,7 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 
 ## Admin
 
- * none
+ * Alex not available next week, will be in Athens for the O-RAN face-to-face meeting
 
 ## Approval session
 
