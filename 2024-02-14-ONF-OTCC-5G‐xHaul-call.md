@@ -10,15 +10,21 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 
 ## Admin
 
- * no progress on the chair
+ * none
 
 ## Approval session
 
- * TBD
+ * [Sync #58](https://github.com/openBackhaul/synchronization/issues/58) | Wrong when condition for augment
+ * [Sync #58](https://github.com/openBackhaul/synchronization/issues/59) | PtpDeviceType to be configurable
+ * [Sync #60](https://github.com/openBackhaul/synchronization/issues/60) | BitsType to be configurable
 
 ## Open issues
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
+
+## Link Loss Forwarding
+
+ * TBD
 
 --
 END OF THE MEETING
