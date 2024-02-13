@@ -49,10 +49,7 @@ Are there some new findings by mediator and mediator instance manager implementa
     * `fcSwitch` is generic and probably does not contain a `quality`. Probably should be covered by Sync model. Could we use the `protectionType` instead?
     * how to proceed? tomorrow? Dirk is not available Wednesday, so we should continue next week tuesday. We need to check if TEF use cases are covered by the above parameters. 
 
-* Tomorrow: continue discussion on Link Loss Forwarding
+* Tomorrow: continue discussion on Link Loss Forwarding (LLF)
 
-
- * Tracking
-   * https://github.com/openBackhaul/core/wiki/Summary-of-issues
 
 END OF THE MEETING
