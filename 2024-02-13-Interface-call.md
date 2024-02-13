@@ -37,7 +37,10 @@ Are there some new findings by mediator and mediator instance manager implementa
  * How to model the priorities (ITU-T G.8264 - selectors)
 
     * Hybrid SDH/synchronous Ethernet SETS function - selector A, selector B, selector C - how to model?
-    *
+    * TEF uses typically `TE` signal as input and `T0` as output (SyncE) -> means only Selector B is used
+    * outer box defines a Forwarding Domain
+    * 
+
 
  * Tracking
    * https://github.com/openBackhaul/core/wiki/Summary-of-issues
