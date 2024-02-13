@@ -20,7 +20,9 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ### Issue to be approved tomorrow 
 
-* none
+* [Sync #58](https://github.com/openBackhaul/synchronization/issues/58) | Wrong when condition for augment
+* [Sync #58](https://github.com/openBackhaul/synchronization/issues/59) | PtpDeviceType to be configurable
+* [Sync #60](https://github.com/openBackhaul/synchronization/issues/60) | BitsType to be configurable
 
 ### Issue to be approved next week 
 
@@ -43,6 +45,11 @@ Are there some new findings by mediator and mediator instance manager implementa
     * `fcPort` class has a `selectionPriority`
     * `switch-control` and `selected-port` to be used for configuration from the `fcSwitch` class
     * `isProtectionLockout` attribute also available in `fcPort` class, it set to true it cannot be selected
+    * sometimes you need to assign a priority to an input signal -> manual quality can be assigned, different from priority; selector can work either with priority only or with priority **and** quality (in this case, usually the quality is transported in the tributary signal; sometimes you can have a signal w/o quality and you could manually assign a quality) -> also on signals that transport a quality, it could be overwritten
+    * `fcSwitch` is generic and probably does not contain a `quality`. Probably should be covered by Sync model. Could we use the `protectionType` instead?
+    * how to proceed? tomorrow? Dirk is not available Wednesday, so we should continue next week tuesday. We need to check if TEF use cases are covered by the above parameters. 
+
+* Tomorrow: continue discussion on Link Loss Forwarding
 
 
  * Tracking
