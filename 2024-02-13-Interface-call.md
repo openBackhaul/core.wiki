@@ -39,7 +39,10 @@ Are there some new findings by mediator and mediator instance manager implementa
     * Hybrid SDH/synchronous Ethernet SETS function - selector A, selector B, selector C - how to model?
     * TEF uses typically `TE` signal as input and `T0` as output (SyncE) -> means only Selector B is used
     * outer box defines a Forwarding Domain
-    * 
+    * do we need additional attributes in the current core modelling?
+    * `fcPort` class has a `selectionPriority`
+    * `switch-control` and `selected-port` to be used for configuration from the `fcSwitch` class
+    * `isProtectionLockout` attribute also available in `fcPort` class, it set to true it cannot be selected
 
 
  * Tracking
