@@ -15,8 +15,11 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 ## Approval session
 
  * [Sync #58](https://github.com/openBackhaul/synchronization/issues/58) | Wrong when condition for augment
- * [Sync #58](https://github.com/openBackhaul/synchronization/issues/59) | PtpDeviceType to be configurable
+    * approved on 2024-02-14
+ * [Sync #59](https://github.com/openBackhaul/synchronization/issues/59) | PtpDeviceType to be configurable
+    * approved on 2024-02-14
  * [Sync #60](https://github.com/openBackhaul/synchronization/issues/60) | BitsType to be configurable
+    * approved on 2024-02-14
 
 ## Open issues
 
@@ -24,7 +27,7 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 
 ## Link Loss Forwarding
 
- * TBD
+ *
 
 --
 END OF THE MEETING
