@@ -1,4 +1,4 @@
-2024-02-21 | 04:00 EDT | **10:00 UTC** | 10:00 GMT | 11:00 CET | 12:00 EET | 14:30 IST | 17:00 CST |
+2024-02-14 | 04:00 EDT | **10:00 UTC** | 10:00 GMT | 11:00 CET | 12:00 EET | 14:30 IST | 17:00 CST |
 
 Duration: 1h
 
@@ -10,11 +10,16 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 
 ## Admin
 
- * none
+ * Alex not available next week, will be in Athens for the O-RAN face-to-face meeting
 
 ## Approval session
 
- * none
+ * [Sync #58](https://github.com/openBackhaul/synchronization/issues/58) | Wrong when condition for augment
+    * approved on 2024-02-14
+ * [Sync #59](https://github.com/openBackhaul/synchronization/issues/59) | PtpDeviceType to be configurable
+    * approved on 2024-02-14
+ * [Sync #60](https://github.com/openBackhaul/synchronization/issues/60) | BitsType to be configurable
+    * approved on 2024-02-14
 
 ## Open issues
 
@@ -22,7 +27,13 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 
 ## Link Loss Forwarding
 
- * continue discussion...
+ * Assumption is that LLF Container is unidirectional, we can talk about if it should be bidirectional
+ * Do we need to express the LLF Link?
+ * LLF Containers number depends on the underlying hardware
+ * Do other vendors implement LLF as well?
+    * Nokia uses standard CCM and link loss, no specific LLF implementation -> that looks like not intra devices
+    * E/// is a single configurable attribute (LLF enabled), available for Layer1, not for Layer2; it is bidirectional; present at the connection level (e.g. EthernetContainer FC) --> Issue [#2](https://github.com/openBackhaul/ethernetContainerFc/issues/2) added to ethernetFc to express such a capability 
+    * 
 
 --
 END OF THE MEETING
