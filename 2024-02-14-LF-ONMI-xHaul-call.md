@@ -27,7 +27,13 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 
 ## Link Loss Forwarding
 
- *
+ * Assumption is that LLF Container is unidirectional, we can talk about if it should be bidirectional
+ * Do we need to express the LLF Link?
+ * LLF Containers number depends on the underlying hardware
+ * Do other vendors implement LLF as well?
+    * Nokia uses standard CCM and link loss, no specific LLF implementation -> that looks like not intra devices
+    * E/// is a single configurable attribute (LLF enabled), available for Layer1, not for Layer2; it is bidirectional; present at the connection level (e.g. EthernetContainer FC) --> Issue [#2](https://github.com/openBackhaul/ethernetContainerFc/issues/2) added to ethernetFc to express such a capability 
+    * 
 
 --
 END OF THE MEETING
