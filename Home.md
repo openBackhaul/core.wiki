@@ -9,6 +9,7 @@
 
 | Week | TEF Interface Call | ~~ONF~~ LF ~~OTCC~~ ONMI ~~5G-xHaul~~ xHaul |
 |--|--|--|
+| 9 | [2024-02-27](https://github.com/openBackhaul/core/wiki/2024-02-27-Interface-call) | [2024-02-28](https://github.com/openBackhaul/core/wiki/2024-02-28-LF-ONMI-xHaul-call)
 | 8 | [2024-02-20](https://github.com/openBackhaul/core/wiki/2024-02-20-Interface-call) | [2024-02-21](https://github.com/openBackhaul/core/wiki/2024-02-21-LF-ONMI-xHaul-call)
 | 7 | [2024-02-13](https://github.com/openBackhaul/core/wiki/2024-02-13-Interface-call) | [2024-02-14](https://github.com/openBackhaul/core/wiki/2024-02-14-LF-ONMI-xHaul-call)
 | 49 | [2023-12-05](https://github.com/openBackhaul/core/wiki/2023-12-05-Interface-call) | [2023-12-06](https://github.com/openBackhaul/core/wiki/2023-12-06-ONF-OTCC-5G%E2%80%90xHaul-call)
