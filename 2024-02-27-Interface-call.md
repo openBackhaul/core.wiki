@@ -46,9 +46,10 @@ Are there some new findings by mediator and mediator instance manager implementa
      * FCs don't have technology specific attributes
      * how/where to document that this can be covered in the core-model FC?
      * maybe we should use the description in the YANG model, it is already trying to explain how to use the core-model for describing Sync
-     * 
+     * description to be updated, we probably then need to add RPCs to the Sync model for adding FCs to Selector A/B
+     * conclusions captured in [this comment](https://github.com/openBackhaul/synchronization/issues/61#issuecomment-1966113821).
 
-* Tomorrow: continue discussion on Link Loss Forwarding (LLF)?
+* Tomorrow: continue with the RPC in the Sync model or start expanding the equipment specification (if requirements are gathered).
 
 
 END OF THE MEETING
