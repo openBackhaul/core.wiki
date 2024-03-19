@@ -34,15 +34,23 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ### Sync modelling
 
- * [Sync #62](https://github.com/openBackhaul/synchronization/issues/62)?
+ * [Sync #62](https://github.com/openBackhaul/synchronization/issues/62)
+    * proposal is to add a new attribute to cover that case
+    * where do we put it?
+    * potentially needed to put in 2 different places: `SsmInBandPac` and `FcPort` for covering the case in which this applies to Selector B
+    * attribute to be just a boolean 
+    * name: `clockDirectionDrivenBySsm`
+    * we are relying on the default value, that should be `false`
+    * we probably need an enum such that we can model cases when devices do not support this -> to be checked by vendors
+    * to discuss tomorrow if we need it also in `FcPort` or not.
 
 ### Equipment modelling
 
- * ?
+ * none
 
 ### LLF
 
- * ?
+ * none
 
 
 END OF THE MEETING
