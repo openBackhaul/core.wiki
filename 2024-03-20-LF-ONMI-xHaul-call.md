@@ -23,6 +23,13 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 ## Sync model
 
  * Continue discussion on [Sync #62](https://github.com/openBackhaul/synchronization/issues/62).
+    * we could add it to fcPort -> this means it is applicable only to Sync Sources, but that should be fine
+    * not available on all types of devices, so probably having an ENUM with ENABLED / DISABLED / NOT_SUPPORTED is feasible
+    * alternative is to have a boolean with a default value of `false` and devices which do not support this feature will disallow configuring it to `true`
+    * maybe a capability attribute makes sense
+      * agreement is to go ahead with 2 attributes: a capability attribute expressing the availability and a configuration attribute with a default value of false
+      * ssmBasedClockDirectionIsAvailable -> name of the capability attribute
+      * proposal made to the LF ONMI xHaul call on 3rd of April
 
 --
 END OF THE MEETING
