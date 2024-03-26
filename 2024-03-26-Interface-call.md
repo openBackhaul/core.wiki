@@ -8,7 +8,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MW
 
 ## Admin
 
-* none
+* [LF ONMI repository](https://github.com/Open-Network-Models-and-Interfaces-ONMI) was created - `xHaul` points to our `openBackhaul` repository
 
 ## Q/A
 
@@ -32,17 +32,13 @@ Are there some new findings by mediator and mediator instance manager implementa
 
 ## Current discussions
 
-### Sync modelling
-
- * ?
 
 ### Equipment modelling
 
- * ?
+ * Interface validator implemented, Mantis bug-tracker issues opened for individual vendors
+ * Generic issues to be discussed here
+ * Presentation of the generic issues, individual vendors discussions to follow
 
-### LLF
-
- * ?
 
 
 END OF THE MEETING
