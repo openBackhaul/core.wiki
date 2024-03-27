@@ -37,6 +37,10 @@ Are there some new findings by mediator and mediator instance manager implementa
 
  * ?
 
+### Transmission document
+
+ * [Equipment #40](https://github.com/openBackhaul/equipment/issues/40) ?
+
 
 
 END OF THE MEETING
