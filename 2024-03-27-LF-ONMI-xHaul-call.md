@@ -24,6 +24,7 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 ## Transmission document
 
  * Discussions on [Equipment #40](https://github.com/openBackhaul/equipment/issues/40)
+ * Continue discussion on Tuesday.
 
 --
 END OF THE MEETING
