@@ -14,15 +14,16 @@ Mailing list: [link](https://groups.google.com/u/1/a/opennetworking.org/g/wirele
 
 ## Approval session
 
- * To be approved: [Sync #61](https://github.com/openBackhaul/synchronization/issues/61)
+ * To be approved: [Sync #61](https://github.com/openBackhaul/synchronization/issues/61) -> no objections, issue approved as proposed.
 
 ## Open issues
 
  * https://github.com/openBackhaul/core/wiki/summary-of-issues
 
-## Sync model
 
- * ?
+## Transmission document
+
+ * Discussions on [Equipment #40](https://github.com/openBackhaul/equipment/issues/40)
 
 --
 END OF THE MEETING
